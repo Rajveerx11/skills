@@ -95,7 +95,12 @@ def static_checks(repo: Path) -> list[str]:
     except (OSError, json.JSONDecodeError, UnicodeError, TypeError) as error:
         failures.append(f"skills.sh.json: {error}")
 
+    root_markdown = [repo / "README.md"]
+    docs_dir = repo / "docs"
+    if docs_dir.is_dir():
+        root_markdown.extend(sorted(docs_dir.rglob("*.md")))
     markdown_files = [path for path in files if path.suffix.casefold() == ".md"]
+    markdown_files.extend(path for path in root_markdown if path.is_file())
     link_count = 0
     for path in markdown_files:
         text = path.read_text(encoding="utf-8", errors="replace")
