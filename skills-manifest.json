@@ -398,6 +398,14 @@
       ]
     },
     {
+      "name": "scrapling",
+      "path": "skills/building/scrapling",
+      "targets": [
+        "codex",
+        "claude"
+      ]
+    },
+    {
       "name": "security",
       "path": "skills/checking/security",
       "targets": [

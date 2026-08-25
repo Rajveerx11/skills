@@ -69,10 +69,31 @@ def static_checks(repo: Path) -> list[str]:
                 failures.append(f"{relative}: JSON: {error}")
 
     manifest = repo / "skills-manifest.json"
+    manifest_data: dict = {}
     try:
-        json.loads(manifest.read_text(encoding="utf-8"))
+        manifest_data = json.loads(manifest.read_text(encoding="utf-8"))
     except (json.JSONDecodeError, UnicodeError) as error:
         failures.append(f"skills-manifest.json: JSON: {error}")
+
+    hermes_index = repo / "skills.sh.json"
+    try:
+        hermes_data = json.loads(hermes_index.read_text(encoding="utf-8"))
+        grouped_names = [
+            name
+            for grouping in hermes_data.get("groupings", [])
+            for name in grouping.get("skills", [])
+        ]
+        manifest_names = [skill["name"] for skill in manifest_data.get("skills", [])]
+        if len(grouped_names) != len(set(grouped_names)):
+            failures.append("skills.sh.json: duplicate skill names in groupings")
+        if set(grouped_names) != set(manifest_names):
+            missing = sorted(set(manifest_names) - set(grouped_names))
+            extra = sorted(set(grouped_names) - set(manifest_names))
+            failures.append(
+                f"skills.sh.json: grouping mismatch; missing={missing}, extra={extra}"
+            )
+    except (OSError, json.JSONDecodeError, UnicodeError, TypeError) as error:
+        failures.append(f"skills.sh.json: {error}")
 
     markdown_files = [path for path in files if path.suffix.casefold() == ".md"]
     link_count = 0
@@ -110,6 +131,9 @@ def discovered_tests(repo: Path) -> list[list[str]]:
         elif any(path.name.endswith(suffix) for suffix in (".test.js", ".test.cjs", ".test.mjs")):
             commands.append(["node", str(path)])
     commands.extend(discovered_shell_smoke_tests(repo))
+    hermes_installer_test = repo / "scripts" / "test_install_hermes.py"
+    if hermes_installer_test.is_file():
+        commands.append([sys.executable, "-X", "utf8", str(hermes_installer_test)])
     return commands
 
 

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Building",
+      "skills": ["build-premium-website", "code-structure", "composio", "frontend-design-skill", "genmedia", "local-coder", "n8n", "paper-mcp", "scrapling", "trigger-dev"]
+    },
+    {
+      "title": "Checking",
+      "skills": ["cost-reducer", "greploop", "playwright-skill", "roast", "scalability", "security", "task-to-pr"]
+    },
+    {
+      "title": "Design",
+      "skills": ["design-taste-frontend", "impeccable", "paper-deck-style", "ui-ux-pro-max"]
+    },
+    {
+      "title": "Sales",
+      "skills": ["customer-support", "enrich-lead", "lead-scrapping-apify"]
+    },
+    {
+      "title": "Video",
+      "skills": ["embedded-captions", "faceless-explainer", "general-video", "graphic-overlays", "hyperframes", "hyperframes-animation", "hyperframes-cli", "hyperframes-core", "hyperframes-creative", "hyperframes-media", "hyperframes-registry", "motion-graphics", "pr-to-video", "product-launch-video", "remotion-to-hyperframes", "remotion-video-prompt", "shorts", "website-to-video"]
+    },
+    {
+      "title": "Workspace",
+      "skills": ["create-skill", "find-skills", "learn-day", "obsidian-vault-tune-up", "plan-day", "session-handoff", "skill-evolver", "visual-plan"]
+    },
+    {
+      "title": "Writing",
+      "skills": ["agent-reach", "caveman", "frontend-slides", "learn-post", "linkedin-post-writer", "researcher", "resume-tailor", "slideshow", "upwork", "upwork-proposal", "youtube-researcher"]
+    }
+  ]
+}

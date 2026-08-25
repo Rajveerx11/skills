@@ -275,6 +275,12 @@
     "quality_gates": ["workload, topology, SLO, and baseline are explicit", "change is load-tested with rollback", "capacity, latency, error, consistency, and cost deltas are measured"],
     "learning": "statistically meaningful project benchmark results"
   },
+  "scrapling": {
+    "outcome": "an accurate, reproducible, authorized extraction using the least complex Scrapling fetcher that works",
+    "freedom": "Medium. Adapt fetcher, selectors, concurrency, and output format; preserve authorization, site boundaries, rate limits, provenance, and data minimization.",
+    "quality_gates": ["required fields are correct on representative pages", "selectors tolerate expected structural variation", "crawl scope, retries, rate limits, and provenance are explicit"],
+    "learning": "verified selector failures, site-structure changes, and explicit output corrections"
+  },
   "security": {
     "outcome": "evidence-backed risk reduction with exploit path, severity, fix, and regression test",
     "freedom": "Low for security invariants and current framework guidance; high for threat hypotheses and defense design inside user-authorized scope.",

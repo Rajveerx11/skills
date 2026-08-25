@@ -1,6 +1,6 @@
 # Agent Skills Portfolio
 
-Canonical source for 60 skills shared across Codex, Claude Code, and the common agent-skills root.
+Canonical source for 61 skills shared across Codex, Claude Code, and the common agent-skills root.
 
 Each skill is outcome-driven: strong model judgment where work is subjective, exact guardrails where correctness or safety is fragile, reusable scripts for repeated operations, and observable quality gates.
 
@@ -14,6 +14,27 @@ python skills/workspace/skill-evolver/scripts/sync_portfolio.py . --verify-only
 ```
 
 `skills-manifest.json` controls install targets. Applied exact sync stages every change, backs up overwritten or pruned files under `~/.skill-evolver/backups`, writes a receipt, excludes runtime state, rolls back on failure, and verifies hashes. Personal profiles, logs, outcomes, caches, and temporary execution files are never canonical repository content.
+
+## Hermes Agent
+
+Register this repository as a categorized Hermes skill source:
+
+```bash
+hermes skills tap add Rajveerx11/skills
+hermes skills search scrapling --source Rajveerx11/skills
+```
+
+For full local access, clone the repository and use the preview-first installer. It installs every canonical skill under the active Hermes home (`%LOCALAPPDATA%\hermes` on Windows, `~/.hermes` elsewhere, or `HERMES_HOME` when set), backs up a previous portfolio copy, and verifies content hashes:
+
+```bash
+git clone https://github.com/Rajveerx11/skills.git
+cd skills
+python scripts/install_hermes.py .
+python scripts/install_hermes.py . --apply
+python scripts/install_hermes.py . --verify-only
+```
+
+`skills.sh.json` preserves repository categories in Hermes discovery. Restart the Hermes session after installing so the skill index refreshes.
 
 ## Categories
 
@@ -35,6 +56,7 @@ python skills/workspace/skill-evolver/scripts/sync_portfolio.py . --verify-only
 - **[local-coder](skills/building/local-coder/SKILL.md)** — Start, verify, reopen, or troubleshoot the user's local Qwen3-Coder model served by llama.cpp.
 - **[n8n](skills/building/n8n/SKILL.md)** — Design, build, import, export, test, or repair n8n workflows, expressions, custom nodes, webhooks, credentials, and API/CLI automation.
 - **[paper-mcp](skills/building/paper-mcp/SKILL.md)** — Inspect and edit the currently open Paper board through its local MCP server, including node reads, selection-aware HTML insertion, image placement, screenshots, and export/finalization.
+- **[scrapling](skills/building/scrapling/SKILL.md)** — Scrape, crawl, or extract websites with Scrapling, including JavaScript rendering and adaptive selectors.
 - **[trigger-dev](skills/building/trigger-dev/SKILL.md)** — Build, test, deploy, or debug durable Trigger.dev background tasks and scheduled workflows in TypeScript.
 
 ## checking
