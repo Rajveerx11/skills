@@ -16,6 +16,15 @@
       ]
     },
     {
+      "name": "brag",
+      "path": "skills/video/brag",
+      "targets": [
+        "codex",
+        "claude",
+        "agents"
+      ]
+    },
+    {
       "name": "build-premium-website",
       "path": "skills/building/build-premium-website",
       "targets": [
