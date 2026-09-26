@@ -1,0 +1,4 @@
+interface:
+  display_name: "Herdr"
+  short_description: "Inspect and control Herdr terminal sessions"
+  default_prompt: "Use $herdr to inspect or control the requested Herdr session."

@@ -1,6 +1,6 @@
 # Agent Skills Portfolio
 
-Canonical source for 61 skills shared across Codex, Claude Code, and the common agent-skills root.
+Canonical source for 70 skills shared across Codex, Claude Code, and the common agent-skills root.
 
 Each skill is outcome-driven: strong model judgment where work is subjective, exact guardrails where correctness or safety is fragile, reusable scripts for repeated operations, and observable quality gates.
 
@@ -90,17 +90,22 @@ python scripts/install_hermes.py . --verify-only
 
 ## video
 
+- **[brag](skills/video/brag/SKILL.md)** — Turn the current project website into a short, polished, shareable launch video using Hyperframes.
 - **[embedded-captions](skills/video/embedded-captions/SKILL.md)** — Add captions to a single-subject talking-head video through one identity catalog backed by Standard, Cinematic, and Theme engines.
 - **[faceless-explainer](skills/video/faceless-explainer/SKILL.md)** — faceless-explainer video workflow - arbitrary text (article / notes / topic / brief) becomes narrator_scripts.json, audio (voice + BGM), section_plan.md, and a typography / abstract-graphic…
 - **[general-video](skills/video/general-video/SKILL.md)** — Use as the fallback for custom HyperFrames HTML video composition authoring when no specialized workflow fits.
 - **[graphic-overlays](skills/video/graphic-overlays/SKILL.md)** — Package an existing talking-head, interview, podcast, or demo video by layering timed graphic overlay cards onto the playing footage: titles, lower-thirds, data callouts, quotes, lists, cha…
 - **[hyperframes](skills/video/hyperframes/SKILL.md)** — Create or edit deterministic HyperFrames HTML video compositions: animations, title cards, overlays, captions, voiceovers, audio-reactive visuals, variables, media, sub-compositions, and sc…
 - **[hyperframes-animation](skills/video/hyperframes-animation/SKILL.md)** — All animation knowledge for HyperFrames — atomic motion rules, multi-phase scene blueprints, scene transitions, broader motion-design techniques, AND the seven runtime adapters (GSAP defaul…
+- **[hyperframes-audio](skills/video/hyperframes-audio/SKILL.md)** — Use when audio already placed in a HyperFrames composition needs to be mixed: fade-in/fade-out, crossfade, track gain or volume, volume automation, ducking, a music bed that fights a voiceo…
 - **[hyperframes-cli](skills/video/hyperframes-cli/SKILL.md)** — HyperFrames CLI dev loop — `npx hyperframes` for scaffolding (init), validation (lint, inspect), preview, render, and environment troubleshooting (doctor, browser, info, upgrade).
 - **[hyperframes-core](skills/video/hyperframes-core/SKILL.md)** — HyperFrames HTML composition contract.
 - **[hyperframes-creative](skills/video/hyperframes-creative/SKILL.md)** — Non-animation creative direction for HyperFrames videos.
+- **[hyperframes-keyframes](skills/video/hyperframes-keyframes/SKILL.md)** — Use when a HyperFrames composition needs a punch-in, punch-out, zoom, reframe, Ken Burns treatment, camera move, visual match/whip handoff, or other seek-safe 2D/3D keyframes; also for GSAP…
 - **[hyperframes-media](skills/video/hyperframes-media/SKILL.md)** — Asset preprocessing for HyperFrames compositions — multi-provider TTS (HeyGen / ElevenLabs / Kokoro local), multi-provider BGM (Google Lyria / local MusicGen), Whisper transcription, backgr…
 - **[hyperframes-registry](skills/video/hyperframes-registry/SKILL.md)** — Install and wire registry blocks and components into HyperFrames compositions.
+- **[hyperframes-studio](skills/video/hyperframes-studio/SKILL.md)** — Use when building or editing a HyperFrames project that people open in Studio: how the timeline should be laid out so it reads well (one caption track, one element kind per track, every sce…
+- **[media-use](skills/video/media-use/SKILL.md)** — Agent Media OS, the single skill for every media need in a HyperFrames project.
 - **[motion-graphics](skills/video/motion-graphics/SKILL.md)** — Use when the user wants a short, design-led motion graphic where motion is the message: kinetic typography, stat or number count-up, chart/data-viz hit, logo sting, brand lockup, lower-thir…
 - **[pr-to-video](skills/video/pr-to-video/SKILL.md)** — pr-to-video workflow - a GitHub pull request URL, owner/repo pull number, or current checked-out PR becomes verified PR facts, narrator_scripts.json, audio, section_plan.md, and a code-diff…
 - **[product-launch-video](skills/video/product-launch-video/SKILL.md)** — Create a product, company, SaaS, app, or site marketing launch video, promo, feature reveal, or product-focused video from a URL, brief, or script.
@@ -113,9 +118,12 @@ python scripts/install_hermes.py . --verify-only
 
 - **[create-skill](skills/workspace/create-skill/SKILL.md)** — Create, update, audit, migrate, and validate reusable skills for Codex, Claude Code, or a shared agent-skills repository.
 - **[find-skills](skills/workspace/find-skills/SKILL.md)** — Discover, compare, inspect, and optionally install agent skills from the open skills ecosystem.
+- **[herdr](skills/workspace/herdr/SKILL.md)** — Control Herdr, a terminal multiplexer for coding agents.
 - **[learn-day](skills/workspace/learn-day/SKILL.md)** — Track daily learning and shipped work, write structured Obsidian notes, calculate weekly consistency, detect evidence-backed learning patterns, and coach the next action.
 - **[obsidian-vault-tune-up](skills/workspace/obsidian-vault-tune-up/SKILL.md)** — Audit, reorganize, repair, and improve an Obsidian vault for human navigation and reliable AI retrieval.
 - **[plan-day](skills/workspace/plan-day/SKILL.md)** — Turn vague tasks into a realistic time-blocked day, reconcile calendar conflicts, write an approved Obsidian plan, mirror blocks idempotently to a connected calendar, wrap completed work, r…
+- **[ponytail](skills/workspace/ponytail/SKILL.md)** — Forces the laziest solution that actually works, simplest, shortest, most minimal.
+- **[purpose-discovery](skills/workspace/purpose-discovery/SKILL.md)** — Use when enthusiasm lacks a clear practical use case.
 - **[session-handoff](skills/workspace/session-handoff/SKILL.md)** — Produce a verified, self-contained handoff so a fresh Codex or Claude session can resume without rediscovery.
 - **[skill-evolver](skills/workspace/skill-evolver/SKILL.md)** — Audit, enhance, learn from, validate, and synchronize Codex and Claude skills.
 - **[visual-plan](skills/workspace/visual-plan/SKILL.md)** — Create structured Agent-Native Plans with diagrams, file maps, annotated code, decision blocks, UI wireframes, and interactive prototypes.
@@ -130,6 +138,7 @@ python scripts/install_hermes.py . --verify-only
 - **[researcher](skills/writing/researcher/SKILL.md)** — Conduct current, multi-source research and produce decision-ready synthesis with direct citations, uncertainty, contradictions, and actionable recommendations.
 - **[resume-tailor](skills/writing/resume-tailor/SKILL.md)** — Tailor a master resume or CV to a specific job description and produce an honest, ATS-readable, recruiter-ready application package.
 - **[slideshow](skills/writing/slideshow/SKILL.md)** — Author a HyperFrames slideshow composition — a presentation, pitch deck, or interactive deck with discrete slides, fragment reveals, branching sequences, and hotspot navigation.
+- **[slopmonster](skills/writing/slopmonster/SKILL.md)** — Turn AI-written copy into copy a human would ship.
 - **[upwork](skills/writing/upwork/SKILL.md)** — Audit, position, and rewrite truthful Upwork freelancer profiles, headlines, overviews, specialized profiles, skills, project catalog offers, consultations, employment history, portfolios,…
 - **[upwork-proposal](skills/writing/upwork-proposal/SKILL.md)** — Evaluate an Upwork job and write one tailored, truthful proposal using the freelancer's verified proof.
 - **[youtube-researcher](skills/writing/youtube-researcher/SKILL.md)** — Research YouTube topics, niches, creators, channels, competitors, videos, titles, and transcripts using the bundled SerpApi/Supadata helper.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Media Use"
+  short_description: "Resolve and process media for HyperFrames"
+  default_prompt: "Use $media-use to source and prepare suitable media assets."

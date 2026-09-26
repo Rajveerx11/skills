@@ -171,3 +171,13 @@ Hook (2-3s) → Reveal (2-4s) → 2-3 sharp highlights (5-12s) → Punchline/out
 ```
 
 Adapt this. Not every project needs exactly 3 highlights. The pattern is a starting shape, not a template.
+
+<!-- skill-evolver:adaptive-start -->
+## Adaptive excellence
+
+- Optimize for: a short, polished launch video grounded in the current project's real features
+- Freedom: High for story, style, and pacing; preserve product truth, media rights, audio timing, and render checks.
+- Autonomy: inspect available context first, infer low-risk details, choose strong defaults, and finish the authorized workflow end to end. Ask only when a choice materially changes outcome, risk, cost, or irreversible state.
+- Quality gate: project facts and audience are verified; music and visual beats support the message; rendered video and handoff pass inspection. Revise once when any gate is weak.
+- Learning: after explicit feedback or measurable results, record approved launch concepts, corrected claims, and render feedback through `skill-evolver`. Never self-edit from silence, a single unverified outcome, or model self-rating.
+<!-- skill-evolver:adaptive-end -->

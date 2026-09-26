@@ -165,6 +165,15 @@
       ]
     },
     {
+      "name": "herdr",
+      "path": "skills/workspace/herdr",
+      "targets": [
+        "codex",
+        "claude",
+        "agents"
+      ]
+    },
+    {
       "name": "hyperframes",
       "path": "skills/video/hyperframes",
       "targets": [
@@ -175,6 +184,15 @@
       "name": "hyperframes-animation",
       "path": "skills/video/hyperframes-animation",
       "targets": [
+        "agents"
+      ]
+    },
+    {
+      "name": "hyperframes-audio",
+      "path": "skills/video/hyperframes-audio",
+      "targets": [
+        "codex",
+        "claude",
         "agents"
       ]
     },
@@ -200,6 +218,15 @@
       ]
     },
     {
+      "name": "hyperframes-keyframes",
+      "path": "skills/video/hyperframes-keyframes",
+      "targets": [
+        "codex",
+        "claude",
+        "agents"
+      ]
+    },
+    {
       "name": "hyperframes-media",
       "path": "skills/video/hyperframes-media",
       "targets": [
@@ -210,6 +237,15 @@
       "name": "hyperframes-registry",
       "path": "skills/video/hyperframes-registry",
       "targets": [
+        "agents"
+      ]
+    },
+    {
+      "name": "hyperframes-studio",
+      "path": "skills/video/hyperframes-studio",
+      "targets": [
+        "codex",
+        "claude",
         "agents"
       ]
     },
@@ -267,6 +303,15 @@
       "targets": [
         "codex",
         "claude"
+      ]
+    },
+    {
+      "name": "media-use",
+      "path": "skills/video/media-use",
+      "targets": [
+        "codex",
+        "claude",
+        "agents"
       ]
     },
     {
@@ -328,6 +373,14 @@
       ]
     },
     {
+      "name": "ponytail",
+      "path": "skills/workspace/ponytail",
+      "targets": [
+        "claude",
+        "agents"
+      ]
+    },
+    {
       "name": "pr-to-video",
       "path": "skills/video/pr-to-video",
       "targets": [
@@ -338,6 +391,15 @@
       "name": "product-launch-video",
       "path": "skills/video/product-launch-video",
       "targets": [
+        "agents"
+      ]
+    },
+    {
+      "name": "purpose-discovery",
+      "path": "skills/workspace/purpose-discovery",
+      "targets": [
+        "codex",
+        "claude",
         "agents"
       ]
     },
@@ -460,6 +522,14 @@
       "name": "slideshow",
       "path": "skills/writing/slideshow",
       "targets": [
+        "agents"
+      ]
+    },
+    {
+      "name": "slopmonster",
+      "path": "skills/writing/slopmonster",
+      "targets": [
+        "claude",
         "agents"
       ]
     },

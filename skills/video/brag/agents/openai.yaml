@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brag"
+  short_description: "Turn a project website into a launch video"
+  default_prompt: "Use $brag to create a short launch video for this project."

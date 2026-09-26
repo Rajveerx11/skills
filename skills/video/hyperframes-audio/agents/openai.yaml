@@ -1,0 +1,4 @@
+interface:
+  display_name: "HyperFrames Audio"
+  short_description: "Mix and automate audio in HyperFrames"
+  default_prompt: "Use $hyperframes-audio to mix the audio in this composition."

@@ -359,6 +359,60 @@
     "quality_gates": ["captures represent real site behavior", "brand and message hierarchy are coherent", "audio, captions, layout, and final render validation pass"],
     "learning": "approved captures, message variants, retention evidence, and render failures"
   },
+  "brag": {
+    "outcome": "a short, polished launch video grounded in the current project's real features",
+    "freedom": "High for story, style, and pacing; preserve product truth, media rights, audio timing, and render checks.",
+    "quality_gates": ["project facts and audience are verified", "music and visual beats support the message", "rendered video and handoff pass inspection"],
+    "learning": "approved launch concepts, corrected claims, and render feedback"
+  },
+  "herdr": {
+    "outcome": "safe inspection and control of the user's current Herdr terminal session",
+    "freedom": "Low. Require HERDR_ENV, follow installed CLI help, and respect pane and workspace ownership.",
+    "quality_gates": ["session is confirmed before control", "commands match installed CLI syntax", "requested pane changes are verified"],
+    "learning": "explicit workflow preferences and CLI compatibility failures"
+  },
+  "hyperframes-audio": {
+    "outcome": "a balanced, deterministic HyperFrames mix that keeps key audio intelligible",
+    "freedom": "Medium for mix choices; preserve timeline contracts, audio ownership, and export reproducibility.",
+    "quality_gates": ["masking and level problems are diagnosed", "automation follows the intended timeline", "rendered mix is listened to and checked"],
+    "learning": "approved mix settings and audible regressions"
+  },
+  "hyperframes-keyframes": {
+    "outcome": "seek-safe keyframe motion that preserves subject identity and improves the composition",
+    "freedom": "High for visual motion; low for timeline determinism, source fidelity, and render contracts.",
+    "quality_gates": ["motion has clear start and end poses", "seeking yields the same frame", "sampled renders show no clipping or discontinuity"],
+    "learning": "accepted camera treatments and render failures"
+  },
+  "hyperframes-studio": {
+    "outcome": "a HyperFrames project whose timeline is readable and editable in Studio",
+    "freedom": "Medium for layout; preserve scene and track structure and safe zones.",
+    "quality_gates": ["scenes appear as clear timeline units", "captions and elements stay on suitable tracks", "key content remains inside safe zones"],
+    "learning": "Studio usability feedback and layout defects"
+  },
+  "media-use": {
+    "outcome": "licensed local media assets and reproducible audio or visual operations for HyperFrames",
+    "freedom": "Medium for sourcing and treatments; preserve rights, privacy, provider constraints, and local artifact provenance.",
+    "quality_gates": ["asset provenance and usage rights are recorded", "media operations yield usable local files", "output is reviewed in context"],
+    "learning": "approved assets, provider reliability, and verified media quality"
+  },
+  "ponytail": {
+    "outcome": "the smallest working code change without losing required correctness or safety",
+    "freedom": "Medium. Simplify implementation; never remove validation, security, accessibility, or requested behavior.",
+    "quality_gates": ["root cause and callers are understood", "change is minimal and sufficient", "one focused check catches regressions"],
+    "learning": "explicit simplicity preferences and verified overengineering defects"
+  },
+  "purpose-discovery": {
+    "outcome": "a practical use case and honest go, reshape, or stop decision for a vague idea",
+    "freedom": "High for alternatives; preserve the user's stated goals, uncertainties, and decision authority.",
+    "quality_gates": ["actual need is separated from enthusiasm", "small test can disprove the idea", "recommendation follows observed evidence"],
+    "learning": "explicit goals and results of real use-case tests"
+  },
+  "slopmonster": {
+    "outcome": "human-sounding copy that keeps source meaning and passes the skill's quality gate",
+    "freedom": "High for voice and rhythm; low for truth, citations, and source intent.",
+    "quality_gates": ["original meaning and facts survive", "mechanical and stylistic tells are removed", "final lint and human read pass"],
+    "learning": "accepted revisions and explicit tone feedback"
+  },
   "youtube-researcher": {
     "outcome": "fast, deduplicated YouTube intelligence from high-value videos, channels, and transcripts with source links",
     "freedom": "High for query expansion and synthesis; low for API quotas, transcript truth, source attribution, and claims about unavailable content.",
