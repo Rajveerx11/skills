@@ -1,0 +1,4 @@
+interface:
+  display_name: "Leaf Markdown Preview"
+  short_description: "Preview Markdown in the terminal with Leaf"
+  default_prompt: "Use $leaf to preview this Markdown file without blocking the agent terminal."

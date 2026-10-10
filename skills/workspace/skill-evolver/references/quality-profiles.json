@@ -1,4 +1,58 @@
 {
+  "ai-video-editor": {
+    "outcome": "an approved cut and styled edit of existing footage using the installed NextWork editor",
+    "freedom": "Medium. Adapt editing choices; preserve source footage, transcript verification, stills approval, and explicit authorization for paid services.",
+    "quality_gates": ["installed editor readiness is verified", "cut and transcript are approved before styling", "render and source protection are verified"],
+    "learning": "explicit editing preferences and reproduced pipeline failures"
+  },
+  "archify": {
+    "outcome": "a validated, explorable diagram grounded in verified system facts",
+    "freedom": "High for visual composition; preserve schema contracts, deterministic delivery, and separate browser and perceptual evidence.",
+    "quality_gates": ["specification matches the requested topology", "all required artifact checks pass", "browser and visual review status are reported truthfully"],
+    "learning": "explicit layout feedback and validated geometry failures"
+  },
+  "archify-review": {
+    "outcome": "an evidence-based maintenance decision balancing value, cost, and impact",
+    "freedom": "Medium. Adapt review depth; preserve target revision, repository rules, evidence, and review-only boundaries.",
+    "quality_gates": ["the real problem and affected users are established", "cost and impact are grounded in source evidence", "recommendation names important uncertainties"],
+    "learning": "verified maintenance outcomes and explicit review feedback"
+  },
+  "autofix": {
+    "outcome": "validated CodeRabbit findings resolved only after per-change approval",
+    "freedom": "Low for authorization and thread state; adapt implementation only after validating each finding.",
+    "quality_gates": ["only current unresolved threads enter the queue", "each applied fix has explicit user approval", "tests pass and outbound summaries exclude secrets"],
+    "learning": "reproduced review findings and explicit approval corrections"
+  },
+  "code-review": {
+    "outcome": "a correctly scoped CodeRabbit review with truthful severity and completion reporting",
+    "freedom": "Medium. Adapt source investigation; preserve requested scope, secrets screening, authentication boundaries, and actual completion status.",
+    "quality_gates": ["review scope is verified before transmission", "findings retain their reported severities", "failed or skipped reviews are never called clean"],
+    "learning": "validated findings and observed CLI compatibility failures"
+  },
+  "creator-teardown": {
+    "outcome": "a sourced, measured creator format report and style.json for the installed editor",
+    "freedom": "Medium. Adapt sampling; preserve public access, median controls, verbatim transcripts, and visual measurement.",
+    "quality_gates": ["samples have verified public provenance", "editing measurements come from real footage", "report separates evidence from unavailable data"],
+    "learning": "verified measurement corrections and explicit style feedback"
+  },
+  "leaf": {
+    "outcome": "a readable local Markdown preview without modifying the source or blocking the agent",
+    "freedom": "Low for process mode and file scope; adapt shell quoting and executable discovery.",
+    "quality_gates": ["preview uses the authorized document only", "agent output uses non-interactive mode", "exit status and viewer limitations are reported accurately"],
+    "learning": "explicit preview preferences and reproduced command failures"
+  },
+  "linkedin-marketing": {
+    "outcome": "grounded LinkedIn drafts and approved content operations through the bundled workflows",
+    "freedom": "High for writing; preserve factual grounding, untrusted-content boundaries, and explicit approval before publishing.",
+    "quality_gates": ["the matching bundled workflow is selected", "draft claims are supported by verified facts", "publishing requires explicit approval and a verified backend"],
+    "learning": "explicit voice feedback and verified engagement outcomes kept outside the public repository"
+  },
+  "tailscale": {
+    "outcome": "correct, least-privilege Tailscale guidance or authorized configuration using current documentation",
+    "freedom": "Medium. Adapt deployment recommendations; preserve grants-first policies, live schema verification, and authorization before network changes.",
+    "quality_gates": ["recommendations match the actual network scenario", "commands and configuration keys are verified", "access scope and exposure risks are explicit"],
+    "learning": "reproduced connectivity failures and verified configuration outcomes"
+  },
   "agent-reach": {
     "outcome": "fast, source-linked web intelligence gathered through the strongest available authenticated backend",
     "freedom": "Medium. Adapt query expansion, backend routing, and stopping depth; preserve source traceability, privacy, and platform terms.",

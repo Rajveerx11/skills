@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Video Editor"
+  short_description: "Cut and style videos with the NextWork editor"
+  default_prompt: "Use $ai-video-editor to cut and style my talking-head video."

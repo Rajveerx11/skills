@@ -1,0 +1,4 @@
+interface:
+  display_name: "LinkedIn Marketing"
+  short_description: "Draft LinkedIn content through focused workflows"
+  default_prompt: "Use $linkedin-marketing to draft grounded LinkedIn content and request approval before publishing."

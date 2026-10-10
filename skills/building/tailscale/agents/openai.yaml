@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tailscale"
+  short_description: "Configure and troubleshoot secure tailnet access"
+  default_prompt: "Use $tailscale to plan or troubleshoot this network setup."

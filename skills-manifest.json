@@ -16,6 +16,37 @@
       ]
     },
     {
+      "name": "ai-video-editor",
+      "path": "skills/video/ai-video-editor",
+      "targets": [
+        "agents"
+      ]
+    },
+    {
+      "name": "archify",
+      "path": "skills/design/archify",
+      "targets": [
+        "claude",
+        "agents"
+      ]
+    },
+    {
+      "name": "archify-review",
+      "path": "skills/checking/archify-review",
+      "targets": [
+        "claude",
+        "agents"
+      ]
+    },
+    {
+      "name": "autofix",
+      "path": "skills/checking/autofix",
+      "targets": [
+        "claude",
+        "agents"
+      ]
+    },
+    {
       "name": "brag",
       "path": "skills/video/brag",
       "targets": [
@@ -38,6 +69,14 @@
       "targets": [
         "codex",
         "claude"
+      ]
+    },
+    {
+      "name": "code-review",
+      "path": "skills/checking/code-review",
+      "targets": [
+        "claude",
+        "agents"
       ]
     },
     {
@@ -70,6 +109,13 @@
       "targets": [
         "codex",
         "claude"
+      ]
+    },
+    {
+      "name": "creator-teardown",
+      "path": "skills/video/creator-teardown",
+      "targets": [
+        "agents"
       ]
     },
     {
@@ -266,6 +312,15 @@
       ]
     },
     {
+      "name": "leaf",
+      "path": "skills/workspace/leaf",
+      "targets": [
+        "codex",
+        "claude",
+        "agents"
+      ]
+    },
+    {
       "name": "learn-day",
       "path": "skills/workspace/learn-day",
       "targets": [
@@ -282,6 +337,24 @@
       "targets": [
         "codex",
         "claude"
+      ]
+    },
+    {
+      "name": "linkedin-marketing",
+      "path": "skills/writing/linkedin-marketing",
+      "targets": [
+        "claude",
+        "agents"
+      ],
+      "runtime_excludes": [
+        ".env",
+        "references/voice-profile.md",
+        "references/story-bank.md",
+        "memory/**",
+        ".skill-data/**",
+        "testing/**",
+        "marketing/**",
+        ".codex-marketplace/**"
       ]
     },
     {
@@ -528,6 +601,14 @@
     {
       "name": "slopmonster",
       "path": "skills/writing/slopmonster",
+      "targets": [
+        "claude",
+        "agents"
+      ]
+    },
+    {
+      "name": "tailscale",
+      "path": "skills/building/tailscale",
       "targets": [
         "claude",
         "agents"

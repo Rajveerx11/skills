@@ -3,15 +3,15 @@
   "groupings": [
     {
       "title": "Building",
-      "skills": ["build-premium-website", "code-structure", "composio", "frontend-design-skill", "genmedia", "local-coder", "n8n", "paper-mcp", "scrapling", "trigger-dev"]
+      "skills": ["build-premium-website", "code-structure", "composio", "frontend-design-skill", "genmedia", "local-coder", "n8n", "paper-mcp", "scrapling", "tailscale", "trigger-dev"]
     },
     {
       "title": "Checking",
-      "skills": ["cost-reducer", "greploop", "playwright-skill", "roast", "scalability", "security", "task-to-pr"]
+      "skills": ["archify-review", "autofix", "code-review", "cost-reducer", "greploop", "playwright-skill", "roast", "scalability", "security", "task-to-pr"]
     },
     {
       "title": "Design",
-      "skills": ["design-taste-frontend", "impeccable", "paper-deck-style", "ui-ux-pro-max"]
+      "skills": ["archify", "design-taste-frontend", "impeccable", "paper-deck-style", "ui-ux-pro-max"]
     },
     {
       "title": "Sales",
@@ -19,15 +19,15 @@
     },
     {
       "title": "Video",
-      "skills": ["brag", "embedded-captions", "faceless-explainer", "general-video", "graphic-overlays", "hyperframes", "hyperframes-animation", "hyperframes-audio", "hyperframes-cli", "hyperframes-core", "hyperframes-creative", "hyperframes-keyframes", "hyperframes-media", "hyperframes-registry", "hyperframes-studio", "media-use", "motion-graphics", "pr-to-video", "product-launch-video", "remotion-to-hyperframes", "remotion-video-prompt", "shorts", "website-to-video"]
+      "skills": ["ai-video-editor", "brag", "creator-teardown", "embedded-captions", "faceless-explainer", "general-video", "graphic-overlays", "hyperframes", "hyperframes-animation", "hyperframes-audio", "hyperframes-cli", "hyperframes-core", "hyperframes-creative", "hyperframes-keyframes", "hyperframes-media", "hyperframes-registry", "hyperframes-studio", "media-use", "motion-graphics", "pr-to-video", "product-launch-video", "remotion-to-hyperframes", "remotion-video-prompt", "shorts", "website-to-video"]
     },
     {
       "title": "Workspace",
-      "skills": ["create-skill", "find-skills", "herdr", "learn-day", "obsidian-vault-tune-up", "plan-day", "ponytail", "purpose-discovery", "session-handoff", "skill-evolver", "visual-plan"]
+      "skills": ["create-skill", "find-skills", "herdr", "leaf", "learn-day", "obsidian-vault-tune-up", "plan-day", "ponytail", "purpose-discovery", "session-handoff", "skill-evolver", "visual-plan"]
     },
     {
       "title": "Writing",
-      "skills": ["agent-reach", "caveman", "frontend-slides", "learn-post", "linkedin-post-writer", "researcher", "resume-tailor", "slideshow", "slopmonster", "upwork", "upwork-proposal", "youtube-researcher"]
+      "skills": ["agent-reach", "caveman", "frontend-slides", "learn-post", "linkedin-marketing", "linkedin-post-writer", "researcher", "resume-tailor", "slideshow", "slopmonster", "upwork", "upwork-proposal", "youtube-researcher"]
     }
   ]
 }

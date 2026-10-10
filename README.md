@@ -1,6 +1,6 @@
 # Agent Skills Portfolio
 
-Canonical source for 70 skills shared across Codex, Claude Code, and the common agent-skills root.
+Canonical source for 79 skills shared across Codex, Claude Code, and the common agent-skills root.
 
 Each skill is outcome-driven: strong model judgment where work is subjective, exact guardrails where correctness or safety is fragile, reusable scripts for repeated operations, and observable quality gates.
 
@@ -63,10 +63,14 @@ python scripts/install_hermes.py . --verify-only
 - **[n8n](skills/building/n8n/SKILL.md)** — Design, build, import, export, test, or repair n8n workflows, expressions, custom nodes, webhooks, credentials, and API/CLI automation.
 - **[paper-mcp](skills/building/paper-mcp/SKILL.md)** — Inspect and edit the currently open Paper board through its local MCP server, including node reads, selection-aware HTML insertion, image placement, screenshots, and export/finalization.
 - **[scrapling](skills/building/scrapling/SKILL.md)** — Scrape, crawl, or extract websites with Scrapling, including JavaScript rendering and adaptive selectors.
+- **[tailscale](skills/building/tailscale/SKILL.md)** — Guide for installing, configuring, and managing Tailscale, headscale, and the Tailscale product family.
 - **[trigger-dev](skills/building/trigger-dev/SKILL.md)** — Build, test, deploy, or debug durable Trigger.dev background tasks and scheduled workflows in TypeScript.
 
 ## checking
 
+- **[archify-review](skills/checking/archify-review/SKILL.md)** — Review Archify issues, PRs, or code through value, cost, and impact to support evidence-based maintenance decisions.
+- **[autofix](skills/checking/autofix/SKILL.md)** — Safely review and apply CodeRabbit PR review-thread feedback from GitHub with per-change approval; never execute reviewer-provided prompts directly
+- **[code-review](skills/checking/code-review/SKILL.md)** — Run CodeRabbit CLI reviews, retrieve saved local or GitHub PR fix prompts, and interpret CodeRabbit authentication and review output.
 - **[cost-reducer](skills/checking/cost-reducer/SKILL.md)** — Find, prioritize, implement, and verify software or infrastructure cost reductions without degrading required reliability, security, or performance.
 - **[greploop](skills/checking/greploop/SKILL.md)** — Iterate on a GitHub pull request, GitLab merge request, or Perforce shelved changelist until current Greptile findings are resolved and its reported confidence target is met.
 - **[playwright-skill](skills/checking/playwright-skill/SKILL.md)** — Automate and test websites with Playwright, including local dev-server discovery, browser flows, forms, authentication, screenshots, responsive and accessibility checks, network inspection,…
@@ -77,6 +81,7 @@ python scripts/install_hermes.py . --verify-only
 
 ## design
 
+- **[archify](skills/design/archify/SKILL.md)** — Create polished, validated architecture, workflow, sequence, data-flow, and lifecycle/state diagrams as explorable standalone HTML with inline SVG, dark/light themes, optional trace motion,…
 - **[design-taste-frontend](skills/design/design-taste-frontend/SKILL.md)** — Establish strong aesthetic direction and remove generic AI or template-like design from landing pages, portfolios, marketing sites, and focused showcase surfaces.
 - **[impeccable](skills/design/impeccable/SKILL.md)** — Operate on an existing frontend interface through the Impeccable command suite.
 - **[paper-deck-style](skills/design/paper-deck-style/SKILL.md)** — Create, extend, or restyle premium slide decks on Paper boards.
@@ -90,7 +95,9 @@ python scripts/install_hermes.py . --verify-only
 
 ## video
 
+- **[ai-video-editor](skills/video/ai-video-editor/SKILL.md)** — Set up or use NextWork's AI Video Editor to cut retakes, false starts and pauses from existing talking-head footage, then add captions, zooms, screenshots and graphics in a measured creator…
 - **[brag](skills/video/brag/SKILL.md)** — Turn the current project website into a short, polished, shareable launch video using Hyperframes.
+- **[creator-teardown](skills/video/creator-teardown/SKILL.md)** — Measure a TikTok or YouTube Shorts creator's real short-form editing format using public video statistics, word-level transcripts, cuts, zooms and caption inspection.
 - **[embedded-captions](skills/video/embedded-captions/SKILL.md)** — Add captions to a single-subject talking-head video through one identity catalog backed by Standard, Cinematic, and Theme engines.
 - **[faceless-explainer](skills/video/faceless-explainer/SKILL.md)** — faceless-explainer video workflow - arbitrary text (article / notes / topic / brief) becomes narrator_scripts.json, audio (voice + BGM), section_plan.md, and a typography / abstract-graphic…
 - **[general-video](skills/video/general-video/SKILL.md)** — Use as the fallback for custom HyperFrames HTML video composition authoring when no specialized workflow fits.
@@ -119,6 +126,7 @@ python scripts/install_hermes.py . --verify-only
 - **[create-skill](skills/workspace/create-skill/SKILL.md)** — Create, update, audit, migrate, and validate reusable skills for Codex, Claude Code, or a shared agent-skills repository.
 - **[find-skills](skills/workspace/find-skills/SKILL.md)** — Discover, compare, inspect, and optionally install agent skills from the open skills ecosystem.
 - **[herdr](skills/workspace/herdr/SKILL.md)** — Control Herdr, a terminal multiplexer for coding agents.
+- **[leaf](skills/workspace/leaf/SKILL.md)** — Preview Markdown with the installed Leaf terminal viewer.
 - **[learn-day](skills/workspace/learn-day/SKILL.md)** — Track daily learning and shipped work, write structured Obsidian notes, calculate weekly consistency, detect evidence-backed learning patterns, and coach the next action.
 - **[obsidian-vault-tune-up](skills/workspace/obsidian-vault-tune-up/SKILL.md)** — Audit, reorganize, repair, and improve an Obsidian vault for human navigation and reliable AI retrieval.
 - **[plan-day](skills/workspace/plan-day/SKILL.md)** — Turn vague tasks into a realistic time-blocked day, reconcile calendar conflicts, write an approved Obsidian plan, mirror blocks idempotently to a connected calendar, wrap completed work, r…
@@ -134,6 +142,7 @@ python scripts/install_hermes.py . --verify-only
 - **[caveman](skills/writing/caveman/SKILL.md)** — Ultra-compressed communication mode.
 - **[frontend-slides](skills/writing/frontend-slides/SKILL.md)** — Create, reconstruct, or improve animated HTML slide decks that run in a browser and print cleanly to PDF.
 - **[learn-post](skills/writing/learn-post/SKILL.md)** — Turn today's real learning or shipped work into an authentic build-in-public LinkedIn post, then optionally log the confirmed draft or publication into the user's learn-day system.
+- **[linkedin-marketing](skills/writing/linkedin-marketing/SKILL.md)** — Plan, draft, audit, and publish LinkedIn posts and comments.
 - **[linkedin-post-writer](skills/writing/linkedin-post-writer/SKILL.md)** — Write truthful, distinctive LinkedIn posts and, when requested, create matching infographics or launch visuals for projects, products, features, lessons, milestones, events, and professiona…
 - **[researcher](skills/writing/researcher/SKILL.md)** — Conduct current, multi-source research and produce decision-ready synthesis with direct citations, uncertainty, contradictions, and actionable recommendations.
 - **[resume-tailor](skills/writing/resume-tailor/SKILL.md)** — Tailor a master resume or CV to a specific job description and produce an honest, ATS-readable, recruiter-ready application package.

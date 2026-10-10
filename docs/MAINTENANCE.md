@@ -8,25 +8,25 @@ Managed system skills, plugin caches, package-manager content, credentials, runt
 
 ## Current inventory
 
-The manifest contains 70 unique skills across seven categories:
+The manifest contains 79 unique skills across seven categories. See [Local Skill Import](LOCAL_SKILL_IMPORT.md) for the latest additions, provenance, exclusions, and validation scope:
 
 | Category | Skills |
 |---|---:|
-| building | 10 |
-| checking | 7 |
-| design | 4 |
+| building | 11 |
+| checking | 10 |
+| design | 5 |
 | sales | 3 |
-| video | 23 |
-| workspace | 11 |
-| writing | 12 |
+| video | 25 |
+| workspace | 12 |
+| writing | 13 |
 
 Install-target counts overlap because one skill may target more than one root:
 
 | Target | Direct manifest skills |
 |---|---:|
-| Codex | 48 |
-| Claude Code | 52 |
-| Common agent root | 29 |
+| Codex | 49 |
+| Claude Code | 59 |
+| Common agent root | 38 |
 
 `skills-manifest.json` is the source of truth for these mappings. `skills.sh.json` is the source of truth for Hermes category groupings.
 
@@ -102,7 +102,7 @@ Keep the receipt until the updated portfolio has been exercised successfully. Re
 ## Pre-push checklist
 
 - Repository working tree contains only intended changes.
-- Manifest and Hermes groupings contain the same 70 unique names.
+- Manifest and Hermes groupings contain the same 79 unique names.
 - README catalog was regenerated.
 - Documentation relative links pass.
 - Secret scan is clean.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Creator Teardown"
+  short_description: "Measure a creator's short-form editing style"
+  default_prompt: "Use $creator-teardown to measure this creator's editing style."

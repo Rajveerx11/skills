@@ -1,0 +1,4 @@
+interface:
+  display_name: "Archify"
+  short_description: "Create validated explorable technical diagrams"
+  default_prompt: "Use $archify to create a validated diagram of this system."
