@@ -1,6 +1,7 @@
 ---
 name: design-taste-frontend
-description: Establish strong aesthetic direction and remove generic AI or template-like design from landing pages, portfolios, marketing sites, and focused showcase surfaces. Use when the core problem is visual taste, a signature concept, anti-slop art direction, or translating a subjective brief into distinctive frontend implementation. Not for general app UI audits, dataset-backed pattern lookup, or full premium-site scaffolding.
+description: "Explicit use only. Optional visual direction for a new marketing site or portfolio."
+disable-model-invocation: true
 ---
 
 # Design Taste Frontend

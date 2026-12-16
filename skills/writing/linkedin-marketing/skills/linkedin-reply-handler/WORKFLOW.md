@@ -1,7 +1,9 @@
 ---
 name: linkedin-reply-handler
-description: "Draft a reply to one LinkedIn comment from its URL, or sweep a whole thread from just the post URL and draft a reply to every comment worth answering, in one batch. Use for replying to a comment, following an author reply, or clearing all comments on a post. Resolves the correct parentComment (LinkedIn flattens threads to 2 levels), filters low-value comments before a sweep, and posts via Publora on approval. Not for top-level comments (use linkedin-comment-drafter)."
+description: "Draft a reply to one LinkedIn comment from its URL, or sweep a whole thread from just the post URL and draft a reply to every comment worth answering, in one batch. Use for replying to a comment, following an author reply, or clearing all comments on a post. Resolves the correct parentComment (LinkedIn flattens threads to 2 levels), filters low-value comments before a sweep, and posts via Publora on explicit publication authorization. Not for top-level comments (use linkedin-comment-drafter)."
 ---
+
+Approval of wording never authorizes an external action. Every posting, scheduling, reaction, cancellation or reply below needs an explicit request for that action and the workspace approval checks in the parent skill. Default to a draft.
 
 # LinkedIn Reply Handler
 
@@ -40,7 +42,7 @@ Either shape works:
 - A filtered roster: how many comments were fetched, how many were filtered out and why, how many drafts follow
 - One reply draft per comment worth replying to (150-300 chars each), each tagged with its target comment, the correct `parentComment` URN, and a reaction suggestion
 - A single batch approval card covering every draft
-- On approval, posts all of them (reaction + reply, per comment)
+- On explicit publication authorization, posts all of them (reaction + reply, per comment)
 
 ## Steps — single comment
 
@@ -54,7 +56,7 @@ Either shape works:
 4. **Draft the reply.** Follow the engagement templates in `references/reply-templates.md`. If the counterpart asked a question, answer it directly. If they pushed back, concede then sharpen.
 5. **Humanizer pass.** Scrub 2026 AI vocab by density, cap em dashes (about one per 100 words), fix only machine-flat rhythm and never manufacture sentence-length variance. Canonical rules: `linkedin-humanizer` V3.
 6. **Approval card.** Include thread preview (who said what in last 3 turns), the draft, reaction suggestion, and the parentComment URN we'll send.
-7. **On approval.** Call `lib.publish(kind="reply", draft_text=<approved>, target_url=<comment_url>, post_urn=<urn>, platform_id=<id>, parent_comment=<top_level_comment_urn>, reaction_type=<chosen>)`. The wrapper handles Publora / manual / diy routing.
+7. **On explicit publication authorization.** Call `lib.publish(kind="reply", draft_text=<approved>, target_url=<comment_url>, post_urn=<urn>, platform_id=<id>, parent_comment=<top_level_comment_urn>, reaction_type=<chosen>)`. The wrapper handles Publora / manual / diy routing.
 
 ## Steps — whole thread
 
@@ -68,7 +70,7 @@ Same voice-profile-first rule applies. Then:
 6. **Compute the parentComment URN for each draft.** Use `lib.url_parser.build_parent_comment_urn(post_urn, top_level_comment_id)` — always the TOP-level comment's id, never an intermediate reply's id, per the flattening gotcha below. Sweeping many comments at once makes it easy to mix up which id is "top-level" — double check each entry's `top_level_comment_id` before building its URN.
 7. **Humanizer pass.** Same scrub as single-comment mode, run per draft.
 8. **One batch approval card.** Present every surviving draft together: for each, the commenter's name, a short quote of what they said, the drafted reply, the reaction suggestion, and the parentComment URN. Show the filter summary from step 4 above the drafts so the user can sanity-check what got skipped. Wait for one explicit approval — the user can approve all, or call out specific ones to skip or edit.
-9. **On approval, publish each one.** For each approved draft, call `lib.publish(...)` the same way single-comment mode does. React before replying on each comment. If the user approved only some drafts, publish only those.
+9. **On explicit publication authorization, publish each one.** For each approved draft, call `lib.publish(...)` the same way single-comment mode does. React before replying on each comment. If the user approved only some drafts, publish only those.
 
 ## The flattening gotcha (both modes)
 

@@ -1,7 +1,11 @@
 ---
 name: ai-video-editor
-description: Set up or use NextWork's AI Video Editor to cut retakes, false starts and pauses from existing talking-head footage, then add captions, zooms, screenshots and graphics in a measured creator style. Use for "set up the editor", "run the editor doctor", "cut my video", "edit my video like @creator", "now style it", or editing-taste corrections. Not for generating a video from scratch or general topic research.
+description: "Explicit Windows NextWork editing requests only. Check the editor installation first."
+disable-model-invocation: true
+platforms: [windows]
 ---
+
+Windows-only compatibility entry. On Linux, skip this workflow. On Windows, verify the referenced runtime and paths before use. Do not install or start anything to satisfy a missing prerequisite without authorization.
 
 # AI Video Editor
 
@@ -54,7 +58,6 @@ Report actual errors rather than claiming success. Remotion's company license is
 
 - Optimize for: an approved cut and styled edit of existing footage using the installed NextWork editor
 - Freedom: Medium. Adapt editing choices; preserve source footage, transcript verification, stills approval, and explicit authorization for paid services.
-- Autonomy: inspect available context first, infer low-risk details, choose strong defaults, and finish the authorized workflow end to end. Ask only when a choice materially changes outcome, risk, cost, or irreversible state.
 - Quality gate: installed editor readiness is verified; cut and transcript are approved before styling; render and source protection are verified. Revise once when any gate is weak.
 - Learning: after explicit feedback or measurable results, record explicit editing preferences and reproduced pipeline failures through `skill-evolver`. Never self-edit from silence, a single unverified outcome, or model self-rating.
 <!-- skill-evolver:adaptive-end -->

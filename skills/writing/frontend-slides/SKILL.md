@@ -1,6 +1,6 @@
 ---
 name: frontend-slides
-description: Create, reconstruct, or improve animated HTML slide decks that run in a browser and print cleanly to PDF. Use for talks, pitches, lessons, demos, web presentations, or PPT/PPTX-to-web reconstruction. Provides a reusable standalone HTML scaffold with keyboard navigation, fragments, progress, responsive scaling, reduced motion, and print styles. Use the dedicated slideshow/HyperFrames skill instead when the user explicitly wants HyperFrames manifests, branches, or presenter runtime.
+description: "Create printable HTML browser slides. Use HyperFrames for interactive timeline decks."
 ---
 
 # Frontend Slides

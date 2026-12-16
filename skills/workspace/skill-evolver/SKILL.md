@@ -1,7 +1,9 @@
 ---
 name: skill-evolver
-description: Audit, enhance, learn from, validate, and synchronize Codex and Claude skills. Use when creating or improving skills at scale, reducing repeated human work, adding advanced-model creative freedom, learning from explicit feedback or measurable outcomes, resolving drift between global skill copies and a Git repository, or preparing a tested skill release. Uses evidence-gated evolution; never silently rewrites skills from weak signals.
+description: "Audit, maintain or sync a cross-agent skill portfolio. Start with a read-only comparison."
 ---
+
+Default to a read-only audit. For authoring, consult create-skill. For explicit source discovery, consult find-skills. Review each manifest destination and compare local edits before release. Never remove independent directories or update an active installation mid-task.
 
 # Skill Evolver
 
@@ -105,12 +107,12 @@ python scripts/build_manifest.py <repo-root>
 python scripts/build_manifest.py <repo-root> --apply
 python scripts/render_catalog.py <repo-root> --apply
 python scripts/run_release_checks.py <repo-root>
-python scripts/sync_portfolio.py <repo-root> --prune --details
-python scripts/sync_portfolio.py <repo-root> --apply --prune
+python scripts/sync_portfolio.py <repo-root> --details
+python scripts/sync_portfolio.py <repo-root> --apply
 python scripts/sync_portfolio.py <repo-root> --verify-only
 ```
 
-Dry-run manifest generation and exact sync first. Applied sync stages all
+Preview manifest generation and the sync plan first. Only listed skill directories belong to this portfolio. Review local-only files before any explicit file pruning. Applied sync stages all
 changes, creates a timestamped backup plus receipt for every overwritten or
 pruned file, excludes runtime learning, uses atomic file replacement, rolls
 back the transaction on failure, and verifies the full manifest afterward.
@@ -130,7 +132,6 @@ Report:
 
 - Optimize for: a safer, more autonomous, validated skill portfolio that improves from evidence without silent drift
 - Freedom: Medium. Adapt enhancements to each motive; preserve user authority, managed-file boundaries, safety contracts, validation, and rollback.
-- Autonomy: inspect available context first, infer low-risk details, choose strong defaults, and finish the authorized workflow end to end. Ask only when a choice materially changes outcome, risk, cost, or irreversible state.
 - Quality gate: every skill has a purpose-specific profile; structural and representative behavior tests pass; canonical and installed copies match with backups. Revise once when any gate is weak.
 - Learning: after explicit feedback or measurable results, record explicit feedback, reproduced defects, and measured outcomes promoted through evidence gates through `skill-evolver`. Never self-edit from silence, a single unverified outcome, or model self-rating.
 <!-- skill-evolver:adaptive-end -->

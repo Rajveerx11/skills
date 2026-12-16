@@ -1,6 +1,6 @@
 ---
 name: embedded-captions
-description: 'Add captions to a single-subject talking-head video through one identity catalog backed by Standard, Cinematic, and Theme engines. Supports a quiet verbatim rail with a scarce embedded climax, fully scene-embedded cinematic typography, and VFX-grade themed constitutions. Use for captions, subtitles, embedded or cinematic captions, VFX captions, 炸/特效/酷炫字幕, a named catalog identity, or top-tier caption motion. Route by identity, never by backend mode. Default to the readable `anchor` identity for ordinary speech; embedding every word is usually wrong. Pipeline: transcription, HyperFrames background-removal matte, HTML render, ffmpeg composite. Requires HyperFrames and suitable single-subject footage.'
+description: "Add timed rail and embedded captions to existing single-speaker footage."
 ---
 
 # Embedded Captions

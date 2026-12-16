@@ -191,6 +191,16 @@ class SkillEvolverTests(unittest.TestCase):
         self.assertIn("youtube short", shorts_description)
         self.assertIn("youtube short", launch_description)
 
+    def test_manual_skill_policy_is_consistent(self) -> None:
+        repo = HERE.parents[3]
+        if not (repo / "skills-manifest.json").is_file():
+            self.skipTest("Only check the complete portfolio")
+        for path in (repo / "skills").glob("*/*/SKILL.md"):
+            header = path.read_text(encoding="utf-8").split("---", 2)[1]
+            metadata = (path.parent / "agents/openai.yaml").read_text(encoding="utf-8")
+            self.assertEqual("disable-model-invocation: true" in header,
+                             "allow_implicit_invocation: false" in metadata, path)
+
     def test_repository_readme_matches_catalog_renderer(self) -> None:
         repo = HERE.parents[3]
         readme = repo / "README.md"

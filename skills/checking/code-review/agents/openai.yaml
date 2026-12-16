@@ -2,3 +2,5 @@ interface:
   display_name: "CodeRabbit Code Review"
   short_description: "Run scoped reviews and interpret CodeRabbit results"
   default_prompt: "Use $code-review to review this change with CodeRabbit."
+policy:
+  allow_implicit_invocation: false

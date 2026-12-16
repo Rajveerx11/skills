@@ -1,6 +1,6 @@
 ---
 name: obsidian-vault-tune-up
-description: Audit, reorganize, repair, and improve an Obsidian vault for human navigation and reliable AI retrieval. Use when the user asks to clean up a vault, repair links, reduce duplicate or orphan notes, design maps of content, normalize metadata, improve searchability, or make an Obsidian knowledge base safer for model context.
+description: "Audit a vault for navigation issues. Repair only within a separately authorized scope."
 ---
 
 # Obsidian Vault Tune-Up

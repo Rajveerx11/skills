@@ -2,3 +2,5 @@ interface:
   display_name: "Purpose Discovery"
   short_description: "Find a practical use case before adopting a tool"
   default_prompt: "Use $purpose-discovery to test whether this idea solves a real recurring need."
+policy:
+  allow_implicit_invocation: false

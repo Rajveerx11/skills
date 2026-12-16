@@ -1,7 +1,9 @@
 ---
 name: genmedia
-description: Use the genmedia CLI to discover, inspect, price, run, queue, download, and manage fal.ai media endpoints. Trigger for genmedia or fal CLI requests, model search, endpoint schema inspection, image/video/audio/3D generation through fal.ai, async request tracking, fal uploads, or importing downloaded results into a compatible local media app.
+description: "Use the genmedia CLI for a requested fal.ai job, quote or download."
 ---
+
+Check that the genmedia command is available before quoting execution. Stop at a plan when the CLI or required cost authorization is missing.
 
 # genmedia CLI
 

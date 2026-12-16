@@ -1,12 +1,7 @@
 ---
 name: hyperframes-studio
-description: >
-  Use when building or editing a HyperFrames project that people open in
-  Studio: how the timeline should be laid out so it reads well (one caption
-  track, one element kind per track, every scene a sub-composition) and where
-  captions and key content may sit (safe zones). Don't use for how to perform an
-  individual edit (split, trim, retime, volume, copy, swap): that is
-  `creator-editing-recipes.md` in `/hyperframes-core`.
+description: "Explicit use only. Editable scene and track conventions for HyperFrames Studio."
+disable-model-invocation: true
 ---
 
 # HyperFrames Studio conventions
@@ -79,7 +74,6 @@ check that the timeline shows a base row, one row per scene host, one caption ro
 
 - Optimize for: a HyperFrames project whose timeline is readable and editable in Studio
 - Freedom: Medium for layout; preserve scene and track structure and safe zones.
-- Autonomy: inspect available context first, infer low-risk details, choose strong defaults, and finish the authorized workflow end to end. Ask only when a choice materially changes outcome, risk, cost, or irreversible state.
 - Quality gate: scenes appear as clear timeline units; captions and elements stay on suitable tracks; key content remains inside safe zones. Revise once when any gate is weak.
 - Learning: after explicit feedback or measurable results, record Studio usability feedback and layout defects through `skill-evolver`. Never self-edit from silence, a single unverified outcome, or model self-rating.
 <!-- skill-evolver:adaptive-end -->

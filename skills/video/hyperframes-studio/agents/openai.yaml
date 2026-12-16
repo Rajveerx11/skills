@@ -2,3 +2,5 @@ interface:
   display_name: "HyperFrames Studio"
   short_description: "Structure editable Studio project timelines"
   default_prompt: "Use $hyperframes-studio to make the composition easy to edit in Studio."
+policy:
+  allow_implicit_invocation: false

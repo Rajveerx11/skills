@@ -1,6 +1,7 @@
 ---
 name: upwork-proposal
-description: Evaluate an Upwork job and write one tailored, truthful proposal using the freelancer's verified proof. Use when the user shares a job post or URL and asks for an Upwork proposal, cover letter, screening answers, bid strategy, attachment plan, fit check, or help applying. Does not submit the proposal or contact the client without explicit authorization and a connected tool.
+description: "Explicit use only. Job-specific fit and proposal reference for the Upwork workflow."
+disable-model-invocation: true
 ---
 
 # Upwork Proposal Writer

@@ -24,11 +24,13 @@ Install-target counts overlap because one skill may target more than one root:
 
 | Target | Direct manifest skills |
 |---|---:|
-| Codex | 49 |
-| Claude Code | 59 |
-| Common agent root | 38 |
+| Codex (via shared root) | 0 |
+| Claude Code | 79 |
+| Common agent root | 79 |
 
 `skills-manifest.json` is the source of truth for these mappings. `skills.sh.json` is the source of truth for Hermes category groupings.
+
+The shared root supplies Codex. Unlisted skill directories remain independent even with `--prune`. Only use that flag after reviewing every extra file inside named skills. Keep the normal install non-pruning. Use a disposable home for sync tests. Preserve local Hermes variants and runtime links before updating Hermes.
 
 ## Release workflow
 
@@ -39,8 +41,8 @@ python skills/workspace/skill-evolver/scripts/build_manifest.py .
 python skills/workspace/skill-evolver/scripts/build_manifest.py . --apply
 python skills/workspace/skill-evolver/scripts/render_catalog.py . --apply
 python skills/workspace/skill-evolver/scripts/run_release_checks.py .
-python skills/workspace/skill-evolver/scripts/sync_portfolio.py . --prune --details
-python skills/workspace/skill-evolver/scripts/sync_portfolio.py . --apply --prune
+python skills/workspace/skill-evolver/scripts/sync_portfolio.py . --details
+python skills/workspace/skill-evolver/scripts/sync_portfolio.py . --apply
 python skills/workspace/skill-evolver/scripts/sync_portfolio.py . --verify-only
 ```
 

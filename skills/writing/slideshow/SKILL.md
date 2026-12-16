@@ -1,10 +1,7 @@
 ---
 name: slideshow
-description: >
-  Author a HyperFrames slideshow composition — a presentation, pitch deck, or
-  interactive deck with discrete slides, fragment reveals, branching sequences,
-  and hotspot navigation. Read when the request is to build or edit a slideshow,
-  presentation, or pitch deck as a HyperFrames composition.
+description: "Explicit use only. Interactive deck schema and presenter controls for HyperFrames."
+disable-model-invocation: true
 ---
 
 # Slideshow authoring contract

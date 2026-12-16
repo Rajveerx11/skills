@@ -1,7 +1,10 @@
 ---
 name: hyperframes-media
-description: Asset preprocessing for HyperFrames compositions — multi-provider TTS (HeyGen / ElevenLabs / Kokoro local), multi-provider BGM (Google Lyria / local MusicGen), Whisper transcription, background removal, and caption authoring. Use for npx hyperframes tts, bgm, transcribe, remove-background, voice/provider selection, music-mood prompting, captions / subtitles / lyrics / karaoke / per-word styling.
+description: "Explicit use only. Provider selection and asset preprocessing for HyperFrames media-use."
+disable-model-invocation: true
 ---
+
+Use media-use for asset selection. Choose a local provider unless remote processing and any associated cost are authorized. Check provider selection before running commands with automatic fallback.
 
 # HyperFrames Media
 

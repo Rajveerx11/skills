@@ -1,6 +1,7 @@
 ---
 name: find-skills
-description: Discover, compare, inspect, and optionally install agent skills from the open skills ecosystem. Use when the user asks how to add a capability, wants a skill for a task, asks what reusable workflows exist, wants alternatives to an installed skill, or needs help installing or updating skills across Codex, Claude Code, or another supported agent.
+description: "Explicit use only. Compare trusted skill sources for an explicit installation or discovery request."
+disable-model-invocation: true
 ---
 
 # Find Skills

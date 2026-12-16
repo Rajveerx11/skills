@@ -1,7 +1,11 @@
 ---
 name: local-coder
-description: Start, verify, reopen, or troubleshoot the user's local Qwen3-Coder model served by llama.cpp. Use when the user asks to launch the local coding model, start llama-server, open its WebUI, expose its OpenAI-compatible local endpoint, change the local context/port profile, or diagnose startup and resource failures.
+description: "Explicit Windows llama.cpp profile only. Requires Win32 process queries."
+disable-model-invocation: true
+platforms: [windows]
 ---
+
+Windows-only compatibility entry. On Linux, skip this workflow. On Windows, verify the referenced runtime and paths before use. Do not install or start anything to satisfy a missing prerequisite without authorization.
 
 # Local Coder
 

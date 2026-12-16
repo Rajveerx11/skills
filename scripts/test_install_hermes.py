@@ -49,6 +49,22 @@ class HermesInstallerTests(unittest.TestCase):
             self.assertEqual(verified.returncode, 0, verified.stdout + verified.stderr)
             self.assertTrue((dest / "building" / "sample" / "SKILL.md").is_file())
 
+    def test_refuses_to_replace_live_local_edits_and_links(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            repo = self.make_repo(root)
+            dest = root / ".hermes" / "skills" / "rajveer-skills"
+            self.assertEqual(self.run_installer(repo, dest, "--apply").returncode, 0)
+            skill = dest / "building" / "sample"
+            local = skill / "SKILL.md"
+            local.write_text("local revision", encoding="utf-8")
+            self.assertNotEqual(self.run_installer(repo, dest, "--apply").returncode, 0)
+            self.assertEqual(local.read_text(encoding="utf-8"), "local revision")
+            (skill / ".env").symlink_to(root / "private")
+            self.assertNotEqual(self.run_installer(repo, dest, "--apply").returncode, 0)
+            self.assertTrue((skill / ".env").is_symlink())
+            self.assertTrue(local.exists())
+
     def test_verify_detects_drift(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

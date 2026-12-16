@@ -1,7 +1,9 @@
 ---
 name: linkedin-comment-drafter
-description: "Draft a LinkedIn comment on someone else's post from its URL, or reshare (repost) it to your feed with optional commentary. Use when the user pastes a post URL and asks to comment, engage, be first commenter, or repost with their thoughts. Produces 1-3 variants in the user's voice, picks a reaction, and publishes via Publora on approval. Not for replying to existing comments (use linkedin-reply-handler)."
+description: "Draft a LinkedIn comment on someone else's post from its URL, or reshare (repost) it to your feed with optional commentary. Use when the user pastes a post URL and asks to comment, engage, be first commenter, or repost with their thoughts. Produces 1-3 variants in the user's voice, picks a reaction, and publishes via Publora on explicit publication authorization. Not for replying to existing comments (use linkedin-reply-handler)."
 ---
+
+Approval of wording never authorizes an external action. Every posting, scheduling, reaction, cancellation or reply below needs an explicit request for that action and the workspace approval checks in the parent skill. Default to a draft.
 
 # LinkedIn Comment Drafter
 
@@ -38,7 +40,7 @@ Then waits for user approval. On "post", calls Publora to react + comment.
 4. **Draft comment variants.** Pick 2-3 templates from `references/comment-templates.md` that fit the post's topic. Fill them with user-voice phrasing.
 5. **Run the humanizer pass.** Scrub 2026 AI vocab by paragraph density, cap em dashes (about one per 100 words, never swap one for a period), fix only machine-flat rhythm without manufacturing variance, and add an odd-precision number with a named referent if missing. Canonical rules: `linkedin-humanizer` V3.
 6. **Present drafts for approval** using `lib.approval.render_approval_card`. Include: target URL, each variant, reaction suggestion, a one-line "why this template fits".
-7. **On approval.** Call `lib.publish(kind="comment", draft_text=<approved>, target_url=<post_url>, post_urn=<urn>, platform_id=<id>, reaction_type=<chosen>)`. The wrapper handles Publora / manual / diy routing.
+7. **On explicit publication authorization.** Call `lib.publish(kind="comment", draft_text=<approved>, target_url=<post_url>, post_urn=<urn>, platform_id=<id>, reaction_type=<chosen>)`. The wrapper handles Publora / manual / diy routing.
 
 ## Reshare mode (repost with your thoughts)
 
@@ -57,7 +59,7 @@ this when the ask is "repost", "reshare", or "share this with my network".
    just wants to amplify.
 3. **Present for approval** with the original post URL and the drafted commentary
    (or "plain reshare, no commentary").
-4. **On approval.** Call `lib.repost(post_url, commentary=<approved or None>)`.
+4. **On explicit publication authorization.** Call `lib.repost(post_url, commentary=<approved or None>)`.
    The wrapper resolves the correct `shareUrn` from Apify (do not hand-convert an
    `activity` id, the share id can differ), refuses posts with resharing off, and
    routes Publora / manual / diy. Manual tier returns copy-paste steps ("Repost

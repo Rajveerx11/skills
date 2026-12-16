@@ -1,6 +1,7 @@
 ---
 name: archify-review
-description: Review Archify issues, PRs, or code through value, cost, and impact to support evidence-based maintenance decisions. Use for issue triage, change reviews, and code quality assessments.
+description: "Explicit use only. Archify maintainer reference for issue value, cost and impact."
+disable-model-invocation: true
 ---
 
 # Archify Review
@@ -24,7 +25,6 @@ For repository-specific review and contribution requirements, consult [REVIEWING
 
 - Optimize for: an evidence-based maintenance decision balancing value, cost, and impact
 - Freedom: Medium. Adapt review depth; preserve target revision, repository rules, evidence, and review-only boundaries.
-- Autonomy: inspect available context first, infer low-risk details, choose strong defaults, and finish the authorized workflow end to end. Ask only when a choice materially changes outcome, risk, cost, or irreversible state.
 - Quality gate: the real problem and affected users are established; cost and impact are grounded in source evidence; recommendation names important uncertainties. Revise once when any gate is weak.
 - Learning: after explicit feedback or measurable results, record verified maintenance outcomes and explicit review feedback through `skill-evolver`. Never self-edit from silence, a single unverified outcome, or model self-rating.
 <!-- skill-evolver:adaptive-end -->

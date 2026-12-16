@@ -1,19 +1,6 @@
 ---
 name: tailscale
-description: >-
-  Guide for installing, configuring, and managing Tailscale, headscale, and the
-  Tailscale product family. Covers core mesh VPN (exit nodes, subnet routers,
-  access controls, SSH, MagicDNS), Docker and Kubernetes integration, CI/CD
-  pipelines, ephemeral nodes, infrastructure access, site-to-site networking,
-  app connectors, Aperture (AI/LLM gateway for governance, cost control, usage
-  visibility), device posture, MDM, SCIM provisioning, SSH and kubectl session
-  recording, tsrecorder, Taildrop, Tailscale Serve, Funnel, and building Go
-  applications that embed Tailscale via the tsnet library. Use when someone
-  asks about Tailscale networking, mesh VPN, VPN replacement, containers,
-  Kubernetes operator, CI/CD runners, device management, session recording,
-  audit logging, LLM API access, AI cost control, file sharing, exposing
-  internal services, or writing a Go program that joins a tailnet as its own
-  device — even when they describe the scenario without naming the product.
+description: "Configure or troubleshoot Tailscale, headscale, tailnet access policies or clients."
 ---
 
 # Tailscale
@@ -273,7 +260,6 @@ Read the reference file that matches the user's question. Each file is self-cont
 
 - Optimize for: correct, least-privilege Tailscale guidance or authorized configuration using current documentation
 - Freedom: Medium. Adapt deployment recommendations; preserve grants-first policies, live schema verification, and authorization before network changes.
-- Autonomy: inspect available context first, infer low-risk details, choose strong defaults, and finish the authorized workflow end to end. Ask only when a choice materially changes outcome, risk, cost, or irreversible state.
 - Quality gate: recommendations match the actual network scenario; commands and configuration keys are verified; access scope and exposure risks are explicit. Revise once when any gate is weak.
 - Learning: after explicit feedback or measurable results, record reproduced connectivity failures and verified configuration outcomes through `skill-evolver`. Never self-edit from silence, a single unverified outcome, or model self-rating.
 <!-- skill-evolver:adaptive-end -->

@@ -1,7 +1,11 @@
 ---
 name: creator-teardown
-description: Measure a TikTok or YouTube Shorts creator's real short-form editing format using public video statistics, word-level transcripts, cuts, zooms and caption inspection. Use for "break down @creator", "analyse this creator", "what is their editing style", or producing style.json for NextWork's AI Video Editor. Not for general topic research, editing raw footage, or inventing performance claims.
+description: "Explicit Windows NextWork creator-style measurements only. Check the local tool installation."
+disable-model-invocation: true
+platforms: [windows]
 ---
+
+Windows-only compatibility entry. On Linux, skip this workflow. On Windows, verify the referenced runtime and paths before use. Do not install or start anything to satisfy a missing prerequisite without authorization.
 
 # Creator Teardown
 
@@ -28,7 +32,6 @@ Read [references/workflow.md](references/workflow.md), then run the installed Ne
 
 - Optimize for: a sourced, measured creator format report and style.json for the installed editor
 - Freedom: Medium. Adapt sampling; preserve public access, median controls, verbatim transcripts, and visual measurement.
-- Autonomy: inspect available context first, infer low-risk details, choose strong defaults, and finish the authorized workflow end to end. Ask only when a choice materially changes outcome, risk, cost, or irreversible state.
 - Quality gate: samples have verified public provenance; editing measurements come from real footage; report separates evidence from unavailable data. Revise once when any gate is weak.
 - Learning: after explicit feedback or measurable results, record verified measurement corrections and explicit style feedback through `skill-evolver`. Never self-edit from silence, a single unverified outcome, or model self-rating.
 <!-- skill-evolver:adaptive-end -->

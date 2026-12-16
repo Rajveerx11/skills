@@ -1,6 +1,6 @@
 ---
 name: cost-reducer
-description: Find, prioritize, implement, and verify software or infrastructure cost reductions without degrading required reliability, security, or performance. Use for cloud bills, database/query cost, compute sizing, storage and egress, observability spend, CI usage, bundles/images, managed-service comparisons, unit economics, budgets, or FinOps reviews.
+description: "Compare measured cost per successful operation against a comparable baseline."
 ---
 
 # Cost Reducer
@@ -26,6 +26,10 @@ Read only the relevant reference:
 - [services-and-finops.md](services-and-finops.md) for vendors, observability, and unit economics.
 
 Treat all prices and percentage examples in references as illustrative. Verify current official pricing for the exact provider, region, tier, and date.
+
+## Coding agents
+
+Compare identical tasks with fixed model settings. Count retries, context preparation and failed attempts. Report verified passes, time, and tokens per successful task by host. Mark missing usage unknown and zero-success rates undefined. Keep cached tokens separate from billed spend. In Hermes, use local-agent-ops for live paired trials.
 
 ## Build the opportunity register
 

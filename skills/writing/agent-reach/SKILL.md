@@ -1,7 +1,9 @@
 ---
 name: agent-reach
-description: Retrieve current public content from web pages and supported internet platforms through Agent Reach's multi-backend router. Use when a request requires searching, opening, or collecting material from Twitter/X, Reddit, Facebook, Instagram, YouTube, GitHub, Bilibili, XiaoHongShu, Xiaoyuzhou, LinkedIn/jobs, V2EX, RSS, or a shared URL. Use alongside a research/synthesis skill when the user needs analysis. Not for posting, liking, commenting, messaging, or bypassing login and privacy controls.
+description: "Retrieve public content through a named Agent Reach backend when native search cannot supply it."
 ---
+
+For a single accessible URL, use the available source reader. Check for the Agent Reach CLI before using its backends. If absent, use an authorized alternative.
 
 # Agent Reach
 

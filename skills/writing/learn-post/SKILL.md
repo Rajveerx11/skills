@@ -1,6 +1,7 @@
 ---
 name: learn-post
-description: Turn today's real learning or shipped work into an authentic build-in-public LinkedIn post, then optionally log the confirmed draft or publication into the user's learn-day system. Use for "/learn-post", "write a LinkedIn post about what I learned", "turn today's learning into a post", or "ship today's learning". Produces grounded copy, one alternate hook, and a specific visual direction without inventing results.
+description: "Explicit use only. Turn verified learning notes into input for a LinkedIn draft."
+disable-model-invocation: true
 ---
 
 # Learn Post

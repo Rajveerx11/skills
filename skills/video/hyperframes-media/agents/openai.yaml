@@ -3,4 +3,4 @@ interface:
   short_description: "Prepare voice, music, transcripts, and media"
   default_prompt: "Use $hyperframes-media to prepare and validate the voice, music, transcription, captions, or media assets this project needs."
 policy:
-  allow_implicit_invocation: true
+  allow_implicit_invocation: false

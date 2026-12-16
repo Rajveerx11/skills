@@ -1,6 +1,7 @@
 ---
 name: paper-deck-style
-description: Create, extend, or restyle premium slide decks on Paper boards. Use for keynote-like presentations that need a coherent visual system, concise story, editable diagrams or UI, restrained animation, section rhythm, and rendered slide QA. Preserve an existing deck's visual fingerprint unless the user asks for a redesign.
+description: "Explicit use only. Slide composition reference for a deck on a Paper board."
+disable-model-invocation: true
 ---
 
 # Paper Deck Style

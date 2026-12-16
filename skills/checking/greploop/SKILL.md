@@ -1,6 +1,6 @@
 ---
 name: greploop
-description: Iterate on a GitHub pull request, GitLab merge request, or Perforce shelved changelist until current Greptile findings are resolved and its reported confidence target is met. Use when the user asks to run a Greptile review loop, clear Greptile comments, or bring a reviewed change set to 5/5 without hiding valid findings or weakening tests.
+description: "Handle an explicitly requested Greptile feedback cycle for an existing change."
 ---
 
 # Greploop
@@ -36,8 +36,8 @@ Read the surrounding code and tests before classifying. Never dismiss a finding 
 3. Preserve public contracts and acceptance criteria; avoid unrelated cleanup.
 4. Run focused tests, then required format/lint/typecheck/build checks.
 5. Review the new diff for unintended changes.
-6. Commit and push, or re-shelve, using repository conventions.
-7. Reply to threads with concise evidence when provider policy expects it. Resolve a thread only after the fix is published or the evidence-backed rejection is documented.
+6. Without explicit authorization to publish, stop at the verified local patch. Otherwise follow the repository’s commit, push or re-shelving rules.
+7. Reply or resolve only when those actions are explicitly authorized. Resolve a thread only after the fix is published or the evidence-backed rejection is documented.
 
 Consequential changes that exceed the ticket, alter architecture, or conflict with reviewer advice require user direction.
 

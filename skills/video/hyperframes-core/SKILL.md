@@ -1,6 +1,7 @@
 ---
 name: hyperframes-core
-description: HyperFrames HTML composition contract. Use for composition structure, data attributes, clips, tracks, sub-compositions, variables, media playback, deterministic render rules, and validation of minimal renderable projects.
+description: "Explicit use only. HyperFrames composition structure, clip timing and registration reference."
+disable-model-invocation: true
 ---
 
 # HyperFrames Core

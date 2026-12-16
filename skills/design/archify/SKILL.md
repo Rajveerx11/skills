@@ -136,7 +136,6 @@ Return the checked HTML path, diagram type, validation summary, specification/ar
 
 - Optimize for: a validated, explorable diagram grounded in verified system facts
 - Freedom: High for visual composition; preserve schema contracts, deterministic delivery, and separate browser and perceptual evidence.
-- Autonomy: inspect available context first, infer low-risk details, choose strong defaults, and finish the authorized workflow end to end. Ask only when a choice materially changes outcome, risk, cost, or irreversible state.
 - Quality gate: specification matches the requested topology; all required artifact checks pass; browser and visual review status are reported truthfully. Revise once when any gate is weak.
 - Learning: after explicit feedback or measurable results, record explicit layout feedback and validated geometry failures through `skill-evolver`. Never self-edit from silence, a single unverified outcome, or model self-rating.
 <!-- skill-evolver:adaptive-end -->

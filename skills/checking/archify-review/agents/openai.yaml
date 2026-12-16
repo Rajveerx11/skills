@@ -2,3 +2,5 @@ interface:
   display_name: "Archify Review"
   short_description: "Assess maintenance value, cost, and impact"
   default_prompt: "Use $archify-review to assess this Archify change."
+policy:
+  allow_implicit_invocation: false

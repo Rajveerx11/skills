@@ -3,6 +3,8 @@ name: linkedin-employee-advocacy
 description: "Stand up and run a LinkedIn employee advocacy program for a marketing or sales team. Covers 14-day launch playbook, brand-guideline governance, per-post time budget, cadence benchmarks, and team ROI (reach, engagement, pipeline). Triggers on \"employee advocacy\", \"get the team posting\", \"scale LinkedIn across team\", \"advocacy ROI\". Not for planning one person's own calendar (use linkedin-content-planner)."
 ---
 
+Approval of wording never authorizes an external action. Every posting, scheduling, reaction, cancellation or reply below needs an explicit request for that action and the workspace approval checks in the parent skill. Default to a draft.
+
 # LinkedIn Employee Advocacy
 
 Stand up a marketing-team LinkedIn advocacy program that scales without killing authenticity. Employee posts get **8x more engagement** than brand-page posts — this skill operationalizes that advantage.
@@ -125,4 +127,4 @@ Stand up a marketing-team LinkedIn advocacy program that scales without killing 
 - `linkedin-content-planner` — each team member gets their own pillar mix
 - `linkedin-thread-monitor` — track which team members' comments drive author replies
 - `linkedin-engager-analytics` — see who's engaging with each team member's posts
-- `linkedin-comment-drafter` — its **reshare mode** is how team members amplify a brand or colleague post to their own feed with a short take (`lib.repost(post_url, commentary)` on approval); the cleanest advocacy action after an original post
+- `linkedin-comment-drafter` — its **reshare mode** is how team members amplify a brand or colleague post to their own feed with a short take (`lib.repost(post_url, commentary)` on explicit publication authorization); the cleanest advocacy action after an original post

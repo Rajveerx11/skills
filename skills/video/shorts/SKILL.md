@@ -1,14 +1,6 @@
 ---
 name: shorts
-description: >
-  Turn a recent feature of the current project into a finished YouTube Short
-  or long-form channel video plus publishing metadata. Use when the user
-  explicitly asks for a YouTube Short, types "/shorts", or wants a video about
-  something shipped in the current project. This route takes precedence for an
-  explicit YouTube Short or current-project feature request even when the user
-  also says launch, reveal, demo, or promo. For a general product/company/site
-  marketing launch or promo not anchored to the current project or YouTube
-  channel output, use product-launch-video.
+description: "Create a YouTube Short or shipped-feature story. Use product-launch-video for a general marketing launch."
 ---
 
 # /shorts — Feature → Video

@@ -15,7 +15,7 @@ NAME_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 LINK_RE = re.compile(r"\[[^\]]+\]\(([^)]+)\)")
 CODE_REFERENCE_RE = re.compile(r"`((?:references|scripts|assets)/[^`\s]+)`")
 IGNORED_PARTS = {".git", "node_modules", "__pycache__", ".pytest_cache", ".mypy_cache"}
-PORTABLE_KEYS = {"name", "description"}
+PORTABLE_KEYS = {"name", "description", "disable-model-invocation", "platforms"}
 PROFILE_KEYS = {"outcome", "freedom", "quality_gates", "learning"}
 
 
@@ -53,6 +53,21 @@ def frontmatter(text: str) -> tuple[dict[str, object], str]:
     if end < 0:
         return {}, "missing closing delimiter"
     raw = normalized[4:end]
+    # Full YAML validation when available. Retain the portable fallback.
+    try:
+        import yaml
+    except ImportError:
+        pass
+    else:
+        try:
+            loaded = yaml.safe_load(raw)
+        except yaml.YAMLError as exc:
+            return {}, f"invalid YAML: {exc}"
+        if not isinstance(loaded, dict) or any(not isinstance(k, str) for k in loaded):
+            return {}, "expected a YAML mapping with string keys"
+        if not all(isinstance(loaded.get(k, ""), str) for k in ("name", "description")):
+            return {}, "expected string name and description"
+        return loaded, ""
     data: dict[str, object] = {}
     active: str | None = None
     folded: list[str] = []
@@ -72,6 +87,8 @@ def frontmatter(text: str) -> tuple[dict[str, object], str]:
         if value in {">", "|", ">-", "|-"}:
             active = key
             continue
+        if key == "description" and ": " in value and not value.startswith(('"', "'")):
+            return {}, "quote the description or use a folded block"
         data[key] = value.strip("\"'")
     if active:
         data[active] = " ".join(folded).strip()
@@ -170,10 +187,17 @@ def validate_skill(path: Path, names: dict[str, Path], findings: list[Finding]) 
         add(findings, "error", skill, path, "contains TODO placeholder")
     if "catalog stub" in text.lower():
         add(findings, "error", skill, path, "catalog stub has no local executable workflow")
-    if text.count("<!-- skill-evolver:adaptive-start -->") != 1:
-        add(findings, "error", skill, path, "must contain exactly one adaptive-start marker")
-    if text.count("<!-- skill-evolver:adaptive-end -->") != 1:
-        add(findings, "error", skill, path, "must contain exactly one adaptive-end marker")
+    starts = text.count("<!-- skill-evolver:adaptive-start -->")
+    ends = text.count("<!-- skill-evolver:adaptive-end -->")
+    if starts != ends or starts > 1:
+        add(findings, "error", skill, path, "unbalanced or duplicated adaptive section")
+    if "disable-model-invocation" in data:
+        if str(data["disable-model-invocation"]).lower() not in {"true", "false"}:
+            add(findings, "error", skill, path, "invalid invocation policy")
+        policy = path.parent / "agents" / "openai.yaml"
+        if str(data["disable-model-invocation"]).lower() == "true" and policy.is_file():
+            if not re.search(r"(?m)^  allow_implicit_invocation: false$", policy.read_text(encoding="utf-8")):
+                add(findings, "error", skill, policy, "missing explicit-only Codex policy")
     validate_resources(path.parent, skill, text, findings)
     validate_openai_yaml(path.parent, skill, findings)
     validate_python(path.parent, skill, findings)

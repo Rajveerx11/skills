@@ -2,3 +2,5 @@ interface:
   display_name: "SlopMonster"
   short_description: "Rewrite AI-sounding copy into human prose"
   default_prompt: "Use $slopmonster to revise this copy while preserving its facts."
+policy:
+  allow_implicit_invocation: false

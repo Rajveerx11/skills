@@ -1,7 +1,9 @@
 ---
 name: upwork
-description: Audit, position, and rewrite truthful Upwork freelancer profiles, headlines, overviews, specialized profiles, skills, project catalog offers, consultations, employment history, portfolios, and testimonials. Use when the user wants a stronger Upwork profile, better-fit invites, clearer niche positioning, a full profile package, or diagnosis of weak profile conversion. Use upwork-proposal for a specific job application.
+description: "Audit an Upwork profile or evaluate and draft a proposal for one job using verified experience."
 ---
+
+For one job, use the upwork-proposal reference with the same evidence bank. Stop at a draft unless submission is authorized.
 
 # Upwork Profile
 

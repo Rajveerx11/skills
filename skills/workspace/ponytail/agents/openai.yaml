@@ -2,3 +2,5 @@ interface:
   display_name: "Ponytail"
   short_description: "Choose the simplest correct code change"
   default_prompt: "Use $ponytail to implement the smallest correct solution."
+policy:
+  allow_implicit_invocation: false

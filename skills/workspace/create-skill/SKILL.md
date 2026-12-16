@@ -1,6 +1,7 @@
 ---
 name: create-skill
-description: Create, update, audit, migrate, and validate reusable skills for Codex, Claude Code, or a shared agent-skills repository. Use when the user asks to create a skill, custom command, slash command, reusable agent workflow, skill package, or to improve an existing SKILL.md and its scripts, references, assets, triggers, metadata, or tests.
+description: "Explicit use only. Portable skill-authoring reference for skill-evolver and cross-host compatibility."
+disable-model-invocation: true
 ---
 
 # Create Skill

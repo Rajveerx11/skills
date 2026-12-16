@@ -1,6 +1,7 @@
 ---
 name: linkedin-post-writer
-description: Write truthful, distinctive LinkedIn posts and, when requested, create matching infographics or launch visuals for projects, products, features, lessons, milestones, events, and professional updates. Use for LinkedIn copy, announcements, project showcases, founder/build-in-public posts, thought leadership, post rewrites, hook options, social graphics, or complete post-and-visual packages.
+description: "Explicit use only. LinkedIn drafting reference for factual claims, voice and optional imagery."
+disable-model-invocation: true
 ---
 
 # LinkedIn Post Writer

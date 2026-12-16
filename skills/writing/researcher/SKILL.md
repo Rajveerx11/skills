@@ -1,7 +1,9 @@
 ---
 name: researcher
-description: Conduct current, multi-source research and produce decision-ready synthesis with direct citations, uncertainty, contradictions, and actionable recommendations. Use for research, investigation, deep dives, comparisons, best practices, market or technology evaluation, fact checking, literature scans, and questions whose answer depends on current or niche evidence.
+description: "Synthesize multiple sources for a decision requiring evidence, uncertainty and citations."
 ---
+
+For a single factual lookup, verify the primary source and stop. Use the multi-source workflow only where a comparison or uncertainty matters.
 
 # Researcher
 

@@ -1,5 +1,8 @@
 # Hermes Agent Setup
 
+Bulk updates require a matching previous install receipt and an unchanged, link-free destination. If the installer reports local edits or links, keep the existing tree and reconcile individual files. Preserve private state and never remove links just to force installation.
+
+
 This portfolio supports Hermes Agent through both its GitHub skill-source system and a local bulk installer.
 
 ## Choose an installation mode

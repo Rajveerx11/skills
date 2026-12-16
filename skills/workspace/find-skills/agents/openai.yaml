@@ -2,3 +2,5 @@ interface:
   display_name: "Find Skills"
   short_description: "Discover and compare trustworthy agent skills"
   default_prompt: "Use $find-skills to find the best reusable skill for this task."
+policy:
+  allow_implicit_invocation: false

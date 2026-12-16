@@ -1,6 +1,6 @@
 ---
 name: security
-description: Design, review, harden, or repair web and desktop application security. Use for authentication, authorization, tenancy, APIs, forms, databases, file uploads, SSRF, XSS, CSRF, injection, secrets, cryptography, dependencies, Electron/Tauri IPC, security headers, threat modeling, or evidence-backed vulnerability review and regression testing.
+description: "Review a defined application security boundary, its threats and regression tests."
 ---
 
 # Application Security

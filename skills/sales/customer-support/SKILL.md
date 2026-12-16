@@ -1,6 +1,6 @@
 ---
 name: customer-support
-description: Draft, triage, analyze, and improve customer support work, including email/chat replies, ticket queues, escalations, macros, help-center articles, QA reviews, and support workflows. Use when a customer message or support conversation needs an accurate response, internal routing, policy-aware resolution, or reusable support content.
+description: "Triage a customer support case or draft a support response using the relevant product policy."
 ---
 
 # Customer Support

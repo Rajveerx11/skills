@@ -1,7 +1,9 @@
 ---
 name: build-premium-website
-description: Build a complete premium marketing website, company site, product-marketing site, or campaign landing page from a business brief. Use only when the primary deliverable is an end-to-end conversion-focused marketing site with copy, responsive implementation, imagery, and purposeful motion. Route product/app UI and components to frontend-design-skill, portfolios or visual-first redesign direction to design-taste-frontend, targeted critique/polish to impeccable, and UX research or design-system selection to ui-ux-pro-max.
+description: "Build a new marketing site or campaign landing page from a business brief. Use frontend-design-skill for product UI."
 ---
+
+Use brand constraints from the project. Consult design-taste-frontend only when visual direction is missing.
 
 # Build Premium Website
 

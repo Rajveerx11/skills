@@ -19,6 +19,7 @@
       "name": "ai-video-editor",
       "path": "skills/video/ai-video-editor",
       "targets": [
+        "claude",
         "agents"
       ]
     },
@@ -50,7 +51,6 @@
       "name": "brag",
       "path": "skills/video/brag",
       "targets": [
-        "codex",
         "claude",
         "agents"
       ]
@@ -59,16 +59,16 @@
       "name": "build-premium-website",
       "path": "skills/building/build-premium-website",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ]
     },
     {
       "name": "caveman",
       "path": "skills/writing/caveman",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ]
     },
     {
@@ -83,38 +83,39 @@
       "name": "code-structure",
       "path": "skills/building/code-structure",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ]
     },
     {
       "name": "composio",
       "path": "skills/building/composio",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ]
     },
     {
       "name": "cost-reducer",
       "path": "skills/checking/cost-reducer",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ]
     },
     {
       "name": "create-skill",
       "path": "skills/workspace/create-skill",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ]
     },
     {
       "name": "creator-teardown",
       "path": "skills/video/creator-teardown",
       "targets": [
+        "claude",
         "agents"
       ]
     },
@@ -122,22 +123,23 @@
       "name": "customer-support",
       "path": "skills/sales/customer-support",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ]
     },
     {
       "name": "design-taste-frontend",
       "path": "skills/design/design-taste-frontend",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ]
     },
     {
       "name": "embedded-captions",
       "path": "skills/video/embedded-captions",
       "targets": [
+        "claude",
         "agents"
       ]
     },
@@ -145,14 +147,15 @@
       "name": "enrich-lead",
       "path": "skills/sales/enrich-lead",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ]
     },
     {
       "name": "faceless-explainer",
       "path": "skills/video/faceless-explainer",
       "targets": [
+        "claude",
         "agents"
       ]
     },
@@ -168,22 +171,23 @@
       "name": "frontend-design-skill",
       "path": "skills/building/frontend-design-skill",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ]
     },
     {
       "name": "frontend-slides",
       "path": "skills/writing/frontend-slides",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ]
     },
     {
       "name": "general-video",
       "path": "skills/video/general-video",
       "targets": [
+        "claude",
         "agents"
       ]
     },
@@ -191,14 +195,15 @@
       "name": "genmedia",
       "path": "skills/building/genmedia",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ]
     },
     {
       "name": "graphic-overlays",
       "path": "skills/video/graphic-overlays",
       "targets": [
+        "claude",
         "agents"
       ]
     },
@@ -206,15 +211,14 @@
       "name": "greploop",
       "path": "skills/checking/greploop",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ]
     },
     {
       "name": "herdr",
       "path": "skills/workspace/herdr",
       "targets": [
-        "codex",
         "claude",
         "agents"
       ]
@@ -223,6 +227,7 @@
       "name": "hyperframes",
       "path": "skills/video/hyperframes",
       "targets": [
+        "claude",
         "agents"
       ]
     },
@@ -230,6 +235,7 @@
       "name": "hyperframes-animation",
       "path": "skills/video/hyperframes-animation",
       "targets": [
+        "claude",
         "agents"
       ]
     },
@@ -237,7 +243,6 @@
       "name": "hyperframes-audio",
       "path": "skills/video/hyperframes-audio",
       "targets": [
-        "codex",
         "claude",
         "agents"
       ]
@@ -246,6 +251,7 @@
       "name": "hyperframes-cli",
       "path": "skills/video/hyperframes-cli",
       "targets": [
+        "claude",
         "agents"
       ]
     },
@@ -253,6 +259,7 @@
       "name": "hyperframes-core",
       "path": "skills/video/hyperframes-core",
       "targets": [
+        "claude",
         "agents"
       ]
     },
@@ -260,6 +267,7 @@
       "name": "hyperframes-creative",
       "path": "skills/video/hyperframes-creative",
       "targets": [
+        "claude",
         "agents"
       ]
     },
@@ -267,7 +275,6 @@
       "name": "hyperframes-keyframes",
       "path": "skills/video/hyperframes-keyframes",
       "targets": [
-        "codex",
         "claude",
         "agents"
       ]
@@ -276,6 +283,7 @@
       "name": "hyperframes-media",
       "path": "skills/video/hyperframes-media",
       "targets": [
+        "claude",
         "agents"
       ]
     },
@@ -283,6 +291,7 @@
       "name": "hyperframes-registry",
       "path": "skills/video/hyperframes-registry",
       "targets": [
+        "claude",
         "agents"
       ]
     },
@@ -290,7 +299,6 @@
       "name": "hyperframes-studio",
       "path": "skills/video/hyperframes-studio",
       "targets": [
-        "codex",
         "claude",
         "agents"
       ]
@@ -299,23 +307,22 @@
       "name": "impeccable",
       "path": "skills/design/impeccable",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ]
     },
     {
       "name": "lead-scrapping-apify",
       "path": "skills/sales/lead-scrapping-apify",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ]
     },
     {
       "name": "leaf",
       "path": "skills/workspace/leaf",
       "targets": [
-        "codex",
         "claude",
         "agents"
       ]
@@ -324,8 +331,8 @@
       "name": "learn-day",
       "path": "skills/workspace/learn-day",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ],
       "runtime_excludes": [
         "data/**"
@@ -335,8 +342,8 @@
       "name": "learn-post",
       "path": "skills/writing/learn-post",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ]
     },
     {
@@ -361,8 +368,8 @@
       "name": "linkedin-post-writer",
       "path": "skills/writing/linkedin-post-writer",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ],
       "runtime_excludes": [
         ".consent",
@@ -374,15 +381,14 @@
       "name": "local-coder",
       "path": "skills/building/local-coder",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ]
     },
     {
       "name": "media-use",
       "path": "skills/video/media-use",
       "targets": [
-        "codex",
         "claude",
         "agents"
       ]
@@ -391,6 +397,7 @@
       "name": "motion-graphics",
       "path": "skills/video/motion-graphics",
       "targets": [
+        "claude",
         "agents"
       ]
     },
@@ -398,40 +405,40 @@
       "name": "n8n",
       "path": "skills/building/n8n",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ]
     },
     {
       "name": "obsidian-vault-tune-up",
       "path": "skills/workspace/obsidian-vault-tune-up",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ]
     },
     {
       "name": "paper-deck-style",
       "path": "skills/design/paper-deck-style",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ]
     },
     {
       "name": "paper-mcp",
       "path": "skills/building/paper-mcp",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ]
     },
     {
       "name": "plan-day",
       "path": "skills/workspace/plan-day",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ],
       "runtime_excludes": [
         "data/**"
@@ -441,8 +448,8 @@
       "name": "playwright-skill",
       "path": "skills/checking/playwright-skill",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ]
     },
     {
@@ -457,6 +464,7 @@
       "name": "pr-to-video",
       "path": "skills/video/pr-to-video",
       "targets": [
+        "claude",
         "agents"
       ]
     },
@@ -464,6 +472,7 @@
       "name": "product-launch-video",
       "path": "skills/video/product-launch-video",
       "targets": [
+        "claude",
         "agents"
       ]
     },
@@ -471,7 +480,6 @@
       "name": "purpose-discovery",
       "path": "skills/workspace/purpose-discovery",
       "targets": [
-        "codex",
         "claude",
         "agents"
       ]
@@ -480,6 +488,7 @@
       "name": "remotion-to-hyperframes",
       "path": "skills/video/remotion-to-hyperframes",
       "targets": [
+        "claude",
         "agents"
       ],
       "runtime_excludes": [
@@ -499,8 +508,8 @@
       "name": "remotion-video-prompt",
       "path": "skills/video/remotion-video-prompt",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ],
       "runtime_excludes": [
         "LEARNINGS.md",
@@ -513,64 +522,64 @@
       "name": "researcher",
       "path": "skills/writing/researcher",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ]
     },
     {
       "name": "resume-tailor",
       "path": "skills/writing/resume-tailor",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ]
     },
     {
       "name": "roast",
       "path": "skills/checking/roast",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ]
     },
     {
       "name": "scalability",
       "path": "skills/checking/scalability",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ]
     },
     {
       "name": "scrapling",
       "path": "skills/building/scrapling",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ]
     },
     {
       "name": "security",
       "path": "skills/checking/security",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ]
     },
     {
       "name": "session-handoff",
       "path": "skills/workspace/session-handoff",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ]
     },
     {
       "name": "shorts",
       "path": "skills/video/shorts",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ],
       "runtime_excludes": [
         "LEARNINGS.md",
@@ -583,8 +592,8 @@
       "name": "skill-evolver",
       "path": "skills/workspace/skill-evolver",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ],
       "runtime_excludes": [
         "scripts/__pycache__/**",
@@ -595,6 +604,7 @@
       "name": "slideshow",
       "path": "skills/writing/slideshow",
       "targets": [
+        "claude",
         "agents"
       ]
     },
@@ -618,6 +628,7 @@
       "name": "task-to-pr",
       "path": "skills/checking/task-to-pr",
       "targets": [
+        "claude",
         "agents"
       ]
     },
@@ -625,46 +636,47 @@
       "name": "trigger-dev",
       "path": "skills/building/trigger-dev",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ]
     },
     {
       "name": "ui-ux-pro-max",
       "path": "skills/design/ui-ux-pro-max",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ]
     },
     {
       "name": "upwork",
       "path": "skills/writing/upwork",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ]
     },
     {
       "name": "upwork-proposal",
       "path": "skills/writing/upwork-proposal",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ]
     },
     {
       "name": "visual-plan",
       "path": "skills/workspace/visual-plan",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ]
     },
     {
       "name": "website-to-video",
       "path": "skills/video/website-to-video",
       "targets": [
+        "claude",
         "agents"
       ]
     },
@@ -672,8 +684,8 @@
       "name": "youtube-researcher",
       "path": "skills/writing/youtube-researcher",
       "targets": [
-        "codex",
-        "claude"
+        "claude",
+        "agents"
       ]
     }
   ]

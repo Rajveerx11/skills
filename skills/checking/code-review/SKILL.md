@@ -1,28 +1,12 @@
 ---
 name: code-review
-description: "Run CodeRabbit CLI reviews, retrieve saved local or GitHub PR fix prompts, and interpret CodeRabbit authentication and review output. Use for CodeRabbit review commands, committed/uncommitted or directory scopes, and CodeRabbit runbooks. Default code-review skill: also trigger for explicit code/PR/quality/security review requests or when a review is needed."
+description: "Explicit use only. Run an explicitly authorized CodeRabbit review or interpret existing CodeRabbit output."
+disable-model-invocation: true
 ---
 
 # CodeRabbit Code Review
 
-AI-powered code review using CodeRabbit. Enables developers to implement features, review code, and fix issues in autonomous cycles without manual intervention.
-
-## Capabilities
-
-- Finds bugs, security issues, and quality risks in changed code
-- Preserves finding severities: critical, major, minor, trivial, info, and none
-- Reviews tracked changes by default and supports committed, uncommitted, base branch/commit, and directory scopes
-- Uses `--agent` output for agent-readable review results and fix guidance
-
-## When to Use
-
-When user asks to:
-
-- Review code changes / Review my code
-- Check code quality / Find bugs or security issues
-- Get PR feedback / Pull request review
-- What's wrong with my code / my changes
-- Run coderabbit / Use coderabbit
+Use CodeRabbit only when the user selects that service. Running it sends diffs to a third party. Confirm the authorized repository and diff scope, screen for secrets, and stop if the transfer is outside that scope. For a normal review, inspect locally. When asked to interpret existing results, do not start another review.
 
 ## How to Review
 
@@ -59,7 +43,7 @@ Use `--agent` for output optimized for AI agents:
 coderabbit review --agent
 ```
 
-Run the review directly; the CLI starts browser authentication when needed, including a local callback flow in agent mode. Honor explicit no-login restrictions. If the execution environment hides host credentials or cannot open the callback, use the supported host execution path or hand off `coderabbit auth login`; do not read credential files or request pasted tokens. A sandbox authentication failure alone does not prove the user is logged out on the host.
+After authorization and scope checks, run the review. the CLI starts browser authentication when needed, including a local callback flow in agent mode. Honor explicit no-login restrictions. If the execution environment hides host credentials or cannot open the callback, use the supported host execution path or hand off `coderabbit auth login`; do not read credential files or request pasted tokens. A sandbox authentication failure alone does not prove the user is logged out on the host.
 
 If the user asks to review a specific directory, append `--dir <path>`. The directory must be inside an initialized Git working tree.
 
@@ -99,7 +83,7 @@ Create a task list for issues found that need to be addressed.
 
 ### 4. Fix Issues (Autonomous Workflow)
 
-When user requests implementation + review:
+When the user authorizes implementation and CodeRabbit review:
 
 1. Implement the requested feature
 2. Run `coderabbit review --agent` with any requested scope flags (`--committed`, `--uncommitted`, `--base`, `--base-commit`, `--dir`)
@@ -160,7 +144,6 @@ For more details: <https://docs.coderabbit.ai/cli>
 
 - Optimize for: a correctly scoped CodeRabbit review with truthful severity and completion reporting
 - Freedom: Medium. Adapt source investigation; preserve requested scope, secrets screening, authentication boundaries, and actual completion status.
-- Autonomy: inspect available context first, infer low-risk details, choose strong defaults, and finish the authorized workflow end to end. Ask only when a choice materially changes outcome, risk, cost, or irreversible state.
 - Quality gate: review scope is verified before transmission; findings retain their reported severities; failed or skipped reviews are never called clean. Revise once when any gate is weak.
 - Learning: after explicit feedback or measurable results, record validated findings and observed CLI compatibility failures through `skill-evolver`. Never self-edit from silence, a single unverified outcome, or model self-rating.
 <!-- skill-evolver:adaptive-end -->

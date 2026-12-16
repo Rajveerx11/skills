@@ -1,6 +1,6 @@
 ---
 name: scalability
-description: Diagnose, design, implement, and verify software scalability and performance improvements. Use for database/query load, connection pools, caching, queues, background jobs, API throughput, concurrency, rate limiting, backpressure, autoscaling, CDNs, microservices, load tests, capacity planning, or performance bottlenecks under growth.
+description: "Diagnose a measured bottleneck or plan a workload-specific performance test."
 ---
 
 # Scalability

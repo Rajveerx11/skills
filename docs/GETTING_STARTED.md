@@ -1,6 +1,6 @@
 # Getting Started
 
-This repository is the canonical source for 70 portable skills shared across Codex, Claude Code, a common agent-skills root, and Hermes Agent.
+This repository is the canonical source for 79 portable skills shared across Codex, Claude Code, a common agent-skills root, and Hermes Agent.
 
 ## Requirements
 
@@ -23,13 +23,13 @@ cd skills
 The target mapping lives in [`skills-manifest.json`](../skills-manifest.json). Preview changes first:
 
 ```powershell
-python skills/workspace/skill-evolver/scripts/sync_portfolio.py . --prune --details
+python skills/workspace/skill-evolver/scripts/sync_portfolio.py . --details
 ```
 
 Apply the exact, backup-backed sync:
 
 ```powershell
-python skills/workspace/skill-evolver/scripts/sync_portfolio.py . --apply --prune
+python skills/workspace/skill-evolver/scripts/sync_portfolio.py . --apply
 python skills/workspace/skill-evolver/scripts/sync_portfolio.py . --verify-only
 ```
 

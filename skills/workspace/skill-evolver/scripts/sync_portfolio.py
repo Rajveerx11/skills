@@ -42,7 +42,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("repo", type=Path)
     parser.add_argument("--manifest", type=Path)
     parser.add_argument("--apply", action="store_true")
-    parser.add_argument("--prune", action="store_true", help="Back up and remove stale destination files")
+    parser.add_argument("--prune", action="store_true", help="Remove extra regular files inside named manifest skills only")
     parser.add_argument("--verify-only", action="store_true")
     parser.add_argument("--details", action="store_true", help="Print every planned file operation")
     parser.add_argument("--target", choices=("all", *VALID_TARGETS), default="all")
@@ -57,20 +57,6 @@ def digest(path: Path) -> str:
     return hasher.hexdigest()
 
 
-def tree_digest(path: Path) -> str:
-    hasher = hashlib.sha256()
-    for item in sorted(
-        (candidate for candidate in path.rglob("*") if candidate.is_file()),
-        key=lambda candidate: candidate.relative_to(path).as_posix(),
-    ):
-        relative = item.relative_to(path).as_posix()
-        hasher.update(relative.encode("utf-8"))
-        hasher.update(b"\0")
-        hasher.update(digest(item).encode("ascii"))
-        hasher.update(b"\0")
-    return hasher.hexdigest()
-
-
 def is_reparse_point(path: Path) -> bool:
     if path.is_symlink():
         return True
@@ -78,21 +64,6 @@ def is_reparse_point(path: Path) -> bool:
         return False
     attributes = ctypes.windll.kernel32.GetFileAttributesW(str(path))
     return attributes != -1 and bool(attributes & REPARSE_POINT)
-
-
-def direct_skill_directories(root: Path) -> list[Path]:
-    if not root.is_dir():
-        return []
-    return sorted(
-        (
-            directory
-            for directory in root.iterdir()
-            if directory.is_dir()
-            and not is_reparse_point(directory)
-            and (directory / "SKILL.md").is_file()
-        ),
-        key=lambda directory: directory.name.casefold(),
-    )
 
 
 def excluded(relative: Path, patterns: list[str]) -> bool:
@@ -116,7 +87,7 @@ def load_manifest(path: Path) -> dict:
         name = item.get("name")
         path = item.get("path")
         targets = item.get("targets")
-        if not isinstance(name, str) or not name or name in names:
+        if not isinstance(name, str) or not name or name in names or Path(name).name != name or name in {".", ".."}:
             raise SystemExit(f"Invalid or duplicate manifest skill: {name!r}")
         names.add(name)
         if not isinstance(path, str) or not path or Path(path).is_absolute():
@@ -168,19 +139,6 @@ def collect_operations(
 ) -> tuple[list[Operation], list[str]]:
     operations: list[Operation] = []
     stale: list[str] = []
-    selected_targets = {
-        target
-        for target in VALID_TARGETS
-        if target_filter == "all" or target == target_filter
-    }
-    expected_directories = {
-        target: {
-            item["name"]
-            for item in manifest["skills"]
-            if target in item["targets"]
-        }
-        for target in selected_targets
-    }
     for item in manifest["skills"]:
         source_dir = (repo / item["path"]).resolve()
         ensure_within(source_dir, repo, f"Source for {item['name']}")
@@ -194,9 +152,14 @@ def collect_operations(
             root = roots[target].resolve()
             target_dir = root / item["name"]
             ensure_within(target_dir, root, f"Target for {item['name']}")
+            # Never adopt or write through another installation's links.
+            if is_reparse_point(target_dir):
+                raise SystemExit(f"Linked skill target: {target_dir}")
             for relative, source in source_files.items():
                 destination = target_dir / relative
                 ensure_within(destination, root, f"Destination for {item['name']}")
+                if any(is_reparse_point(target_dir / part) for part in (relative, *relative.parents)):
+                    raise SystemExit(f"Linked destination: {destination}")
                 source_hash = digest(source)
                 if not destination.exists():
                     action = "add"
@@ -214,31 +177,14 @@ def collect_operations(
                     relative = destination.relative_to(target_dir)
                     if excluded(relative, patterns) or relative in source_files:
                         continue
+                    if is_reparse_point(destination):
+                        continue
                     label = f"{target}:{item['name']}:{relative.as_posix()}"
                     stale.append(label)
                     if include_deletes:
                         operations.append(
                             Operation(None, str(destination), target, item["name"], "delete", None)
                         )
-    for target in sorted(selected_targets):
-        root = roots[target].resolve()
-        for directory in direct_skill_directories(root):
-            if directory.name in expected_directories[target]:
-                continue
-            ensure_within(directory, root, f"Out-of-policy skill for {target}")
-            label = f"{target}:{directory.name}:<whole-skill-directory>"
-            stale.append(label)
-            if include_deletes:
-                operations.append(
-                    Operation(
-                        None,
-                        str(directory),
-                        target,
-                        directory.name,
-                        "delete-tree",
-                        None,
-                    )
-                )
     operations.sort(key=lambda item: (item.target, item.skill, item.destination, item.action))
     return operations, sorted(stale)
 
@@ -255,8 +201,6 @@ def print_plan(operations: list[Operation], stale: list[str]) -> None:
 
 
 def operation_label(operation: Operation, roots: dict[str, Path]) -> str:
-    if operation.action == "delete-tree":
-        return f"delete-tree {operation.target}:{operation.skill}:<whole-skill-directory>"
     target_skill = roots[operation.target] / operation.skill
     relative = Path(operation.destination).relative_to(target_skill).as_posix()
     return f"{operation.action} {operation.target}:{operation.skill}:{relative}"
@@ -314,10 +258,6 @@ def prepare_transaction(
             original.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(destination, original)
             old_hash = digest(original)
-        elif operation.action == "delete-tree":
-            original.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copytree(destination, original, symlinks=True)
-            old_hash = tree_digest(original)
         if operation.action in {"add", "update"}:
             source = Path(operation.source or "")
             staged.parent.mkdir(parents=True, exist_ok=True)
@@ -351,14 +291,6 @@ def rollback(records: list[dict], roots: dict[str, Path]) -> None:
         destination = Path(record["destination"])
         if record["action"] == "add":
             destination.unlink(missing_ok=True)
-        elif record["action"] == "delete-tree":
-            root = roots[record["target"]]
-            ensure_within(destination, root, "Whole-skill rollback")
-            if destination.resolve() == root.resolve():
-                raise RuntimeError(f"Refusing to replace target root: {destination}")
-            if destination.exists():
-                shutil.rmtree(destination)
-            shutil.copytree(Path(record["backup"]), destination, symlinks=True)
         else:
             backup = Path(record["backup"])
             atomic_copy(backup, destination)
@@ -378,16 +310,15 @@ def apply_transaction(
     current_record: dict | None = None
     try:
         for record in records:
-            current_record = record
             destination = Path(record["destination"])
+            if record["action"] == "add":
+                if destination.exists() or destination.is_symlink():
+                    raise RuntimeError(f"Destination appeared after staging: {destination}")
+            elif destination.is_symlink() or digest(destination) != record["old_sha256"]:
+                raise RuntimeError(f"Destination changed after staging: {destination}")
+            current_record = record
             if record["action"] == "delete":
                 destination.unlink()
-            elif record["action"] == "delete-tree":
-                root = roots[record["target"]]
-                ensure_within(destination, root, "Whole-skill deletion")
-                if destination.resolve() == root.resolve():
-                    raise RuntimeError(f"Refusing to delete target root: {destination}")
-                shutil.rmtree(destination)
             else:
                 atomic_copy(Path(record["staged"]), destination)
                 if digest(destination) != record["source_sha256"]:
@@ -464,7 +395,7 @@ def main() -> int:
         if args.apply:
             return 2
     if not args.apply:
-        print("Dry run only. Add --apply; add --prune for backup-backed exact sync.")
+        print("Dry run only. Review the listed operations before applying.")
         return 0
     if not operations:
         print("No changes. Installed portfolio already exact.")

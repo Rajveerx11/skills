@@ -1,6 +1,7 @@
 ---
 name: roast
-description: Pressure-test a business, product, feature, or go-to-market idea and return a decisive GO, RESHAPE, TEST, or KILL recommendation. Use when the user asks to roast, stress-test, validate, red-team, convene a council, challenge assumptions, model unit economics, or design the cheapest evidence-producing experiment before building.
+description: "Explicit use only. Optional business viability critique for a discovery interview."
+disable-model-invocation: true
 ---
 
 # Roast

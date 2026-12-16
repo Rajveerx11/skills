@@ -1,6 +1,6 @@
 ---
 name: enrich-lead
-description: Enrich one or many legitimate business leads from a name, company, domain, work email, or public professional profile into a sourced contact-and-company brief. Use for lead research, CRM enrichment, duplicate cleanup, account intelligence, provenance/confidence checks, or sales next-action planning. Never guess contact details or bypass platform access controls.
+description: "Verify business lead evidence from multiple sources when a provider-specific lookup is insufficient."
 ---
 
 # Enrich Lead

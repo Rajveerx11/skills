@@ -64,29 +64,6 @@ function getCodeToExecute() {
 }
 
 /**
- * Clean up old temporary execution files from previous runs
- */
-function cleanupOldTempFiles() {
-  try {
-    const files = fs.readdirSync(__dirname);
-    const tempFiles = files.filter(f => f.startsWith('.temp-execution-') && f.endsWith('.js'));
-
-    if (tempFiles.length > 0) {
-      tempFiles.forEach(file => {
-        const filePath = path.join(__dirname, file);
-        try {
-          fs.unlinkSync(filePath);
-        } catch (e) {
-          // Ignore errors - file might be in use or already deleted
-        }
-      });
-    }
-  } catch (e) {
-    // Ignore directory read errors
-  }
-}
-
-/**
  * Wrap code in async IIFE if not already wrapped
  */
 function wrapCodeIfNeeded(code) {
@@ -165,13 +142,10 @@ function getContextOptionsWithHeaders(options = {}) {
 function main() {
   console.log('🎭 Playwright Skill - Universal Executor\n');
 
-  // Clean up old temp files from previous runs
-  cleanupOldTempFiles();
-
   // Check Playwright installation
   if (!checkPlaywrightInstalled()) {
     console.error('❌ Playwright is not installed.');
-    console.error(`Run "npm run setup" in ${__dirname} after dependency installation is authorized.`);
+    console.error(`Use the project browser suite or prepare an isolated copy with npm ci --ignore-scripts.`);
     process.exit(1);
   }
 
@@ -180,12 +154,14 @@ function main() {
   const code = wrapCodeIfNeeded(rawCode);
 
   // Create temporary file for execution
-  const tempFile = path.join(__dirname, `.temp-execution-${Date.now()}.js`);
+  const tempFile = path.join(__dirname, `.temp-execution-${process.pid}-${require('node:crypto').randomUUID()}.js`);
 
+  let created = false;
   try {
     // Write code to temp file
-    fs.writeFileSync(tempFile, code, 'utf8');
+    fs.writeFileSync(tempFile, code, {encoding: 'utf8', flag: 'wx', mode: 0o600});
 
+    created = true;
     // Execute in a child process so completion and cleanup are deterministic.
     console.log('🚀 Starting automation...\n');
     const child = spawnSync(process.execPath, [tempFile], {
@@ -211,7 +187,7 @@ function main() {
     process.exitCode = 1;
   } finally {
     try {
-      fs.unlinkSync(tempFile);
+      if (created) fs.unlinkSync(tempFile);
     } catch (error) {
       if (error.code !== 'ENOENT') {
         console.warn(`⚠️ Could not remove temporary executor file: ${error.message}`);

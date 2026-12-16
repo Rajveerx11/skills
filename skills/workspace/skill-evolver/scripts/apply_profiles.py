@@ -10,7 +10,7 @@ from pathlib import Path
 
 START = "<!-- skill-evolver:adaptive-start -->"
 END = "<!-- skill-evolver:adaptive-end -->"
-PORTABLE_KEYS = {"name", "description"}
+PORTABLE_KEYS = {"name", "description", "disable-model-invocation", "platforms"}
 
 
 def parse_args() -> argparse.Namespace:
@@ -50,9 +50,6 @@ def section(profile: dict) -> str:
         "## Adaptive excellence\n\n"
         f"- Optimize for: {profile['outcome']}\n"
         f"- Freedom: {profile['freedom']}\n"
-        "- Autonomy: inspect available context first, infer low-risk details, choose strong defaults, "
-        "and finish the authorized workflow end to end. Ask only when a choice materially changes "
-        "outcome, risk, cost, or irreversible state.\n"
         f"- Quality gate: {gates}. Revise once when any gate is weak.\n"
         f"- Learning: after explicit feedback or measurable results, record {profile['learning']} "
         "through `skill-evolver`. Never self-edit from silence, a single unverified outcome, or model self-rating.\n"
@@ -82,7 +79,7 @@ def main() -> int:
         if START in text and END in text and args.refresh:
             pattern = re.compile(re.escape(START) + r".*?" + re.escape(END) + r"\n?", re.S)
             updated = pattern.sub(adaptive, text)
-        elif START in text and END in text:
+        elif not args.refresh:
             updated = text
         else:
             updated = text.rstrip() + "\n\n" + adaptive

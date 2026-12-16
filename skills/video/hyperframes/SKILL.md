@@ -1,14 +1,6 @@
 ---
 name: hyperframes
-description: >
-  Create or edit deterministic HyperFrames HTML video compositions:
-  animations, title cards, overlays, captions, voiceovers, audio-reactive
-  visuals, variables, media, sub-compositions, and scene transitions. Use for
-  HTML-based video authoring and when composition structure, timing, media
-  playback, or rendering must follow the HyperFrames contract. Route specialist
-  requests to their dedicated video skill; use hyperframes-cli for commands,
-  hyperframes-media for preprocessing, hyperframes-core for contracts,
-  hyperframes-creative for direction, and hyperframes-animation for motion.
+description: "Route HyperFrames video authoring, motion, media, Studio editing, interactive slides and rendering."
 ---
 
 # HyperFrames
@@ -37,6 +29,14 @@ For native authoring, combine only needed domain skills:
 - TTS, music, transcription, captions, background removal: `hyperframes-media`
 - scaffold, lint, inspect, preview, render, diagnose: `hyperframes-cli`
 - registry blocks/components: `hyperframes-registry`
+
+- mixing existing timeline audio: `hyperframes-audio`
+- camera crops, zooms or pans: `hyperframes-keyframes`
+- editable Studio projects: `hyperframes-studio`
+- interactive decks: `slideshow`
+- asset search, reuse and provenance: `media-use`
+
+For an explicit-only reference, read its SKILL.md directly from the sibling directory, or the matching category in a grouped installation. Load only the requested topic. For CLI validation use the sibling hyperframes-cli/check.sh from the project directory.
 
 ## Binding contract
 

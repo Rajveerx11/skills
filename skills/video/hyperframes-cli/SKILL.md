@@ -1,7 +1,10 @@
 ---
 name: hyperframes-cli
-description: HyperFrames CLI dev loop — `npx hyperframes` for scaffolding (init), validation (lint, inspect), preview, render, and environment troubleshooting (doctor, browser, info, upgrade). Use when running any of these commands or troubleshooting the HyperFrames build/render environment. For asset preprocessing commands (`tts`, `transcribe`, `remove-background`), invoke the `hyperframes-media` skill instead.
+description: "Explicit use only. Run the project-local HyperFrames checks or troubleshoot a requested build."
+disable-model-invocation: true
 ---
+
+From the project directory run this skill’s `check.sh` for lint and inspection. Add `--render` only when a render is requested. The script uses a local binary and never installs dependencies.
 
 # HyperFrames CLI
 

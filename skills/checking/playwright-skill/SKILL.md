@@ -1,7 +1,10 @@
 ---
 name: playwright-skill
-description: Automate and test websites with Playwright, including local dev-server discovery, browser flows, forms, authentication, screenshots, responsive and accessibility checks, network inspection, link validation, and reproducible regression scripts. Use when browser-rendered behavior or visual evidence must be exercised rather than inferred from source.
+description: "Explicit use only. Run a requested browser regression check using a project test suite or the locked Playwright runner."
+disable-model-invocation: true
 ---
+
+Prefer the repository’s locked browser test command. Otherwise run the bundled runner with a temporary script. If dependencies are unavailable, use an existing compatible browser harness or report the missing prerequisite. Never install into an active skill directory.
 
 # Playwright Browser Automation
 
@@ -24,10 +27,12 @@ Use one unambiguous server. If several remain plausible after repository inspect
 Write the source script under the operating system temp directory, never inside the skill or project. Parameterize the URL and output directory. Execute through the bundled runner:
 
 ```powershell
-node "<skill-directory>\run.js" "<temporary-script.js>"
+node "<skill-directory>/run.js" "<temporary-script.js>"
 ```
 
-The runner copies code to a transient executable beside its dependencies, waits for completion, and deletes that copy. If Playwright is missing, run `npm run setup` in the skill directory only after dependency installation is authorized.
+The runner copies code to a transient executable beside its dependencies, waits for completion, and deletes that copy. If Playwright is missing, run `npm ci --ignore-scripts` only in an isolated copy after installation is authorized.
+
+If the managed Chromium executable is unavailable, pass the path of an installed compatible Chrome binary as `executablePath` to `chromium.launch`. Never connect to an unrelated browser profile.
 
 Default to headless execution for repeatability. Use headed mode for user-visible debugging or when the task explicitly needs it.
 

@@ -1,7 +1,9 @@
 ---
 name: paper-mcp
-description: Inspect and edit the currently open Paper board through its local MCP server, including node reads, selection-aware HTML insertion, image placement, screenshots, and export/finalization. Use when the user asks to create, modify, or inspect a Paper canvas and the local Paper MCP connection at 127.0.0.1:29979 is available.
+description: "Inspect or edit a live Paper board, including decks, using the Paper MCP tools."
 ---
+
+For a Paper deck, read the paper-deck-style reference. Use the board operations here.
 
 # Paper MCP
 

@@ -1,12 +1,7 @@
 ---
 name: hyperframes-keyframes
-description: >
-  Use when a HyperFrames composition needs a punch-in, punch-out, zoom, reframe,
-  Ken Burns treatment, camera move, visual match/whip handoff, or other seek-safe
-  2D/3D keyframes; also for GSAP, CSS keyframes, Anime.js, WAAPI, FLIP, paths,
-  masks, SVG morph/draw, text trails, 3D depth, or `hyperframes keyframes` diagnostics.
-  Don't use for broad scene strategy, brand design, media sourcing, captions, or
-  general video planning.
+description: "Explicit use only. HyperFrames zoom, crop and reframe mathematics for existing footage."
+disable-model-invocation: true
 ---
 
 # HyperFrames Keyframes
@@ -266,7 +261,6 @@ Run `hyperframes lint`, `hyperframes check`, `hyperframes keyframes`, one focuse
 
 - Optimize for: seek-safe keyframe motion that preserves subject identity and improves the composition
 - Freedom: High for visual motion; low for timeline determinism, source fidelity, and render contracts.
-- Autonomy: inspect available context first, infer low-risk details, choose strong defaults, and finish the authorized workflow end to end. Ask only when a choice materially changes outcome, risk, cost, or irreversible state.
 - Quality gate: motion has clear start and end poses; seeking yields the same frame; sampled renders show no clipping or discontinuity. Revise once when any gate is weak.
 - Learning: after explicit feedback or measurable results, record accepted camera treatments and render failures through `skill-evolver`. Never self-edit from silence, a single unverified outcome, or model self-rating.
 <!-- skill-evolver:adaptive-end -->

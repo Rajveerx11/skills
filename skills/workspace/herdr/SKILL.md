@@ -206,7 +206,6 @@ After that failed read, ask the agent to write its complete response as Markdown
 
 - Optimize for: safe inspection and control of the user's current Herdr terminal session
 - Freedom: Low. Require HERDR_ENV, follow installed CLI help, and respect pane and workspace ownership.
-- Autonomy: inspect available context first, infer low-risk details, choose strong defaults, and finish the authorized workflow end to end. Ask only when a choice materially changes outcome, risk, cost, or irreversible state.
 - Quality gate: session is confirmed before control; commands match installed CLI syntax; requested pane changes are verified. Revise once when any gate is weak.
 - Learning: after explicit feedback or measurable results, record explicit workflow preferences and CLI compatibility failures through `skill-evolver`. Never self-edit from silence, a single unverified outcome, or model self-rating.
 <!-- skill-evolver:adaptive-end -->

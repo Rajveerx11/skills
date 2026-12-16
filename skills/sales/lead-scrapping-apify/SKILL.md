@@ -1,6 +1,6 @@
 ---
 name: lead-scrapping-apify
-description: Build a compliant local lead-discovery pipeline using an authorized Apify Actor, commonly for public Google Maps business data. Use when the user asks to find businesses by service/location, run or resume an Apify prospecting job, export/deduplicate/score a business lead list, identify evidence-based digital-presence gaps, or draft unsent B2B outreach.
+description: "Run an authorized Apify lead-discovery actor with a spend limit and resumable output."
 ---
 
 # Lead Scraping with Apify

@@ -61,70 +61,37 @@ def make_repo(root: Path) -> Path:
 
 
 class WholeSkillSyncTests(unittest.TestCase):
-    def test_prune_backs_up_and_removes_out_of_policy_skill_directory(self) -> None:
+    def test_prune_preserves_external_skill_and_alias(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
             repo = make_repo(root)
             user = root / "user"
-            expected = user / ".codex" / "skills" / "sample-skill"
-            legacy = user / ".codex" / "skills" / "taste-skill"
-            write_skill(expected, "sample-skill")
-            write_skill(legacy, "sample-skill", "Legacy duplicate\n")
-            (legacy / "private-state.md").write_text("backup me", encoding="utf-8")
-            env = dict(os.environ)
-            env["USERPROFILE"] = str(user)
+            external = user / ".codex/skills/external"
+            write_skill(external, "external")
+            alias = user / "another-agent"
+            alias.symlink_to(external, target_is_directory=True)
+            env = dict(os.environ, USERPROFILE=str(user))
+            for flags in (["--prune", "--details"], ["--apply", "--prune"], ["--verify-only"]):
+                check = run_script("sync_portfolio.py", repo, *flags, env=env)
+                self.assertEqual(check.returncode, 0, check.stderr + check.stdout)
+                self.assertNotIn("delete", check.stdout)
+                self.assertTrue((alias / "SKILL.md").is_file())
 
-            before = run_script("sync_portfolio.py", repo, "--verify-only", env=env)
-            self.assertNotEqual(before.returncode, 0)
-            self.assertIn("delete-tree codex:taste-skill", before.stdout)
-
-            plan = run_script(
-                "sync_portfolio.py", repo, "--prune", "--details", env=env
-            )
-            self.assertEqual(plan.returncode, 0, plan.stderr + plan.stdout)
-            self.assertIn("delete-tree codex:taste-skill", plan.stdout)
-
-            applied = run_script(
-                "sync_portfolio.py", repo, "--apply", "--prune", env=env
-            )
-            self.assertEqual(applied.returncode, 0, applied.stderr + applied.stdout)
-            self.assertFalse(legacy.exists())
-            backups = list(
-                (user / ".skill-evolver" / "backups").rglob(
-                    "original/codex/taste-skill/private-state.md"
-                )
-            )
-            self.assertEqual(len(backups), 1)
-            self.assertEqual(backups[0].read_text(encoding="utf-8"), "backup me")
-            verified = run_script("sync_portfolio.py", repo, "--verify-only", env=env)
-            self.assertEqual(verified.returncode, 0, verified.stderr + verified.stdout)
-
-    def test_whole_skill_delete_rolls_back_after_injected_failure(self) -> None:
+    def test_refuse_linked_manifest_destination(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
             repo = make_repo(root)
             user = root / "user"
-            expected = user / ".codex" / "skills" / "sample-skill"
-            legacy = user / ".codex" / "skills" / "taste-skill"
-            write_skill(expected, "sample-skill")
-            write_skill(legacy, "sample-skill", "Legacy duplicate\n")
-            env = dict(os.environ)
-            env["USERPROFILE"] = str(user)
-            env["SKILL_EVOLVER_TEST_FAIL_AFTER"] = "1"
+            external = user / ".codex/skills/independent"
+            write_skill(external, "independent")
+            before = (external / "SKILL.md").read_bytes()
+            (external.parent / "sample-skill").symlink_to(external, target_is_directory=True)
+            check = run_script("sync_portfolio.py", repo, "--apply", "--prune",
+                               env=dict(os.environ, USERPROFILE=str(user)))
+            self.assertNotEqual(check.returncode, 0)
+            self.assertEqual(before, (external / "SKILL.md").read_bytes())
 
-            failed = run_script(
-                "sync_portfolio.py", repo, "--apply", "--prune", env=env
-            )
-            self.assertNotEqual(failed.returncode, 0)
-            self.assertTrue((legacy / "SKILL.md").is_file())
-            receipts = list(
-                (user / ".skill-evolver" / "backups").rglob("sync-receipt.json")
-            )
-            self.assertEqual(len(receipts), 1)
-            receipt = json.loads(receipts[0].read_text(encoding="utf-8"))
-            self.assertEqual(receipt["status"], "rolled_back")
-
-    def test_failure_before_later_tree_delete_rolls_back_only_started_operations(self) -> None:
+    def test_failure_rolls_back_and_preserves_independent_install(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
             repo = make_repo(root)

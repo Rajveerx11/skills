@@ -1,7 +1,9 @@
 ---
 name: media-use
-description: Agent Media OS, the single skill for every media need in a HyperFrames project. Resolve BGM, SFX, image, icon, brand logo, voice, color grade, or LUT into a frozen local file or paste-ready block + ledger record (one verb, `resolve`); generate via TTS / music / image models when the catalog misses; produce voiceover, transcription, captions, and background removal through one shared audio engine; operate on media (cut / reframe / transform); and reuse assets across projects. Also use for vague feedback that real footage looks dark, flat, boring, should feel retro/camcorder/print/ASCII, needs privacy, or needs a media reveal.
+description: "Resolve and reuse local HyperFrames assets, record sources and select an authorized provider."
 ---
+
+Check local assets first. For preprocessing, consult hyperframes-media. Before any sign-in, upload or billable generation, verify user authorization and budget. A key or vague style request is insufficient.
 
 # media-use
 
@@ -100,7 +102,6 @@ Rules that keep this a help, not nagware: **grounded, not generic** (no signal â
 
 - Optimize for: licensed local media assets and reproducible audio or visual operations for HyperFrames
 - Freedom: Medium for sourcing and treatments; preserve rights, privacy, provider constraints, and local artifact provenance.
-- Autonomy: inspect available context first, infer low-risk details, choose strong defaults, and finish the authorized workflow end to end. Ask only when a choice materially changes outcome, risk, cost, or irreversible state.
 - Quality gate: asset provenance and usage rights are recorded; media operations yield usable local files; output is reviewed in context. Revise once when any gate is weak.
 - Learning: after explicit feedback or measurable results, record approved assets, provider reliability, and verified media quality through `skill-evolver`. Never self-edit from silence, a single unverified outcome, or model self-rating.
 <!-- skill-evolver:adaptive-end -->

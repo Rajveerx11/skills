@@ -63,6 +63,8 @@ def included_files(root: Path) -> list[Path]:
         relative = path.relative_to(root)
         if any(part in IGNORED_NAMES for part in relative.parts):
             continue
+        if path.is_symlink() or path.name == ".env" or (path.name.startswith(".env.") and path.name != ".env.example"):
+            raise ValueError("Refusing private state or symlinks in a Hermes bulk install. Reconcile files individually.")
         if path.is_file() and path.suffix not in IGNORED_SUFFIXES:
             files.append(path)
     return sorted(files, key=lambda path: path.relative_to(root).as_posix())
@@ -145,6 +147,8 @@ def copy_portfolio(repo: Path, stage: Path) -> None:
 
 def install(repo: Path, dest: Path) -> Path:
     repo = repo.resolve()
+    if dest.expanduser().is_symlink():
+        raise ValueError("Refusing to replace a linked Hermes root.")
     dest = dest.expanduser().resolve()
     if dest.name != "rajveer-skills":
         raise ValueError(
@@ -152,7 +156,7 @@ def install(repo: Path, dest: Path) -> Path:
         )
     dest.parent.mkdir(parents=True, exist_ok=True)
     stage = Path(tempfile.mkdtemp(prefix=".rajveer-skills-stage-", dir=dest.parent))
-    timestamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    timestamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S.%fZ")
     backup_base = (
         dest.parent.parent / "skill-backups"
         if dest.parent.name == "skills"
@@ -161,22 +165,39 @@ def install(repo: Path, dest: Path) -> Path:
     backup_root = backup_base / timestamp
     backup = backup_root / "rajveer-skills"
     moved_existing = False
+    installed_new = False
     try:
+        if dest.exists():
+            # A whole-tree swap would discard external links and local extensions.
+            if any(p.is_symlink() for p in dest.rglob("*")):
+                raise ValueError("Existing Hermes tree has links. Preserve it and reconcile files individually.")
+            installed_dirs = {p.parent for p in dest.glob("*/*/SKILL.md")}
+            if any(not installed_dirs.intersection(file.parents) for file in included_files(dest)):
+                raise ValueError("Unexpected files outside installed skill directories. Reconcile before updating.")
+            prior = []
+            for record in backup_base.glob("*/receipt.json"):
+                data = json.loads(record.read_text(encoding="utf-8"))
+                if data.get("destination") == str(dest):
+                    prior.append((record, data["portfolio_sha256"]))
+            if not prior or max(prior)[1] != destination_hash(dest):
+                raise ValueError("Existing Hermes installation is untracked or has local edits. Reconcile before replacing it.")
+        source_hash = portfolio_hash(repo)
         copy_portfolio(repo, stage)
-        if portfolio_hash(repo) != destination_hash(stage):
+        if source_hash != destination_hash(stage):
             raise RuntimeError("Staged portfolio hash differs from canonical repository")
         if dest.exists():
             backup_root.mkdir(parents=True, exist_ok=True)
             shutil.move(str(dest), str(backup))
             moved_existing = True
         os.replace(stage, dest)
+        installed_new = True
         if not verify(repo, dest):
             raise RuntimeError("Installed portfolio verification failed")
     except Exception:
         if stage.exists():
             shutil.rmtree(stage, ignore_errors=True)
-        if dest.exists():
-            shutil.rmtree(dest, ignore_errors=True)
+        if installed_new and dest.exists():
+            shutil.rmtree(dest)
         if moved_existing and backup.exists():
             shutil.move(str(backup), str(dest))
         raise
@@ -199,7 +220,7 @@ def install(repo: Path, dest: Path) -> Path:
 def main() -> int:
     args = parse_args()
     repo = args.repo.resolve()
-    dest = args.dest.expanduser().resolve()
+    dest = args.dest.expanduser().absolute()
     try:
         count = len(skill_dirs(repo))
         if args.verify_only:
