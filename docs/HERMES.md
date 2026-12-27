@@ -56,6 +56,31 @@ python scripts/install_hermes.py . --verify-only
 
 Before replacement, the installer moves the previous portfolio to a timestamped directory under the active Hermes home's `skill-backups/`. A `receipt.json` records source, destination, skill count, hash, and backup path.
 
+### Update individual files
+
+When the installer refuses because of private state, links, or local edits:
+
+1. Confirm that the installed file matches the previous repository version. If it does not, merge the local edits first.
+2. Back up the installed file.
+3. Copy the new version from `skills/<category>/<name>/` to the same path under `skills/rajveer-skills/`.
+4. Compare the two files, then restart the Hermes session.
+
+`--verify-only` also refuses these installs, so compare the files directly.
+
+## Manual-only skills
+
+Hermes ignores the `disable-model-invocation` flag, so it lists manual-only skills like any other. Their descriptions start with "Explicit use only", which discourages automatic use but does not block it.
+
+To block a skill completely, add it to `config.yaml` in the active Hermes home:
+
+```yaml
+skills:
+  disabled:
+    - autofix
+```
+
+A disabled skill cannot be used at all until you remove it from the list. Check the result with `hermes skills list`.
+
 ## Import Claude Code or Codex configuration
 
 Hermes has a separate preview-first importer:

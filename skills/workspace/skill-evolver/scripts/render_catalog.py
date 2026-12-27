@@ -26,7 +26,7 @@ def parse_args() -> argparse.Namespace:
     return parser.parse_args()
 
 
-def metadata(path: Path) -> tuple[str, str]:
+def metadata(path: Path) -> tuple[str, str, bool]:
     text = path.read_text(encoding="utf-8").replace("\r\n", "\n")
     match = re.match(r"^---\n(.*?)\n---\n", text, re.S)
     if not match:
@@ -41,10 +41,12 @@ def metadata(path: Path) -> tuple[str, str]:
         raise SystemExit(f"Missing metadata: {path}")
     name = name_match.group(1).strip().strip("\"'")
     description = " ".join(description_match.group(1).split()).strip("\"'")
-    return name, description
+    manual = re.search(r"(?mi)^disable-model-invocation:\s*true\s*$", raw) is not None
+    return name, description, manual
 
 
 def summary(description: str, limit: int = 190) -> str:
+    description = re.sub(r"^Explicit use only\.\s+", "", description)
     sentence = re.split(r"(?<=[.!?])\s+", description, maxsplit=1)[0]
     if len(sentence) <= limit:
         return sentence
@@ -55,9 +57,10 @@ def render(repo: Path) -> str:
     skills = defaultdict(list)
     for path in sorted((repo / "skills").glob("*/*/SKILL.md")):
         category = path.parent.parent.name
-        name, description = metadata(path)
-        skills[category].append((name, description, path.relative_to(repo).as_posix()))
+        name, description, manual = metadata(path)
+        skills[category].append((name, description, path.relative_to(repo).as_posix(), manual))
     total = sum(len(items) for items in skills.values())
+    manual_total = sum(item[3] for items in skills.values() for item in items)
     lines = [
         "# Agent Skills Portfolio",
         "",
@@ -103,6 +106,10 @@ def render(repo: Path) -> str:
         "",
         "`skills.sh.json` preserves repository categories in Hermes discovery. Restart the Hermes session after installing so the skill index refreshes.",
         "",
+        "## Automatic and manual-only skills",
+        "",
+        f"Agents may load {total - manual_total} of these skills on their own. The other {manual_total} are marked *(manual-only)* below: they run only when you name them or another skill points to them. This keeps overlapping skills from competing. See [Portfolio Maintenance](docs/MAINTENANCE.md#automatic-and-manual-only-skills) for how each agent handles this.",
+        "",
         "## Categories",
         "",
     ]
@@ -110,8 +117,9 @@ def render(repo: Path) -> str:
         lines.append(f"- **{category}** — {CATEGORY_NOTES.get(category, 'specialized workflows')}")
     for category in sorted(skills):
         lines.extend(["", f"## {category}", ""])
-        for name, description, relative in sorted(skills[category]):
-            lines.append(f"- **[{name}]({relative})** — {summary(description)}")
+        for name, description, relative, manual in sorted(skills[category]):
+            label = " *(manual-only)*" if manual else ""
+            lines.append(f"- **[{name}]({relative})**{label} — {summary(description)}")
     lines.append("")
     return "\n".join(lines)
 

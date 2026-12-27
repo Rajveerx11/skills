@@ -41,6 +41,19 @@ The sync process:
 - excludes personal learning, caches, credentials, and execution output;
 - rolls back the transaction if an operation or final verification fails.
 
+## Use a skill
+
+Agents load most skills on their own when a task matches. Skills marked *(manual-only)* in the [README](../README.md) wait until you ask for them:
+
+| Agent | Run a skill by name |
+|---|---|
+| Claude Code | `/skill-name` |
+| Codex | `$skill-name` |
+| Pi | `/skill:skill-name` |
+| Other agents | Ask for the skill by name |
+
+Restart open agent sessions after an install or update. See [Automatic and manual-only skills](MAINTENANCE.md#automatic-and-manual-only-skills) for details.
+
 ## Install for Hermes Agent
 
 For discovery without bulk installation, add the repository as a custom tap:
@@ -50,7 +63,7 @@ hermes skills tap add Rajveerx11/skills
 hermes skills search scrapling --source Rajveerx11/skills
 ```
 
-For full local access to all 70 skills, use the preview-first installer:
+For full local access to all 79 skills, use the preview-first installer:
 
 ```bash
 python scripts/install_hermes.py .
