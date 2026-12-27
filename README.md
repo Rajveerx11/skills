@@ -69,7 +69,7 @@ python scripts/install_hermes.py . --verify-only
 ## checking
 
 - **[archify-review](skills/checking/archify-review/SKILL.md)** — Explicit use only.
-- **[autofix](skills/checking/autofix/SKILL.md)** — Triage existing CodeRabbit GitHub threads and apply individually approved fixes.
+- **[autofix](skills/checking/autofix/SKILL.md)** — Explicit use only.
 - **[code-review](skills/checking/code-review/SKILL.md)** — Explicit use only.
 - **[cost-reducer](skills/checking/cost-reducer/SKILL.md)** — Compare measured cost per successful operation against a comparable baseline.
 - **[greploop](skills/checking/greploop/SKILL.md)** — Handle an explicitly requested Greptile feedback cycle for an existing change.
@@ -85,7 +85,7 @@ python scripts/install_hermes.py . --verify-only
 - **[design-taste-frontend](skills/design/design-taste-frontend/SKILL.md)** — Explicit use only.
 - **[impeccable](skills/design/impeccable/SKILL.md)** — Operate on an existing frontend interface through the Impeccable command suite.
 - **[paper-deck-style](skills/design/paper-deck-style/SKILL.md)** — Explicit use only.
-- **[ui-ux-pro-max](skills/design/ui-ux-pro-max/SKILL.md)** — Query and apply the bundled UI/UX design-intelligence dataset for web, mobile, desktop, and cross-platform products.
+- **[ui-ux-pro-max](skills/design/ui-ux-pro-max/SKILL.md)** — Explicit use only.
 
 ## sales
 
@@ -117,7 +117,7 @@ python scripts/install_hermes.py . --verify-only
 - **[pr-to-video](skills/video/pr-to-video/SKILL.md)** — Create a video explaining a specific pull request from its verified diff.
 - **[product-launch-video](skills/video/product-launch-video/SKILL.md)** — Make a product launch or promo clip.
 - **[remotion-to-hyperframes](skills/video/remotion-to-hyperframes/SKILL.md)** — Explicit migration of an existing Remotion composition to HyperFrames with source linting and visual parity tests.
-- **[remotion-video-prompt](skills/video/remotion-video-prompt/SKILL.md)** — Turn a raw video idea into a production-ready Remotion generation prompt.
+- **[remotion-video-prompt](skills/video/remotion-video-prompt/SKILL.md)** — Explicit use only.
 - **[shorts](skills/video/shorts/SKILL.md)** — Create a YouTube Short or shipped-feature story.
 - **[website-to-video](skills/video/website-to-video/SKILL.md)** — Capture a general website/URL and turn it into a HyperFrames video (site tour, showcase, or social clip from the site's own visuals).
 
@@ -134,11 +134,11 @@ python scripts/install_hermes.py . --verify-only
 - **[purpose-discovery](skills/workspace/purpose-discovery/SKILL.md)** — Explicit use only.
 - **[session-handoff](skills/workspace/session-handoff/SKILL.md)** — Prepare a verified handoff for another session on explicit request.
 - **[skill-evolver](skills/workspace/skill-evolver/SKILL.md)** — Audit, maintain or sync a cross-agent skill portfolio.
-- **[visual-plan](skills/workspace/visual-plan/SKILL.md)** — Prepare an explicitly requested visual plan, diagram, wireframe or interactive planning artifact.
+- **[visual-plan](skills/workspace/visual-plan/SKILL.md)** — Explicit use only.
 
 ## writing
 
-- **[agent-reach](skills/writing/agent-reach/SKILL.md)** — Retrieve public content through a named Agent Reach backend when native search cannot supply it.
+- **[agent-reach](skills/writing/agent-reach/SKILL.md)** — Explicit use only.
 - **[caveman](skills/writing/caveman/SKILL.md)** — Explicit use only.
 - **[frontend-slides](skills/writing/frontend-slides/SKILL.md)** — Create printable HTML browser slides.
 - **[learn-post](skills/writing/learn-post/SKILL.md)** — Explicit use only.

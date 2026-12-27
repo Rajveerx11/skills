@@ -1,6 +1,7 @@
 ---
 name: ui-ux-pro-max
-description: Query and apply the bundled UI/UX design-intelligence dataset for web, mobile, desktop, and cross-platform products. Use when the user asks for evidence-backed style, palette, typography, product-pattern, UX, accessibility, motion, chart, icon, landing-structure, or stack-specific recommendations, or when a design-system decision should be grounded in the local searchable dataset. Not a generic frontend builder or existing-UI polish suite.
+description: "Explicit use only. Query the bundled UI/UX dataset for style, palette, typography, UX, chart or stack guidance."
+disable-model-invocation: true
 ---
 
 # UI/UX Pro Max

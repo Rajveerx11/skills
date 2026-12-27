@@ -1,6 +1,7 @@
 ---
 name: agent-reach
-description: "Retrieve public content through a named Agent Reach backend when native search cannot supply it."
+description: "Explicit use only. Retrieve public content through a named Agent Reach backend; requires its CLI."
+disable-model-invocation: true
 ---
 
 For a single accessible URL, use the available source reader. Check for the Agent Reach CLI before using its backends. If absent, use an authorized alternative.

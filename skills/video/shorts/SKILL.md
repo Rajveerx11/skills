@@ -81,7 +81,7 @@ If the user says "you decide," pick strong defaults from `style.md` and state th
 
 ## Phase 4 — Build the combined master prompt
 
-1. **Storyboard brain:** invoke the `remotion-video-prompt` skill to design the 3-act spine (Hook 0–15% → Value/Demo 15–80% → CTA 80–100%), scene breakdown, timing, easing, color, depth, and audio beats. Feed it the feature brief + Phase-3 answers.
+1. **Storyboard brain:** use `remotion-video-prompt` (explicit-only, so read its SKILL.md directly from the sibling directory, or the matching category in a grouped installation) to design the 3-act spine (Hook 0–15% → Value/Demo 15–80% → CTA 80–100%), scene breakdown, timing, easing, color, depth, and audio beats. Feed it the feature brief + Phase-3 answers.
 2. **Retarget to HyperFrames (primary):** translate that storyboard into the **HyperFrames-first master prompt** using [template.md](template.md). Honor the HyperFrames contract (data attributes, single paused GSAP timeline, `window.__timelines` registration, deterministic — no `Math.random()`/`Date.now()`, transitions between every scene). Resolve uncertainties from the `hyperframes`, `hyperframes-animation`, and `hyperframes-cli` skills plus available official documentation or `npx hyperframes docs`.
 3. **Mark Remotion-fallback shots:** if a beat needs something HyperFrames can't do (per `reference.md` §2), tag it `[REMOTION FALLBACK]` in the storyboard with why + the exact Remotion approach, to be rendered separately and composited.
 4. **Bake in real values:** exact hex from `style.md`/brand, real on-screen copy, real feature facts from the Phase-2 brief, exact scene durations, voice + music choices.

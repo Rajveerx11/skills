@@ -1,6 +1,7 @@
 ---
 name: remotion-video-prompt
-description: Turn a raw video idea into a production-ready Remotion generation prompt. Use when the user wants to create a video with Remotion, make a SaaS intro, explainer, product demo, promo, motion-graphics video, or asks for a prompt an AI can use to build a video. Inspects available context, asks at most one concise round only for material unknowns, then emits one self-contained master prompt with storyboard, assets, timing, audio, implementation contracts, validation, and handoff.
+description: "Explicit use only. Turn a video idea into a Remotion master prompt; also the storyboard reference for shorts."
+disable-model-invocation: true
 ---
 
 # Remotion Video Prompt Builder

@@ -17,7 +17,7 @@ Use this skill when an **existing UI or explicit Impeccable command** needs audi
 Route near misses:
 
 - Greenfield marketing/portfolio work whose main challenge is aesthetic direction or escaping generic AI design: use `design-taste-frontend`.
-- Searchable dataset-backed style, palette, typography, UX, chart, motion, or stack guidance: use `ui-ux-pro-max`.
+- Searchable dataset-backed style, palette, typography, UX, chart, motion, or stack guidance: use `ui-ux-pro-max` (explicit-only, so read its SKILL.md directly from the sibling directory, or the matching category in a grouped installation).
 - A complete premium animated marketing site through the React + Vite + Tailwind + GSAP site workflow: use `build-premium-website`.
 - General production frontend construction without an Impeccable command/audit lifecycle: use `frontend-design-skill`.
 

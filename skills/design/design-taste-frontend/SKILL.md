@@ -15,7 +15,7 @@ Use this skill when **aesthetic direction and anti-slop differentiation** are th
 Route near misses:
 
 - Existing product UI needing `audit`, `critique`, `polish`, `harden`, `adapt`, `clarify`, or live browser iteration: use `impeccable`.
-- A request for searchable style, palette, typography, UX, chart, motion, product, or stack recommendations from the bundled dataset: use `ui-ux-pro-max`.
+- A request for searchable style, palette, typography, UX, chart, motion, product, or stack recommendations from the bundled dataset: use `ui-ux-pro-max` (explicit-only, so read its SKILL.md directly from the sibling directory, or the matching category in a grouped installation).
 - A complete premium animated marketing website using the opinionated React + Vite + Tailwind + GSAP workflow: use `build-premium-website`.
 - A general production frontend page, component, or application build without an anti-slop/art-direction mandate: use `frontend-design-skill`.
 

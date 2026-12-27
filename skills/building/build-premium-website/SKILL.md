@@ -15,7 +15,7 @@ Deliver a production-ready marketing site, not a concept or code dump. Preserve 
 - Use `frontend-design-skill` for product interfaces, dashboards, application screens, flows, or standalone components.
 - Use `design-taste-frontend` for portfolio work or a visual-first anti-generic redesign where art direction is the main task.
 - Use `impeccable` for critique, audit, polish, clarification, adaptation, or targeted improvement of an existing interface.
-- Use `ui-ux-pro-max` for UX research, product-pattern selection, design-system guidance, mobile UX, or guideline-driven analysis.
+- Use `ui-ux-pro-max` (explicit-only, so read its SKILL.md directly from the sibling directory, or the matching category in a grouped installation) for UX research, product-pattern selection, design-system guidance, mobile UX, or guideline-driven analysis.
 
 Choose the skill matching the dominant deliverable. Combine skills only when the user explicitly requests multiple distinct outcomes.
 

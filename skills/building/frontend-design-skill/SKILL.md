@@ -20,7 +20,7 @@ Build a real interface with a coherent point of view. Visual novelty never outra
 - Use `build-premium-website` for complete marketing/company/campaign sites and conversion landing pages.
 - Use `design-taste-frontend` for portfolios or visual-first anti-generic redesign direction.
 - Use `impeccable` when the requested outcome is critique, audit, polish, adaptation, or focused improvement rather than new product UI implementation.
-- Use `ui-ux-pro-max` for UX research, mobile/product-pattern guidance, palette/type-system selection, or guideline analysis without an implementation-first brief.
+- Use `ui-ux-pro-max` (explicit-only, so read its SKILL.md directly from the sibling directory, or the matching category in a grouped installation) for UX research, mobile/product-pattern guidance, palette/type-system selection, or guideline analysis without an implementation-first brief.
 
 Choose one dominant skill. Combine only when the request contains separable implementation and review/research deliverables.
 

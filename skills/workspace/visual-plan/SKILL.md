@@ -1,6 +1,7 @@
 ---
 name: visual-plan
-description: "Prepare an explicitly requested visual plan, diagram, wireframe or interactive planning artifact."
+description: "Explicit use only. Prepare a visual plan, diagram, wireframe or interactive planning artifact."
+disable-model-invocation: true
 ---
 
 # Agent-Native Plans

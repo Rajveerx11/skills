@@ -1,6 +1,7 @@
 ---
 name: autofix
-description: "Triage existing CodeRabbit GitHub threads and apply individually approved fixes."
+description: "Explicit use only. Triage existing CodeRabbit GitHub threads and apply individually approved fixes."
+disable-model-invocation: true
 ---
 
 # CodeRabbit threads
