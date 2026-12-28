@@ -29,12 +29,6 @@
     "quality_gates": ["queries cover the decision, not merely keywords", "important claims link to direct sources", "freshness, contradictions, and access limits are explicit"],
     "learning": "useful query patterns, backend reliability, and explicit relevance feedback"
   },
-  "build-premium-website": {
-    "outcome": "a distinctive, production-ready site that fits the brand, converts its audience, and works across devices",
-    "freedom": "High for art direction, narrative, layout, and motion. Preserve truthful claims, existing-stack compatibility, accessibility, performance, and functional interactions.",
-    "quality_gates": ["design is recognizably specific to the brief", "build and critical interactions pass", "responsive, keyboard, contrast, and reduced-motion checks pass"],
-    "learning": "accepted visual decisions, screenshot deltas, and conversion evidence"
-  },
   "caveman": {
     "outcome": "minimum-token communication that keeps every fact, caveat, command, and safety condition needed for correct action",
     "freedom": "High for phrasing and compression; low where ambiguity, risk, irreversible steps, or requested artifact detail require full language.",

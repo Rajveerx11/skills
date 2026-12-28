@@ -18,7 +18,7 @@ Route near misses:
 
 - Greenfield marketing/portfolio work whose main challenge is aesthetic direction or escaping generic AI design: use `design-taste-frontend`.
 - Searchable dataset-backed style, palette, typography, UX, chart, motion, or stack guidance: use `ui-ux-pro-max` (explicit-only, so read its SKILL.md directly from the sibling directory, or the matching category in a grouped installation).
-- A complete premium animated marketing site through the React + Vite + Tailwind + GSAP site workflow: use `build-premium-website`.
+- A complete new marketing site built from a business brief: no skill needed.
 - General production frontend construction without an Impeccable command/audit lifecycle: use `frontend-design-skill`.
 
 Do not invoke Impeccable as a generic second opinion after another frontend skill already owns the same task. Use it later only for a distinct audit/polish pass explicitly requested or warranted by that workflow.

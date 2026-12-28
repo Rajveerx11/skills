@@ -16,7 +16,7 @@ Route near misses:
 
 - Existing product UI needing `audit`, `critique`, `polish`, `harden`, `adapt`, `clarify`, or live browser iteration: use `impeccable`.
 - A request for searchable style, palette, typography, UX, chart, motion, product, or stack recommendations from the bundled dataset: use `ui-ux-pro-max` (explicit-only, so read its SKILL.md directly from the sibling directory, or the matching category in a grouped installation).
-- A complete premium animated marketing website using the opinionated React + Vite + Tailwind + GSAP workflow: use `build-premium-website`.
+- A complete marketing website built from a business brief: no skill needed.
 - A general production frontend page, component, or application build without an anti-slop/art-direction mandate: use `frontend-design-skill`.
 
 Do not co-trigger multiple frontend skills merely for extra rules. Choose one owner; load another only for a clearly separate subtask.

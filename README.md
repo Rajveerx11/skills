@@ -1,6 +1,6 @@
 # Agent Skills Portfolio
 
-Canonical source for 64 skills shared across Codex, Claude Code, and the common agent-skills root.
+Canonical source for 63 skills shared across Codex, Claude Code, and the common agent-skills root.
 
 Each skill is outcome-driven: strong model judgment where work is subjective, exact guardrails where correctness or safety is fragile, reusable scripts for repeated operations, and observable quality gates.
 
@@ -44,7 +44,7 @@ python scripts/install_hermes.py . --verify-only
 
 ## Automatic and manual-only skills
 
-Agents may load 41 of these skills on their own. The other 23 are marked *(manual-only)* below: they run only when you name them or another skill points to them. This keeps overlapping skills from competing. See [Portfolio Maintenance](docs/MAINTENANCE.md#automatic-and-manual-only-skills) for how each agent handles this.
+Agents may load 40 of these skills on their own. The other 23 are marked *(manual-only)* below: they run only when you name them or another skill points to them. This keeps overlapping skills from competing. See [Portfolio Maintenance](docs/MAINTENANCE.md#automatic-and-manual-only-skills) for how each agent handles this.
 
 ## Categories
 
@@ -58,7 +58,6 @@ Agents may load 41 of these skills on their own. The other 23 are marked *(manua
 
 ## building
 
-- **[build-premium-website](skills/building/build-premium-website/SKILL.md)** — Build a new marketing site or campaign landing page from a business brief.
 - **[code-structure](skills/building/code-structure/SKILL.md)** *(manual-only)* — Refactoring reference for extracting shared services with behavior tests.
 - **[composio](skills/building/composio/SKILL.md)** — Build or repair Composio integrations for AI agents, including scoped sessions, tool discovery and execution, connected-account authentication, MCP exposure, triggers, and multi-app workflo…
 - **[frontend-design-skill](skills/building/frontend-design-skill/SKILL.md)** — Design and implement production-grade product frontend code, including application screens, dashboards, interactive flows, data-heavy pages, and reusable components.

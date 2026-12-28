@@ -3,7 +3,7 @@
   "groupings": [
     {
       "title": "Building",
-      "skills": ["build-premium-website", "code-structure", "composio", "frontend-design-skill", "n8n", "paper-mcp", "scrapling", "tailscale", "trigger-dev"]
+      "skills": ["code-structure", "composio", "frontend-design-skill", "n8n", "paper-mcp", "scrapling", "tailscale", "trigger-dev"]
     },
     {
       "title": "Checking",

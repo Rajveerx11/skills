@@ -32,14 +32,6 @@
       ]
     },
     {
-      "name": "build-premium-website",
-      "path": "skills/building/build-premium-website",
-      "targets": [
-        "claude",
-        "agents"
-      ]
-    },
-    {
       "name": "caveman",
       "path": "skills/writing/caveman",
       "targets": [

@@ -16,7 +16,7 @@ Route near misses:
 
 - Existing interface audit, critique, polish, hardening, accessibility repair, or live browser iteration: use `impeccable`.
 - Anti-slop aesthetic direction for a landing page, portfolio, marketing site, or showcase surface: use `design-taste-frontend`.
-- Complete premium animated marketing-site delivery through React + Vite + Tailwind + GSAP: use `build-premium-website`.
+- A complete new marketing site built from a business brief: no skill needed.
 - General production frontend page/component/application implementation with no dataset requirement: use `frontend-design-skill`.
 
 When another frontend skill owns implementation, return a compact recommendation packet—selected system, tokens, constraints, and source rows—for that owner. Do not co-own the build.
