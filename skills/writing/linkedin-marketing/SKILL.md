@@ -9,7 +9,7 @@ Use one of the 12 workflows below. Follow the active workspace’s evidence, voi
 
 A draft approval only approves wording. Publishing, scheduling, reposting, reacting and replying require a current user instruction for the exact action, account and content. In FolderStructure, also require `owner_approved: yes` and the current session’s publish or schedule request for that post. Stop at the requested stage.
 
-Use the bundled writer for drafts. For learning notes, use learn-post only to gather confirmed facts. Consult the standalone linkedin-post-writer reference only for additional voice or evidence checks. Keep all checks local unless a transfer is authorized.
+Use the bundled writer for drafts. For learning notes, use the Post mode of `learn-day` only to gather confirmed facts. Read [post-evidence.md](references/post-evidence.md) for the fact ledger, voice and extra evidence checks, and [infographic.md](references/infographic.md) only when an image is requested. Keep all checks local unless a transfer is authorized.
 
 ## Bundled workflow layout
 

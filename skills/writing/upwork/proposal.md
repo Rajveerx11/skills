@@ -1,9 +1,3 @@
----
-name: upwork-proposal
-description: "Explicit use only. Job-specific fit and proposal reference for the Upwork workflow."
-disable-model-invocation: true
----
-
 # Upwork Proposal Writer
 
 Write like a specialist who understands the work, not an applicant reciting a resume. The proposal must connect one client need to the closest verified proof and a credible first plan.
@@ -51,7 +45,6 @@ Never invent a metric, client, title, certification, tool, testimonial, or avail
 
 Ask one consolidated question only when the missing fact is essential to establish fit or price. Otherwise draft with available evidence and note what to replace.
 
-<!-- skill-evolver:adaptive-start -->
 ## Choose the proposal angle
 
 Create three internal openings:
@@ -61,7 +54,6 @@ Create three internal openings:
 - **mini-plan:** show the first decision or implementation sequence.
 
 Score for specificity, evidence, client language, confidence, and non-generic value. Choose one. Do not deliver three cosmetic variants unless requested.
-<!-- skill-evolver:adaptive-end -->
 
 ## Draft
 

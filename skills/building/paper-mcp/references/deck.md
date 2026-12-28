@@ -1,9 +1,3 @@
----
-name: paper-deck-style
-description: "Explicit use only. Slide composition reference for a deck on a Paper board."
-disable-model-invocation: true
----
-
 # Paper Deck Style
 
 Build a calm, high-end deck where each slide makes one claim and one visual proves or explains it. Work directly on the Paper board when a connected Paper tool is available.
@@ -21,7 +15,6 @@ Create a compact internal **deck fingerprint**: grid, type hierarchy, spacing rh
 
 Ask only when audience, purpose, factual content, or permission to redesign cannot be inferred. Do not ask the user to choose abstract visual styles.
 
-<!-- skill-evolver:adaptive-start -->
 ## Shape the story
 
 1. Reduce source material to a sequence of claim headlines. Each headline must be a complete sentence or decisive phrase.
@@ -31,7 +24,6 @@ Ask only when audience, purpose, factual content, or permission to redesign cann
 5. Verify every number, quote, logo, customer claim, and attribution. Use placeholders only when clearly labeled.
 
 For a new deck or explicit redesign, form three internal visual directions that differ in composition, typography, graphic device, and section rhythm. Select one using audience fit, story clarity, editability in Paper, brand truth, and visual distinction. Present options only when requested.
-<!-- skill-evolver:adaptive-end -->
 
 ## Compose in Paper
 
@@ -44,7 +36,7 @@ For a new deck or explicit redesign, form three internal visual directions that 
 - Introduce section changes through one controlled shift: background tone, frame, label position, scale, or graphic motif.
 - Preserve completed slides outside scope.
 
-Read [references/slide-patterns.md](references/slide-patterns.md) when choosing or matching slide archetypes.
+Read [slide-patterns.md](slide-patterns.md) when choosing or matching slide archetypes.
 
 ## Archetype defaults
 

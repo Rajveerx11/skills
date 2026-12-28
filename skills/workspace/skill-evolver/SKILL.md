@@ -3,7 +3,7 @@ name: skill-evolver
 description: "Audit, maintain or sync a cross-agent skill portfolio. Start with a read-only comparison."
 ---
 
-Default to a read-only audit. For authoring, consult create-skill. For explicit source discovery, consult find-skills. Review each manifest destination and compare local edits before release. Never remove independent directories or update an active installation mid-task.
+Default to a read-only audit. For authoring, consult create-skill. To find or install an existing skill, follow [references/find-skills.md](references/find-skills.md). Review each manifest destination and compare local edits before release. Never remove independent directories or update an active installation mid-task.
 
 # Skill Evolver
 

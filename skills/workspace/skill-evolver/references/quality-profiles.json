@@ -89,12 +89,6 @@
     "quality_gates": ["script has one clear throughline", "visuals explain rather than decorate", "audio, captions, layout, and final render checks pass"],
     "learning": "retention signals, approved visual metaphors, timing corrections, and render failures"
   },
-  "find-skills": {
-    "outcome": "a small ranked set of trustworthy skills that genuinely match the user's task and environment",
-    "freedom": "Medium. Expand queries and compare options; never install, trust, or grant permissions without current authority.",
-    "quality_gates": ["requirements and platform are captured", "recommendations include provenance and tradeoffs", "installation status is verified rather than assumed"],
-    "learning": "selected results, rejected matches, and ecosystem compatibility"
-  },
   "frontend-design-skill": {
     "outcome": "a memorable, usable frontend with a coherent concept instead of generic AI styling",
     "freedom": "High for typography, layout, imagery, color, and motion. Preserve brand fit, content truth, accessibility, responsiveness, and maintainability.",
@@ -112,12 +106,6 @@
     "freedom": "High for story, design system, scene grammar, and motion; preserve HyperFrames contracts, asset rights, timing, and deterministic rendering.",
     "quality_gates": ["concept and pacing fit the goal", "each scene has a clear communication job", "lint, inspect, render, and visual review pass"],
     "learning": "approved scene patterns, timing corrections, and render evidence"
-  },
-  "genmedia": {
-    "outcome": "the best-fit generated media artifact downloaded, inspected, and integrated with cost and license understood",
-    "freedom": "High for prompts and creative variants; low for model schemas, prices, licensing, privacy, downloads, and destructive imports.",
-    "quality_gates": ["model choice fits quality, latency, cost, license, and privacy", "output is visually or audibly inspected", "integration is transactional and verifiable"],
-    "learning": "user-rated settings, model receipts, and successful parameter ranges"
   },
   "graphic-overlays": {
     "outcome": "timed overlay graphics that clarify and elevate existing video without obscuring the speaker or content",
@@ -179,29 +167,11 @@
     "quality_gates": ["process depth matches task size", "rendered result is coherent and distinctive", "functional, responsive, accessibility, and visual checks pass"],
     "learning": "project-approved decisions and repeated cross-project evidence, never one random direction"
   },
-  "lead-scrapping-apify": {
-    "outcome": "a compliant, deduplicated, scored lead list with evidence-based personalization and usable outreach drafts",
-    "freedom": "Medium for segment discovery and messaging; low for platform terms, privacy, anti-spam law, rate limits, facts, and sending authority.",
-    "quality_gates": ["target criteria and jurisdiction are explicit", "records are deduplicated with source and confidence", "outreach is personalized, truthful, and remains unsent unless authorized"],
-    "learning": "verified field corrections, response outcomes, segment fit, and source quality"
-  },
   "learn-day": {
     "outcome": "one accurate daily learning record plus a useful coaching signal with minimal user effort",
     "freedom": "Medium. Infer structure from messy notes; preserve user meaning, date integrity, private state, and idempotent logs.",
     "quality_gates": ["note and structured log agree", "streaks and ratios recompute correctly", "coaching distinguishes evidence from hypothesis"],
     "learning": "evidence-counted habits, counterevidence, decay, and explicit preference changes"
-  },
-  "learn-post": {
-    "outcome": "one grounded build-in-public post derived from real learning, with optional visual direction and idempotent logging",
-    "freedom": "High for angle, length, hook, CTA, and format; preserve factual grounding, user voice, privacy, and published-versus-draft state.",
-    "quality_gates": ["claims trace to today's actual work", "post teaches or reveals something specific", "only confirmed publication updates durable logs"],
-    "learning": "confirmed publication metrics, explicit edits, and audience-fit signals"
-  },
-  "linkedin-post-writer": {
-    "outcome": "a credible, distinctive LinkedIn post and optional visual built from a verified fact ledger",
-    "freedom": "High for structure, length, hook, CTA, and hashtags; preserve truth, user voice, privacy, and published-versus-draft separation.",
-    "quality_gates": ["fact ledger supports every concrete claim", "angle is specific and non-generic", "analytics conclusions carry sample size and confidence"],
-    "learning": "confirmed posts, explicit edits, and metrics with stale-learning decay"
   },
   "motion-graphics": {
     "outcome": "a short design-led motion piece where timing and visual transformation deliver the message",
@@ -220,12 +190,6 @@
     "freedom": "Medium. Adapt taxonomy, maps, links, and templates; preserve content, backlinks, user conventions, privacy, and recoverability.",
     "quality_gates": ["inventory and broken-link baseline are captured", "changes are previewed and reversible", "navigation, orphan, duplicate, and retrieval checks improve"],
     "learning": "accepted organization choices and measured retrieval friction"
-  },
-  "paper-deck-style": {
-    "outcome": "a coherent, high-end Paper deck whose style is inferred from brand and existing slides",
-    "freedom": "High for composition and style; preserve board dimensions, content truth, readability, and editable structure.",
-    "quality_gates": ["deck fingerprint captures grid, type, spacing, palette, and rhythm", "slides vary while remaining coherent", "rendered slide inspection passes"],
-    "learning": "deck-specific accepted edits and reusable style tokens"
   },
   "paper-mcp": {
     "outcome": "accurate Paper canvas edits performed through the live connected session and visually verified",
@@ -352,18 +316,6 @@
     "freedom": "High for voice and positioning; low for factual claims, platform limits, accessibility, and unsupported conversion promises.",
     "quality_gates": ["proof inventory supports positioning", "keywords and offer match target jobs", "rewrite is clear, credible, and scannable"],
     "learning": "profile views, invites, replies, hires, and explicit edits"
-  },
-  "upwork-proposal": {
-    "outcome": "one decisive, honest proposal for a worthwhile job, supported by a reusable freelancer proof bank",
-    "freedom": "High for structure, length, and tone; low for claims, job risk, bid economics, and platform actions.",
-    "quality_gates": ["job fit and scam risk are assessed", "proposal connects client need to verified proof", "screening answers and attachment plan are complete"],
-    "learning": "viewed, replied, interviewed, hired, and job-fit outcomes"
-  },
-  "visual-plan": {
-    "outcome": "the smallest useful interactive or static visual plan that makes implementation and review materially easier",
-    "freedom": "High for information design and medium for surface choice. Preserve evidence, privacy, file accuracy, and a useful local fallback.",
-    "quality_gates": ["visual form matches relationship being explained", "files, code, decisions, and open questions are accurate", "artifact remains usable when hosted tooling is unavailable"],
-    "learning": "accepted plan structures and implementation mismatches"
   },
   "website-to-video": {
     "outcome": "a finished site tour or showcase using authentic captures and a story aligned to the site's brand",

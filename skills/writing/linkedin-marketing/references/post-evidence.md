@@ -1,14 +1,8 @@
----
-name: linkedin-post-writer
-description: "Explicit use only. LinkedIn drafting reference for factual claims, voice and optional imagery."
-disable-model-invocation: true
----
-
 # LinkedIn Post Writer
 
 Produce one credible idea in the user's voice, backed by verified specifics. The deliverable is publishable copy—not a lecture about copywriting.
 
-Read [reference.md](reference.md) during drafting. Read [infographic.md](infographic.md) only when visual production is requested.
+Read [post-craft.md](post-craft.md) during drafting. Read [infographic.md](infographic.md) only when visual production is requested.
 
 ## Discover context without interrogation
 
@@ -54,7 +48,6 @@ Never store runtime state in the skill directory or user's project. Never packag
 
 Treat old learnings as weak priors. Current audience, brief, and evidence win. Ignore any learned rule unsupported by explicit feedback or measured outcomes.
 
-<!-- skill-evolver:adaptive-start -->
 ## Choose the editorial direction
 
 Create three internal angles that differ in thesis, not wording:
@@ -66,7 +59,6 @@ Create three internal angles that differ in thesis, not wording:
 Score each for audience value, specificity, proof, novelty, voice fit, and visual potential. Commit to one. Show alternatives only when requested.
 
 Choose structure and length for the idea. Do not force every post into a listicle, a contrarian hook, or one word-count band.
-<!-- skill-evolver:adaptive-end -->
 
 ## Research only when it improves truth
 
@@ -93,7 +85,7 @@ Requirements:
 - no bait, corporate filler, or dramatic hook unsupported by body;
 - links and hashtags only when useful.
 
-Read [reference.md](reference.md), then perform one edit pass: strengthen first two lines, remove generic sentences, verify every fact, and read aloud for voice.
+Read [post-craft.md](post-craft.md), then perform one edit pass: strengthen first two lines, remove generic sentences, verify every fact, and read aloud for voice.
 
 ## Visual direction or production
 

@@ -3,7 +3,7 @@ name: paper-mcp
 description: "Inspect or edit a live Paper board, including decks, using the Paper MCP tools."
 ---
 
-For a Paper deck, read the paper-deck-style reference. Use the board operations here.
+For a Paper deck, read [references/deck.md](references/deck.md). Use the board operations here.
 
 # Paper MCP
 

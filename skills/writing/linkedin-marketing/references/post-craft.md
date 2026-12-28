@@ -1,6 +1,6 @@
 # LinkedIn Writing Reference
 
-Load during drafting. Orchestration and external runtime-state rules live in `SKILL.md`.
+Load during drafting. Orchestration and external runtime-state rules live in `post-evidence.md`.
 
 ## Hook patterns
 

@@ -1,6 +1,6 @@
 ---
 name: learn-day
-description: Track daily learning and shipped work, write structured Obsidian notes, calculate weekly consistency, detect evidence-backed learning patterns, and coach the next action. Use when the user asks to log learning, record what they studied or shipped, review their learning week, measure a consume-to-create habit, maintain a learning streak, or improve a self-education plan.
+description: Track daily learning and shipped work, write structured Obsidian notes, calculate weekly consistency, detect evidence-backed learning patterns, and coach the next action. Use when the user asks to log learning, turn a learning into a post, record what they studied or shipped, review their learning week, measure a consume-to-create habit, maintain a learning streak, or improve a self-education plan.
 ---
 
 # Learn Day
@@ -14,6 +14,7 @@ Read [templates.md](templates.md) for note and log schemas. Read [learning.md](l
 - **Log**: capture today's study, practice, and shipped output.
 - **Week**: calculate a seven-day scorecard and coach next week.
 - **Setup**: create or update profile, vault, metrics, and learning tracks.
+- **Post**: turn one real learning into a LinkedIn post by following [post.md](post.md).
 - **Repair**: reconcile missing or inconsistent notes and structured logs.
 
 Infer mode from the request. Empty invocation means Log. Run Setup only when no usable profile exists.

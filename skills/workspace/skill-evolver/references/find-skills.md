@@ -1,9 +1,3 @@
----
-name: find-skills
-description: "Explicit use only. Compare trusted skill sources for an explicit installation or discovery request."
-disable-model-invocation: true
----
-
 # Find Skills
 
 Find the smallest trustworthy skill set that fits the user's actual task and agent environment. Discovery is read-only; installation or updating requires authority from the current request.
@@ -111,7 +105,6 @@ When no candidate clears the quality bar:
 - Prefer one capable skill over overlapping packages that compete for context.
 - Verify current CLI help before relying on experimental commands.
 
-<!-- skill-evolver:adaptive-start -->
 ## Adaptive excellence
 
 - Optimize for: a small ranked set of trustworthy skills that genuinely match the user's task and environment
@@ -119,4 +112,3 @@ When no candidate clears the quality bar:
 - Autonomy: inventory installed skills, search query variants, inspect candidates, rank tradeoffs, and verify authorized installation end to end.
 - Quality gate: requirements and platform are captured; recommendations include provenance and tradeoffs; installation status is verified rather than assumed. Revise once when any gate is weak.
 - Learning: after explicit feedback or measurable results, record selected results, rejected matches, and ecosystem compatibility through `skill-evolver`. Never self-edit from silence, a single unverified outcome, or model self-rating.
-<!-- skill-evolver:adaptive-end -->

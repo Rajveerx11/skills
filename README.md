@@ -1,6 +1,6 @@
 # Agent Skills Portfolio
 
-Canonical source for 72 skills shared across Codex, Claude Code, and the common agent-skills root.
+Canonical source for 64 skills shared across Codex, Claude Code, and the common agent-skills root.
 
 Each skill is outcome-driven: strong model judgment where work is subjective, exact guardrails where correctness or safety is fragile, reusable scripts for repeated operations, and observable quality gates.
 
@@ -44,7 +44,7 @@ python scripts/install_hermes.py . --verify-only
 
 ## Automatic and manual-only skills
 
-Agents may load 43 of these skills on their own. The other 29 are marked *(manual-only)* below: they run only when you name them or another skill points to them. This keeps overlapping skills from competing. See [Portfolio Maintenance](docs/MAINTENANCE.md#automatic-and-manual-only-skills) for how each agent handles this.
+Agents may load 41 of these skills on their own. The other 23 are marked *(manual-only)* below: they run only when you name them or another skill points to them. This keeps overlapping skills from competing. See [Portfolio Maintenance](docs/MAINTENANCE.md#automatic-and-manual-only-skills) for how each agent handles this.
 
 ## Categories
 
@@ -62,7 +62,6 @@ Agents may load 43 of these skills on their own. The other 29 are marked *(manua
 - **[code-structure](skills/building/code-structure/SKILL.md)** *(manual-only)* — Refactoring reference for extracting shared services with behavior tests.
 - **[composio](skills/building/composio/SKILL.md)** — Build or repair Composio integrations for AI agents, including scoped sessions, tool discovery and execution, connected-account authentication, MCP exposure, triggers, and multi-app workflo…
 - **[frontend-design-skill](skills/building/frontend-design-skill/SKILL.md)** — Design and implement production-grade product frontend code, including application screens, dashboards, interactive flows, data-heavy pages, and reusable components.
-- **[genmedia](skills/building/genmedia/SKILL.md)** — Use the genmedia CLI for a requested fal.ai job, quote or download.
 - **[n8n](skills/building/n8n/SKILL.md)** — Design, build, import, export, test, or repair n8n workflows, expressions, custom nodes, webhooks, credentials, and API/CLI automation.
 - **[paper-mcp](skills/building/paper-mcp/SKILL.md)** — Inspect or edit a live Paper board, including decks, using the Paper MCP tools.
 - **[scrapling](skills/building/scrapling/SKILL.md)** — Scrape, crawl, or extract websites with Scrapling, including JavaScript rendering and adaptive selectors.
@@ -84,14 +83,12 @@ Agents may load 43 of these skills on their own. The other 29 are marked *(manua
 - **[archify](skills/design/archify/SKILL.md)** — Create polished, validated architecture, workflow, sequence, data-flow, and lifecycle/state diagrams as explorable standalone HTML with inline SVG, dark/light themes, optional trace motion,…
 - **[design-taste-frontend](skills/design/design-taste-frontend/SKILL.md)** *(manual-only)* — Optional visual direction for a new marketing site or portfolio.
 - **[impeccable](skills/design/impeccable/SKILL.md)** — Operate on an existing frontend interface through the Impeccable command suite.
-- **[paper-deck-style](skills/design/paper-deck-style/SKILL.md)** *(manual-only)* — Slide composition reference for a deck on a Paper board.
 - **[ui-ux-pro-max](skills/design/ui-ux-pro-max/SKILL.md)** *(manual-only)* — Query the bundled UI/UX dataset for style, palette, typography, UX, chart or stack guidance.
 
 ## sales
 
 - **[customer-support](skills/sales/customer-support/SKILL.md)** — Triage a customer support case or draft a support response using the relevant product policy.
 - **[enrich-lead](skills/sales/enrich-lead/SKILL.md)** — Verify business lead evidence from multiple sources when a provider-specific lookup is insufficient.
-- **[lead-scrapping-apify](skills/sales/lead-scrapping-apify/SKILL.md)** — Run an authorized Apify lead-discovery actor with a spend limit and resumable output.
 
 ## video
 
@@ -121,7 +118,6 @@ Agents may load 43 of these skills on their own. The other 29 are marked *(manua
 ## workspace
 
 - **[create-skill](skills/workspace/create-skill/SKILL.md)** *(manual-only)* — Portable skill-authoring reference for skill-evolver and cross-host compatibility.
-- **[find-skills](skills/workspace/find-skills/SKILL.md)** *(manual-only)* — Compare trusted skill sources for an explicit installation or discovery request.
 - **[herdr](skills/workspace/herdr/SKILL.md)** — Control Herdr, a terminal multiplexer for coding agents.
 - **[leaf](skills/workspace/leaf/SKILL.md)** — Preview Markdown with the installed Leaf terminal viewer.
 - **[learn-day](skills/workspace/learn-day/SKILL.md)** — Track daily learning and shipped work, write structured Obsidian notes, calculate weekly consistency, detect evidence-backed learning patterns, and coach the next action.
@@ -131,20 +127,16 @@ Agents may load 43 of these skills on their own. The other 29 are marked *(manua
 - **[purpose-discovery](skills/workspace/purpose-discovery/SKILL.md)** *(manual-only)* — Explicit discovery interview for an idea without a clear practical use case.
 - **[session-handoff](skills/workspace/session-handoff/SKILL.md)** — Prepare a verified handoff for another session on explicit request.
 - **[skill-evolver](skills/workspace/skill-evolver/SKILL.md)** — Audit, maintain or sync a cross-agent skill portfolio.
-- **[visual-plan](skills/workspace/visual-plan/SKILL.md)** *(manual-only)* — Prepare a visual plan, diagram, wireframe or interactive planning artifact.
 
 ## writing
 
 - **[agent-reach](skills/writing/agent-reach/SKILL.md)** *(manual-only)* — Retrieve public content through a named Agent Reach backend; requires its CLI.
 - **[caveman](skills/writing/caveman/SKILL.md)** *(manual-only)* — Apply /caveman compression for one explicitly requested answer.
 - **[frontend-slides](skills/writing/frontend-slides/SKILL.md)** — Create printable HTML browser slides.
-- **[learn-post](skills/writing/learn-post/SKILL.md)** *(manual-only)* — Turn verified learning notes into input for a LinkedIn draft.
 - **[linkedin-marketing](skills/writing/linkedin-marketing/SKILL.md)** — Plan, draft or review LinkedIn content.
-- **[linkedin-post-writer](skills/writing/linkedin-post-writer/SKILL.md)** *(manual-only)* — LinkedIn drafting reference for factual claims, voice and optional imagery.
 - **[researcher](skills/writing/researcher/SKILL.md)** — Synthesize multiple sources for a decision requiring evidence, uncertainty and citations.
 - **[resume-tailor](skills/writing/resume-tailor/SKILL.md)** — Tailor a master resume or CV to a specific job description and produce an honest, ATS-readable, recruiter-ready application package.
 - **[slideshow](skills/writing/slideshow/SKILL.md)** *(manual-only)* — Interactive deck schema and presenter controls for HyperFrames.
 - **[slopmonster](skills/writing/slopmonster/SKILL.md)** *(manual-only)* — Optional local editorial lint for an explicitly requested prose review.
 - **[upwork](skills/writing/upwork/SKILL.md)** — Audit an Upwork profile or evaluate and draft a proposal for one job using verified experience.
-- **[upwork-proposal](skills/writing/upwork-proposal/SKILL.md)** *(manual-only)* — Job-specific fit and proposal reference for the Upwork workflow.
 - **[youtube-researcher](skills/writing/youtube-researcher/SKILL.md)** — Research YouTube topics, niches, creators, channels, competitors, videos, titles, and transcripts using the bundled SerpApi/Supadata helper.

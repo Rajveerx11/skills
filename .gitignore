@@ -17,9 +17,6 @@
 # Private skill runtime state
 skills/workspace/learn-day/data/
 skills/workspace/plan-day/data/
-skills/writing/linkedin-post-writer/.consent
-skills/writing/linkedin-post-writer/memory/
-skills/writing/linkedin-post-writer/.skill-data/
 skills/video/shorts/LEARNINGS.md
 skills/video/shorts/history/
 skills/video/shorts/memory/

@@ -14,7 +14,6 @@ TARGET_ORDER = ("codex", "claude", "agents")
 REPARSE_POINT = 0x0400
 RUNTIME_EXCLUDES = {
     "learn-day": ["data/**"],
-    "linkedin-post-writer": [".consent", "memory/**", ".skill-data/**"],
     "plan-day": ["data/**"],
     "remotion-to-hyperframes": [
         "assets/test-corpus/run-report.json",

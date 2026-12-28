@@ -120,14 +120,6 @@
       ]
     },
     {
-      "name": "find-skills",
-      "path": "skills/workspace/find-skills",
-      "targets": [
-        "claude",
-        "agents"
-      ]
-    },
-    {
       "name": "frontend-design-skill",
       "path": "skills/building/frontend-design-skill",
       "targets": [
@@ -146,14 +138,6 @@
     {
       "name": "general-video",
       "path": "skills/video/general-video",
-      "targets": [
-        "claude",
-        "agents"
-      ]
-    },
-    {
-      "name": "genmedia",
-      "path": "skills/building/genmedia",
       "targets": [
         "claude",
         "agents"
@@ -272,14 +256,6 @@
       ]
     },
     {
-      "name": "lead-scrapping-apify",
-      "path": "skills/sales/lead-scrapping-apify",
-      "targets": [
-        "claude",
-        "agents"
-      ]
-    },
-    {
       "name": "leaf",
       "path": "skills/workspace/leaf",
       "targets": [
@@ -299,14 +275,6 @@
       ]
     },
     {
-      "name": "learn-post",
-      "path": "skills/writing/learn-post",
-      "targets": [
-        "claude",
-        "agents"
-      ]
-    },
-    {
       "name": "linkedin-marketing",
       "path": "skills/writing/linkedin-marketing",
       "targets": [
@@ -322,19 +290,6 @@
         "testing/**",
         "marketing/**",
         ".codex-marketplace/**"
-      ]
-    },
-    {
-      "name": "linkedin-post-writer",
-      "path": "skills/writing/linkedin-post-writer",
-      "targets": [
-        "claude",
-        "agents"
-      ],
-      "runtime_excludes": [
-        ".consent",
-        "memory/**",
-        ".skill-data/**"
       ]
     },
     {
@@ -364,14 +319,6 @@
     {
       "name": "obsidian-vault-tune-up",
       "path": "skills/workspace/obsidian-vault-tune-up",
-      "targets": [
-        "claude",
-        "agents"
-      ]
-    },
-    {
-      "name": "paper-deck-style",
-      "path": "skills/design/paper-deck-style",
       "targets": [
         "claude",
         "agents"
@@ -589,22 +536,6 @@
     {
       "name": "upwork",
       "path": "skills/writing/upwork",
-      "targets": [
-        "claude",
-        "agents"
-      ]
-    },
-    {
-      "name": "upwork-proposal",
-      "path": "skills/writing/upwork-proposal",
-      "targets": [
-        "claude",
-        "agents"
-      ]
-    },
-    {
-      "name": "visual-plan",
-      "path": "skills/workspace/visual-plan",
       "targets": [
         "claude",
         "agents"

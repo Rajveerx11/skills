@@ -3,7 +3,7 @@ name: upwork
 description: "Audit an Upwork profile or evaluate and draft a proposal for one job using verified experience."
 ---
 
-For one job, use the upwork-proposal reference with the same evidence bank. Stop at a draft unless submission is authorized.
+To judge or answer one job post, follow [proposal.md](proposal.md) with the same evidence bank. Stop at a draft unless submission is authorized.
 
 # Upwork Profile
 

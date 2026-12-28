@@ -3,7 +3,7 @@
   "groupings": [
     {
       "title": "Building",
-      "skills": ["build-premium-website", "code-structure", "composio", "frontend-design-skill", "genmedia", "n8n", "paper-mcp", "scrapling", "tailscale", "trigger-dev"]
+      "skills": ["build-premium-website", "code-structure", "composio", "frontend-design-skill", "n8n", "paper-mcp", "scrapling", "tailscale", "trigger-dev"]
     },
     {
       "title": "Checking",
@@ -11,11 +11,11 @@
     },
     {
       "title": "Design",
-      "skills": ["archify", "design-taste-frontend", "impeccable", "paper-deck-style", "ui-ux-pro-max"]
+      "skills": ["archify", "design-taste-frontend", "impeccable", "ui-ux-pro-max"]
     },
     {
       "title": "Sales",
-      "skills": ["customer-support", "enrich-lead", "lead-scrapping-apify"]
+      "skills": ["customer-support", "enrich-lead"]
     },
     {
       "title": "Video",
@@ -23,11 +23,11 @@
     },
     {
       "title": "Workspace",
-      "skills": ["create-skill", "find-skills", "herdr", "leaf", "learn-day", "obsidian-vault-tune-up", "plan-day", "ponytail", "purpose-discovery", "session-handoff", "skill-evolver", "visual-plan"]
+      "skills": ["create-skill", "herdr", "leaf", "learn-day", "obsidian-vault-tune-up", "plan-day", "ponytail", "purpose-discovery", "session-handoff", "skill-evolver"]
     },
     {
       "title": "Writing",
-      "skills": ["agent-reach", "caveman", "frontend-slides", "learn-post", "linkedin-marketing", "linkedin-post-writer", "researcher", "resume-tailor", "slideshow", "slopmonster", "upwork", "upwork-proposal", "youtube-researcher"]
+      "skills": ["agent-reach", "caveman", "frontend-slides", "linkedin-marketing", "researcher", "resume-tailor", "slideshow", "slopmonster", "upwork", "youtube-researcher"]
     }
   ]
 }

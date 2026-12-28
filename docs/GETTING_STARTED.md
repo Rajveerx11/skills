@@ -1,6 +1,6 @@
 # Getting Started
 
-This repository is the canonical source for 72 portable skills shared across Codex, Claude Code, a common agent-skills root, and Hermes Agent.
+This repository is the canonical source for 64 portable skills shared across Codex, Claude Code, a common agent-skills root, and Hermes Agent.
 
 ## Requirements
 
@@ -63,7 +63,7 @@ hermes skills tap add Rajveerx11/skills
 hermes skills search scrapling --source Rajveerx11/skills
 ```
 
-For full local access to all 72 skills, use the preview-first installer:
+For full local access to all 64 skills, use the preview-first installer:
 
 ```bash
 python scripts/install_hermes.py .

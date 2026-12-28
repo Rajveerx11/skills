@@ -1,16 +1,10 @@
----
-name: learn-post
-description: "Explicit use only. Turn verified learning notes into input for a LinkedIn draft."
-disable-model-invocation: true
----
-
 # Learn Post
 
 Turn one real learning into one useful, human post. Reduce ceremony: discover today's context, choose the strongest angle, write the post, then offer an idempotent log update.
 
 ## Resolve companion context
 
-Use the current conversation and explicit arguments first. If needed, discover the installed `learn-day` and `linkedin-post-writer` skills from the active skill catalog or user-owned global skill roots. Do not hardcode `.claude` paths when a loaded skill directory or catalog entry is available.
+Use the current conversation and explicit arguments first. If needed, use this skill's own profile and discover the installed `linkedin-marketing` skill (its `references/post-evidence.md`) from the active skill catalog or user-owned global skill roots. Do not hardcode `.claude` paths when a loaded skill directory or catalog entry is available.
 
 Read:
 
@@ -34,7 +28,6 @@ Mark uncertain facts and omit them. Never invent metrics, duration, quotes, cust
 
 If neither arguments nor today's note contains enough substance, ask one question: what did you learn or ship today, in messy form?
 
-<!-- skill-evolver:adaptive-start -->
 ## Choose the angle
 
 Create three internal angles:
@@ -44,7 +37,6 @@ Create three internal angles:
 - **Point of view:** make a defensible claim learned from the work.
 
 Score them for specificity, audience value, proof, novelty, and authenticity. Choose one. Do not make the user select unless two angles remain tied or they explicitly ask for variants.
-<!-- skill-evolver:adaptive-end -->
 
 ## Write
 

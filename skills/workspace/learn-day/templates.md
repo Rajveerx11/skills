@@ -149,7 +149,7 @@ Set once at Setup. The skill reads this every run. Edit by re-running `/learn-da
 }
 ```
 
-Use the same artifact schema as `learn-post`. Allowed status values are
+Use the same artifact schema as [post.md](post.md). Allowed status values are
 `draft`, `scheduled`, and `published`. Only unique `artifact_id` values with
 `status: published` count as shipped or extend the shipping streak. Upsert by
 `artifact_id`, then `source_ref`; never increment counters blindly.
