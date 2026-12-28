@@ -1,6 +1,6 @@
 # Agent Skills Portfolio
 
-Canonical source for 79 skills shared across Codex, Claude Code, and the common agent-skills root.
+Canonical source for 72 skills shared across Codex, Claude Code, and the common agent-skills root.
 
 Each skill is outcome-driven: strong model judgment where work is subjective, exact guardrails where correctness or safety is fragile, reusable scripts for repeated operations, and observable quality gates.
 
@@ -44,7 +44,7 @@ python scripts/install_hermes.py . --verify-only
 
 ## Automatic and manual-only skills
 
-Agents may load 43 of these skills on their own. The other 36 are marked *(manual-only)* below: they run only when you name them or another skill points to them. This keeps overlapping skills from competing. See [Portfolio Maintenance](docs/MAINTENANCE.md#automatic-and-manual-only-skills) for how each agent handles this.
+Agents may load 43 of these skills on their own. The other 29 are marked *(manual-only)* below: they run only when you name them or another skill points to them. This keeps overlapping skills from competing. See [Portfolio Maintenance](docs/MAINTENANCE.md#automatic-and-manual-only-skills) for how each agent handles this.
 
 ## Categories
 
@@ -63,7 +63,6 @@ Agents may load 43 of these skills on their own. The other 36 are marked *(manua
 - **[composio](skills/building/composio/SKILL.md)** — Build or repair Composio integrations for AI agents, including scoped sessions, tool discovery and execution, connected-account authentication, MCP exposure, triggers, and multi-app workflo…
 - **[frontend-design-skill](skills/building/frontend-design-skill/SKILL.md)** — Design and implement production-grade product frontend code, including application screens, dashboards, interactive flows, data-heavy pages, and reusable components.
 - **[genmedia](skills/building/genmedia/SKILL.md)** — Use the genmedia CLI for a requested fal.ai job, quote or download.
-- **[local-coder](skills/building/local-coder/SKILL.md)** *(manual-only)* — Explicit Windows llama.cpp profile only.
 - **[n8n](skills/building/n8n/SKILL.md)** — Design, build, import, export, test, or repair n8n workflows, expressions, custom nodes, webhooks, credentials, and API/CLI automation.
 - **[paper-mcp](skills/building/paper-mcp/SKILL.md)** — Inspect or edit a live Paper board, including decks, using the Paper MCP tools.
 - **[scrapling](skills/building/scrapling/SKILL.md)** — Scrape, crawl, or extract websites with Scrapling, including JavaScript rendering and adaptive selectors.
@@ -72,9 +71,6 @@ Agents may load 43 of these skills on their own. The other 36 are marked *(manua
 
 ## checking
 
-- **[archify-review](skills/checking/archify-review/SKILL.md)** *(manual-only)* — Archify maintainer reference for issue value, cost and impact.
-- **[autofix](skills/checking/autofix/SKILL.md)** *(manual-only)* — Triage existing CodeRabbit GitHub threads and apply individually approved fixes.
-- **[code-review](skills/checking/code-review/SKILL.md)** *(manual-only)* — Run an explicitly authorized CodeRabbit review or interpret existing CodeRabbit output.
 - **[cost-reducer](skills/checking/cost-reducer/SKILL.md)** — Compare measured cost per successful operation against a comparable baseline.
 - **[greploop](skills/checking/greploop/SKILL.md)** — Handle an explicitly requested Greptile feedback cycle for an existing change.
 - **[playwright-skill](skills/checking/playwright-skill/SKILL.md)** *(manual-only)* — Run a requested browser regression check using a project test suite or the locked Playwright runner.
@@ -99,9 +95,7 @@ Agents may load 43 of these skills on their own. The other 36 are marked *(manua
 
 ## video
 
-- **[ai-video-editor](skills/video/ai-video-editor/SKILL.md)** *(manual-only)* — Explicit Windows NextWork editing requests only.
 - **[brag](skills/video/brag/SKILL.md)** *(manual-only)* — Local project input for product-launch-video.
-- **[creator-teardown](skills/video/creator-teardown/SKILL.md)** *(manual-only)* — Explicit Windows NextWork creator-style measurements only.
 - **[embedded-captions](skills/video/embedded-captions/SKILL.md)** — Add timed rail and embedded captions to existing single-speaker footage.
 - **[faceless-explainer](skills/video/faceless-explainer/SKILL.md)** — Make a narrated topic explainer from text without product capture or an existing voiceover.
 - **[general-video](skills/video/general-video/SKILL.md)** *(manual-only)* — Custom composition reference for HyperFrames when no specialist matches.
@@ -121,7 +115,6 @@ Agents may load 43 of these skills on their own. The other 36 are marked *(manua
 - **[pr-to-video](skills/video/pr-to-video/SKILL.md)** — Create a video explaining a specific pull request from its verified diff.
 - **[product-launch-video](skills/video/product-launch-video/SKILL.md)** — Make a product launch or promo clip.
 - **[remotion-to-hyperframes](skills/video/remotion-to-hyperframes/SKILL.md)** *(manual-only)* — Explicit migration of an existing Remotion composition to HyperFrames with source linting and visual parity tests.
-- **[remotion-video-prompt](skills/video/remotion-video-prompt/SKILL.md)** *(manual-only)* — Turn a video idea into a Remotion master prompt; also the storyboard reference for shorts.
 - **[shorts](skills/video/shorts/SKILL.md)** — Create a YouTube Short or shipped-feature story.
 - **[website-to-video](skills/video/website-to-video/SKILL.md)** — Capture a general website/URL and turn it into a HyperFrames video (site tour, showcase, or social clip from the site's own visuals).
 

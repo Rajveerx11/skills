@@ -16,32 +16,8 @@
       ]
     },
     {
-      "name": "ai-video-editor",
-      "path": "skills/video/ai-video-editor",
-      "targets": [
-        "claude",
-        "agents"
-      ]
-    },
-    {
       "name": "archify",
       "path": "skills/design/archify",
-      "targets": [
-        "claude",
-        "agents"
-      ]
-    },
-    {
-      "name": "archify-review",
-      "path": "skills/checking/archify-review",
-      "targets": [
-        "claude",
-        "agents"
-      ]
-    },
-    {
-      "name": "autofix",
-      "path": "skills/checking/autofix",
       "targets": [
         "claude",
         "agents"
@@ -66,14 +42,6 @@
     {
       "name": "caveman",
       "path": "skills/writing/caveman",
-      "targets": [
-        "claude",
-        "agents"
-      ]
-    },
-    {
-      "name": "code-review",
-      "path": "skills/checking/code-review",
       "targets": [
         "claude",
         "agents"
@@ -106,14 +74,6 @@
     {
       "name": "create-skill",
       "path": "skills/workspace/create-skill",
-      "targets": [
-        "claude",
-        "agents"
-      ]
-    },
-    {
-      "name": "creator-teardown",
-      "path": "skills/video/creator-teardown",
       "targets": [
         "claude",
         "agents"
@@ -378,14 +338,6 @@
       ]
     },
     {
-      "name": "local-coder",
-      "path": "skills/building/local-coder",
-      "targets": [
-        "claude",
-        "agents"
-      ]
-    },
-    {
       "name": "media-use",
       "path": "skills/video/media-use",
       "targets": [
@@ -502,20 +454,6 @@
         "assets/test-corpus/tier-*/strip/**",
         "assets/test-corpus/tier-2-multi-scene/remotion-src/public/**",
         "assets/test-corpus/tier-2-multi-scene/hf-src/assets/**"
-      ]
-    },
-    {
-      "name": "remotion-video-prompt",
-      "path": "skills/video/remotion-video-prompt",
-      "targets": [
-        "claude",
-        "agents"
-      ],
-      "runtime_excludes": [
-        "LEARNINGS.md",
-        "history/**",
-        "memory/**",
-        ".skill-data/**"
       ]
     },
     {

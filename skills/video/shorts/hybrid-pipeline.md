@@ -28,8 +28,8 @@ installed — but OBS has no auto-zoom, so flag the quality gap).
 
 ## Step-by-step
 
-1. **Plan shots from the storyboard.** Take the 3-act spine (from `remotion-video-prompt`) and tag
-   each beat: `LIVE UI` (film it) vs `OVERLAY` (HyperFrames alpha) vs `FULL-SCREEN GRAPHIC`
+1. **Plan shots from the storyboard.** Use a 3-act spine: hook (0–15%), demo (15–80%),
+   call to action (80–100%). Tag each beat: `LIVE UI` (film it) vs `OVERLAY` (HyperFrames alpha) vs `FULL-SCREEN GRAPHIC`
    (HyperFrames scene). Write the on-screen copy + which real flow each live beat shows. Keep the
    anti-hallucination rule — every claim traces to the real app.
 

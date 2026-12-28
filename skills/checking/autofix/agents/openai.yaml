@@ -1,6 +1,0 @@
-interface:
-  display_name: "CodeRabbit Autofix"
-  short_description: "Validate review feedback with per-change approval"
-  default_prompt: "Use $autofix to validate CodeRabbit findings and request approval for each fix."
-policy:
-  allow_implicit_invocation: false

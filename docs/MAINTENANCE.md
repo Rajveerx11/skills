@@ -8,15 +8,15 @@ Managed system skills, plugin caches, package-manager content, credentials, runt
 
 ## Current inventory
 
-The manifest contains 79 unique skills across seven categories. See [Local Skill Import](LOCAL_SKILL_IMPORT.md) for the latest additions, provenance, exclusions, and validation scope:
+The manifest contains 72 unique skills across seven categories. See [Local Skill Import](LOCAL_SKILL_IMPORT.md) for the latest additions, provenance, exclusions, and validation scope:
 
 | Category | Skills |
 |---|---:|
-| building | 11 |
-| checking | 10 |
+| building | 10 |
+| checking | 7 |
 | design | 5 |
 | sales | 3 |
-| video | 25 |
+| video | 22 |
 | workspace | 12 |
 | writing | 13 |
 
@@ -25,8 +25,8 @@ Install-target counts overlap because one skill may target more than one root:
 | Target | Direct manifest skills |
 |---|---:|
 | Codex (via shared root) | 0 |
-| Claude Code | 79 |
-| Common agent root | 79 |
+| Claude Code | 72 |
+| Common agent root | 72 |
 
 `skills-manifest.json` is the source of truth for these mappings. `skills.sh.json` is the source of truth for Hermes category groupings.
 
@@ -99,7 +99,7 @@ How each agent treats a manual-only skill:
 | Gemini CLI | Discouraged by the description only | `gemini skills disable <name> --scope user` |
 | Hermes | Discouraged by the description only | `skills.disabled` in `config.yaml` |
 
-`autofix` is manual-only because the separately installed `coderabbit-review` and `coderabbit-autofix` skills cover the same work.
+CodeRabbit work is covered by the separately installed `coderabbit-review` and `coderabbit-autofix` skills, which are not part of this repository.
 
 ## Generated documentation
 
@@ -128,7 +128,7 @@ Keep the receipt until the updated portfolio has been exercised successfully. Re
 ## Pre-push checklist
 
 - Repository working tree contains only intended changes.
-- Manifest and Hermes groupings contain the same 79 unique names.
+- Manifest and Hermes groupings contain the same 72 unique names.
 - README catalog was regenerated.
 - Skills that call a newly manual-only skill read its `SKILL.md` directly.
 - Documentation relative links pass.

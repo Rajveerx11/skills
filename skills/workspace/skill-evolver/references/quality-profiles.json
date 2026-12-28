@@ -1,39 +1,9 @@
 {
-  "ai-video-editor": {
-    "outcome": "an approved cut and styled edit of existing footage using the installed NextWork editor",
-    "freedom": "Medium. Adapt editing choices; preserve source footage, transcript verification, stills approval, and explicit authorization for paid services.",
-    "quality_gates": ["installed editor readiness is verified", "cut and transcript are approved before styling", "render and source protection are verified"],
-    "learning": "explicit editing preferences and reproduced pipeline failures"
-  },
   "archify": {
     "outcome": "a validated, explorable diagram grounded in verified system facts",
     "freedom": "High for visual composition; preserve schema contracts, deterministic delivery, and separate browser and perceptual evidence.",
     "quality_gates": ["specification matches the requested topology", "all required artifact checks pass", "browser and visual review status are reported truthfully"],
     "learning": "explicit layout feedback and validated geometry failures"
-  },
-  "archify-review": {
-    "outcome": "an evidence-based maintenance decision balancing value, cost, and impact",
-    "freedom": "Medium. Adapt review depth; preserve target revision, repository rules, evidence, and review-only boundaries.",
-    "quality_gates": ["the real problem and affected users are established", "cost and impact are grounded in source evidence", "recommendation names important uncertainties"],
-    "learning": "verified maintenance outcomes and explicit review feedback"
-  },
-  "autofix": {
-    "outcome": "validated CodeRabbit findings resolved only after per-change approval",
-    "freedom": "Low for authorization and thread state; adapt implementation only after validating each finding.",
-    "quality_gates": ["only current unresolved threads enter the queue", "each applied fix has explicit user approval", "tests pass and outbound summaries exclude secrets"],
-    "learning": "reproduced review findings and explicit approval corrections"
-  },
-  "code-review": {
-    "outcome": "a correctly scoped CodeRabbit review with truthful severity and completion reporting",
-    "freedom": "Medium. Adapt source investigation; preserve requested scope, secrets screening, authentication boundaries, and actual completion status.",
-    "quality_gates": ["review scope is verified before transmission", "findings retain their reported severities", "failed or skipped reviews are never called clean"],
-    "learning": "validated findings and observed CLI compatibility failures"
-  },
-  "creator-teardown": {
-    "outcome": "a sourced, measured creator format report and style.json for the installed editor",
-    "freedom": "Medium. Adapt sampling; preserve public access, median controls, verbatim transcripts, and visual measurement.",
-    "quality_gates": ["samples have verified public provenance", "editing measurements come from real footage", "report separates evidence from unavailable data"],
-    "learning": "verified measurement corrections and explicit style feedback"
   },
   "leaf": {
     "outcome": "a readable local Markdown preview without modifying the source or blocking the agent",
@@ -233,12 +203,6 @@
     "quality_gates": ["fact ledger supports every concrete claim", "angle is specific and non-generic", "analytics conclusions carry sample size and confidence"],
     "learning": "confirmed posts, explicit edits, and metrics with stale-learning decay"
   },
-  "local-coder": {
-    "outcome": "the intended local model server started with verified model identity, safe resource settings, and exact process control",
-    "freedom": "Low for process, model, port, and hardware checks; medium for selecting a proven profile.",
-    "quality_gates": ["binary, model, RAM, VRAM, disk, and port preflight pass", "the exact PID and model identity are recorded", "health and inference checks pass"],
-    "learning": "explicitly successful benchmark profiles tied to model and hardware"
-  },
   "motion-graphics": {
     "outcome": "a short design-led motion piece where timing and visual transformation deliver the message",
     "freedom": "High for concept, typography, choreography, and transitions; preserve facts, assets, timing, readability, and render contracts.",
@@ -298,12 +262,6 @@
     "freedom": "Medium for implementation strategy; low for source semantics, timing, media, parameters, and parity checks.",
     "quality_gates": ["source lint identifies unsupported constructs", "translation map covers timing and components", "frame-strip or render diff meets parity threshold"],
     "learning": "versioned translation failures and regression corpus results"
-  },
-  "remotion-video-prompt": {
-    "outcome": "a buildable video brief containing concept, storyboard, assets, timing, audio, constraints, and validation",
-    "freedom": "High for creative direction and scene language; preserve product truth, brand, technical feasibility, and explicit assumptions.",
-    "quality_gates": ["concept is specific and strategically justified", "scene plan includes assets, timing, and communication purpose", "prompt contains build and validation requirements"],
-    "learning": "reviewed render outcomes, approved concepts, and reproducible failure patterns"
   },
   "researcher": {
     "outcome": "decision-ready synthesis whose claims, uncertainty, contradictions, and freshness are traceable",

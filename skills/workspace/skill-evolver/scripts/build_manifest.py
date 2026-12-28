@@ -28,7 +28,6 @@ RUNTIME_EXCLUDES = {
         "assets/test-corpus/tier-2-multi-scene/remotion-src/public/**",
         "assets/test-corpus/tier-2-multi-scene/hf-src/assets/**",
     ],
-    "remotion-video-prompt": ["LEARNINGS.md", "history/**", "memory/**", ".skill-data/**"],
     "shorts": ["LEARNINGS.md", "history/**", "memory/**", ".skill-data/**"],
     "skill-evolver": ["scripts/__pycache__/**", "scripts/*.pyc"],
 }

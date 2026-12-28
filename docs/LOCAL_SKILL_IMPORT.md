@@ -1,5 +1,7 @@
 # Local skill import
 
+> This is the record of one past import. `ai-video-editor`, `creator-teardown`, `archify-review`, `autofix` and `code-review` were removed on 2026-12-28.
+
 ## Scope
 
 Compared the GitHub `main` branch with ten local skill roots: Claude Code, Codex, the common agent root, Pi, Cursor user skills, Cursor bundled skills, Gemini, OpenCode, and both Hermes homes. Deduplicated linked installs and preserved the existing 70 canonical skills.

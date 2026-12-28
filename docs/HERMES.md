@@ -76,7 +76,7 @@ To block a skill completely, add it to `config.yaml` in the active Hermes home:
 ```yaml
 skills:
   disabled:
-    - autofix
+    - caveman
 ```
 
 A disabled skill cannot be used at all until you remove it from the list. Check the result with `hermes skills list`.
