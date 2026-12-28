@@ -80,15 +80,32 @@ description: What it does. Use when the user asks for concrete trigger contexts.
 ---
 ```
 
-1. Use imperative instructions for another capable agent.
-2. Lead with outcome, modes, and routing.
-3. Automate context discovery, batching, defaults, checkpoints, and verification.
-4. Treat subjective workflows as adaptable defaults; protect exact contracts.
-5. Ask only for decisions requiring user knowledge or authority.
-6. Link resources relative to the skill directory and state when to read them.
-7. Keep core file under 500 lines; move long variants and examples one level into `references/`.
-8. Never embed secrets, personal runtime logs, temporary files, or generated caches.
-9. Do not add README, changelog, install guide, or process diary inside the skill.
+Write the body as a short brief. Capable agents work out the steps; tell them what they cannot know.
+
+```markdown
+# Why
+Who needs this and what goes wrong without it.
+
+# Output
+- The finished thing, and what makes it good
+
+# Must know
+- Facts, limits and traps an agent would not guess
+
+# Never
+- Hard limits: safety, truth, cost, authority
+
+# Check
+- How to prove the result works
+```
+
+1. Leave out anything a strong agent already does well: generic steps, role-play openers, pep talk, repeated rules.
+2. Add a `Must know` line only for a real fact or a failure someone has seen.
+3. Keep exact steps where order or syntax matters: destructive operations, fragile APIs, exact formats, releases, security.
+4. Put detail needed only sometimes one level down in `references/`, and say when to read it.
+5. Aim for under 300 words. Going over is fine when every line earns its place.
+6. Never embed secrets, personal runtime logs, temporary files, or generated caches.
+7. Do not add README, changelog, install guide, or process diary inside the skill.
 
 ### 6. Add agent metadata
 
@@ -111,7 +128,7 @@ Then verify:
 - a fresh agent can complete a realistic task without hidden context;
 - safety and user authority remain intact.
 
-For substantial changes, forward-test with a fresh agent receiving only the skill and a realistic request. Do not leak the intended solution. Compare artifacts against the quality gates and revise once.
+For a substantial change, test it against the current version and no skill at all, following [references/evals.md](references/evals.md). Shorter is not proof of better: keep the current skill when it wins.
 
 ### 8. Install and hand off
 
@@ -124,13 +141,3 @@ Sync approved canonical files only. Back up overwritten globals, exclude runtime
 - Never copy managed vendor skills into a public repository without checking license and provenance.
 - Never learn from silence, model self-rating, or one unverified result.
 - Prefer one sharp skill over overlapping instructions that compete for context.
-
-<!-- skill-evolver:adaptive-start -->
-## Adaptive excellence
-
-- Optimize for: a concise, portable, tested skill with strong triggers and reusable resources
-- Freedom: Medium. Tailor workflow and resources to task variability; preserve platform syntax, validation, safety, and context efficiency.
-- Autonomy: inspect target runtimes and nearby conventions, generate reusable resources, validate, forward-test, install, and report without unnecessary handoffs.
-- Quality gate: positive and negative trigger cases are clear; all referenced resources and commands resolve; representative forward tests improve results. Revise once when any gate is weak.
-- Learning: after explicit feedback or measurable results, record versioned eval failures and explicit maintainer feedback through `skill-evolver`. Never self-edit from silence, a single unverified outcome, or model self-rating.
-<!-- skill-evolver:adaptive-end -->

@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Inject or refresh concise, per-skill adaptive sections from quality profiles."""
+"""Refresh existing per-skill adaptive sections from quality profiles.
+
+Skills written as a short brief have no adaptive section, and none is added.
+"""
 
 from __future__ import annotations
 
@@ -79,10 +82,8 @@ def main() -> int:
         if START in text and END in text and args.refresh:
             pattern = re.compile(re.escape(START) + r".*?" + re.escape(END) + r"\n?", re.S)
             updated = pattern.sub(adaptive, text)
-        elif not args.refresh:
-            updated = text
         else:
-            updated = text.rstrip() + "\n\n" + adaptive
+            updated = text
         if updated != path.read_text(encoding="utf-8"):
             changed.append(name)
             if args.apply:

@@ -4,7 +4,7 @@ These patterns contain Claude Code-specific metadata. For shared skills, keep
 `SKILL.md` frontmatter to `name` and `description`, then place Codex UI metadata
 in `agents/openai.yaml`.
 
-Real-world examples covering the major skill patterns. Use these as inspiration when creating new skills.
+Use these for runtime features (arguments, shell injection, scripts, file layout), not as a model for the body. They spell out more steps than a skill needs; write the body as the short brief described in `SKILL.md`.
 
 ## 1. Task Skill with Side Effects — Deploy
 

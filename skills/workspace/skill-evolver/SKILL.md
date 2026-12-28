@@ -61,7 +61,7 @@ Prefer changes in this order:
 1. Fix broken triggers, paths, commands, links, and portability.
 2. Remove unnecessary questions and manual handoffs.
 3. Add context discovery, sensible defaults, batch operations, reusable scripts, and artifact reuse.
-4. Add an outcome contract and domain-specific quality gate.
+4. Rewrite step-by-step bodies as a short brief (Why, Output, Must know, Never, Check) as described in `create-skill`. Keep exact steps only for fragile or destructive work.
 5. Add multiple creative directions only when judgment is subjective.
 6. Move long variants or examples into directly linked references.
 7. Add deterministic scripts for repeated or fragile operations.
@@ -94,8 +94,7 @@ Promotion rules:
 - State the hypothesis and expected improvement.
 - Patch the canonical skill and reusable resources.
 - Test scripts directly.
-- Forward-test complex revisions on realistic tasks without leaking the expected answer.
-- Compare output against the old version or a fixed rubric.
+- For a rewrite, compare the old version, the new one and no skill, using hidden evals written by another vendor's agent. Follow the evals reference in `create-skill`.
 - Revert or revise when quality does not improve.
 
 Never auto-commit, auto-push, or modify production systems unless the current user request authorizes it.
@@ -126,12 +125,3 @@ Report:
 - backup location;
 - repository commit/push state;
 - any runtime learning intentionally excluded from version control.
-
-<!-- skill-evolver:adaptive-start -->
-## Adaptive excellence
-
-- Optimize for: a safer, more autonomous, validated skill portfolio that improves from evidence without silent drift
-- Freedom: Medium. Adapt enhancements to each motive; preserve user authority, managed-file boundaries, safety contracts, validation, and rollback.
-- Quality gate: every skill has a purpose-specific profile; structural and representative behavior tests pass; canonical and installed copies match with backups. Revise once when any gate is weak.
-- Learning: after explicit feedback or measurable results, record explicit feedback, reproduced defects, and measured outcomes promoted through evidence gates through `skill-evolver`. Never self-edit from silence, a single unverified outcome, or model self-rating.
-<!-- skill-evolver:adaptive-end -->

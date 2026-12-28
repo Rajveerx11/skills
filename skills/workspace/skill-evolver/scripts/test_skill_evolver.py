@@ -259,6 +259,20 @@ class SkillEvolverTests(unittest.TestCase):
             self.assertIn("changed=0", second.stdout)
             self.assertEqual(before, (skill / "SKILL.md").read_bytes())
 
+    def test_refresh_leaves_brief_skills_alone(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            repo = Path(temporary)
+            skill = make_portfolio(repo)
+            path = skill / "SKILL.md"
+            text = path.read_text(encoding="utf-8")
+            start = text.find("<!-- skill-evolver:adaptive-start -->")
+            if start >= 0:
+                path.write_text(text[:start].rstrip() + "\n", encoding="utf-8")
+            before = path.read_bytes()
+            result = run_script("apply_profiles.py", repo, "--refresh", "--apply")
+            self.assertEqual(result.returncode, 0, result.stderr + result.stdout)
+            self.assertEqual(before, path.read_bytes())
+
     def test_record_outcome_rejects_secret_and_deduplicates(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             store = Path(temporary) / "outcomes.jsonl"
