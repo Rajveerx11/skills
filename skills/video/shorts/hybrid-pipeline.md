@@ -3,7 +3,7 @@
 The goal: SaaS marketing video that looks **one notch below a top studio**, built solo with AI +
 free/open-source tools on Windows. The lever is **real product footage + a grade + motion-graphic
 overlays** — not recreating the UI in code. Use this for the FOOTAGE and HYBRID pipelines from the
-Phase-0 router.
+`Must know` section of `SKILL.md`.
 
 Honest ceiling: this gets a dedicated solo creator to "very strong indie SaaS video." The last 20%
 is **editorial taste + iteration** — it improves per video; AI assists, it doesn't replace it.
@@ -31,7 +31,7 @@ installed — but OBS has no auto-zoom, so flag the quality gap).
 1. **Plan shots from the storyboard.** Take the 3-act spine (from `remotion-video-prompt`) and tag
    each beat: `LIVE UI` (film it) vs `OVERLAY` (HyperFrames alpha) vs `FULL-SCREEN GRAPHIC`
    (HyperFrames scene). Write the on-screen copy + which real flow each live beat shows. Keep the
-   anti-hallucination contract (`reference.md` §3) — every claim traces to the real app.
+   anti-hallucination rule — every claim traces to the real app.
 
 2. **Prep the app for filming.** Clean demo data (no lorem/garbage, realistic names/numbers), hide
    desktop clutter, set a comfortable window size, increase UI font/zoom slightly so it reads on
@@ -45,7 +45,7 @@ installed — but OBS has no auto-zoom, so flag the quality gap).
    callout chips / intro / outro / data-viz as a HyperFrames composition with **no opaque background
    layer** (the scene's bg stays transparent). Position elements where they'll sit over the footage.
    Render each with `npx hyperframes render --format webm` (VP9 alpha). Keep the brand system
-   (`style.md`) identical to the footage's on-screen UI so overlays feel native.
+   (`~/.skill-data/shorts/preferences.md`, if present) identical to the footage's on-screen UI so overlays feel native.
 
 5. **Assemble in DaVinci Resolve (Cut/Edit page).** Import footage + `.webm` overlays + VO + music.
    Cut to the VO/beat rhythm — hard hook in the first 1–2s (Short) / 5–10s (long-form). Overlays go
@@ -83,4 +83,4 @@ installed — but OBS has no auto-zoom, so flag the quality gap).
 
 Pure HyperFrames is the right call — not a downgrade — when there's no real UI to show: concept
 explainers, kinetic-typography hooks, animated diagrams, stat/number pops, brand stings, abstract
-motion. Don't film those; build them in-engine per `reference.md` §5.
+motion. Don't film those; build them in-engine with the `hyperframes*` skills.
