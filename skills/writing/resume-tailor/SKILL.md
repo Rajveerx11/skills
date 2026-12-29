@@ -1,6 +1,6 @@
 ---
 name: resume-tailor
-description: Tailor a master resume or CV to a specific job description and produce an honest, ATS-readable, recruiter-ready application package. Use for resume tailoring, CV customization, ATS optimization, job applications, role matching, gap analysis, recruiter-facing rewrites, cover letters, and application short answers. Supports pasted text, local files, and job URLs without inventing experience.
+description: Tailor a master resume or CV to a specific job description and produce an honest, ATS-readable, recruiter-ready application package. Use for resume tailoring, CV customization, ATS optimization, job applications, role matching, gap analysis, recruiter-facing rewrites, cover letters, and application short answers. Supports pasted text, local files, and job URLs without inventing experience. Also updates the resume published on a portfolio site.
 ---
 
 # Why
@@ -38,3 +38,15 @@ In `applications/<company>-<role>/`:
 - Render the DOCX and look at every page, then extract its text and compare it
   with `resume.md`
 - Read it as a sceptical interviewer: could the person back up every line?
+
+# Updating a portfolio resume
+For the resume on the person's own site, use this instead of `Output` above. No
+job ad or application package is needed.
+- Edit the site's tracked source, starting from the PDF that is live now. Keep the
+  theme, page count, contact details and unrelated text
+- Match the style of the existing entries and link the project's public repository
+- Give a small pilot its sample size and comparison; never turn it into a general
+  productivity claim
+- Deploy only when asked, then report the live link and PDF you verified
+- If `~/.skill-data/resume-tailor/portfolio.md` exists, follow it for the site's
+  own build, check and release steps. Keep its contents private
