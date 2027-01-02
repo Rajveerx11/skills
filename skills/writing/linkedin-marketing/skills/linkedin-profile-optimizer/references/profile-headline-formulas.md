@@ -1,6 +1,6 @@
 # Profile Headline Formulas
 
-**Character limit:** 220. Use all of them.
+**Character limit:** 220. Put the niche first; use the rest only if it adds something.
 
 ## The formula
 
@@ -36,7 +36,7 @@ Three parts separated by `|`. Each part does one job:
 ### For a consultant
 
 - ❌ "Marketing Consultant"
-- ✅ "I help service businesses get clients without ads | Marketing Consultant"
+- ✅ "I get local service businesses found in AI search answers | AEO for home-services firms"
 
 ### For a developer
 

@@ -12,16 +12,17 @@ Paste a viral LinkedIn post URL. Get back: which hook formula it uses, the exact
 - User finds a viral post they want to study
 - User wants to replicate a specific creator's pattern
 - Before `linkedin-post-writer` to seed a draft with a proven structure
+- User wants to know which ideas are already working in their niche (see Outlier mode)
 
 ## Input
 
-A LinkedIn post URL (any type: activity, share, ugcPost).
+A LinkedIn post URL (any type: activity, share, ugcPost). For outlier mode: about 10 recent posts each from a few creators in the niche, with reaction and comment counts.
 
 ## Output
 
 - **Formula identified** (F1-F20 from `../../references/hook-formulas.md`) with confidence score
 - **Structural breakdown:**
-  - Hook lines (first 210 chars)
+  - Hook lines (point by ~140 chars, whole hook within ~210)
   - Body architecture (sections + what each does)
   - Close pattern
   - Reaction-triggering devices (numbers, named entities, vulnerabilities)
@@ -42,6 +43,18 @@ A LinkedIn post URL (any type: activity, share, ugcPost).
 5. **Extract structure.** Pull each logical section and label it by formula role.
 6. **Generate blank template.** Replace specifics with `{slot}` markers that match the user's topic.
 7. **Audit the source.** Flag any AI tells in the original so the user doesn't copy them.
+
+## Outlier mode (find ideas that are already working)
+
+An outlier is a post that did far better than **that creator's own normal**. A small creator's outlier says more about the idea than a celebrity's average post.
+
+1. **Collect.** The bundled Apify client fetches single posts, not a creator's feed. Ask the user to paste recent posts with counts, or a list of post URLs to fetch. Do not add a paid actor or scrape a feed without being asked.
+2. **Baseline.** Per creator, take the median of reactions + comments over at least 8 posts. Fewer than 8: report "not enough data" instead of a multiple.
+3. **Flag.** Post ÷ median of 5x or more is an outlier; 3-5x is worth a look. Discount giveaways, comment-gates, job news and posts a bigger account reshared.
+4. **Name the idea** in one line, apart from its wording and format.
+5. **Rebuild it.** Keep the idea only. The user's version needs their own fact, their own view and new wording. If they have no fact for it, skip the idea or send it to `linkedin-interviewer`. Never copy lines, structure beat by beat, or the creator's numbers; credit the creator when the idea is clearly theirs.
+
+Return: creator, post, median, multiple, the idea, and the user's fact that could carry it.
 
 ## Example
 

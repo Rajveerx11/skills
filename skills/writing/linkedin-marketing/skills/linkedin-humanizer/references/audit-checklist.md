@@ -6,7 +6,7 @@ Run every draft through this before publishing. **Any FAIL = fix before posting.
 
 - [ ] Strongest insight is in line 1 (inverted pyramid structure)
 - [ ] Reader would click "see more" — no throat-clearing, no "I want to share..."
-- [ ] First 265 chars earn the mobile expand click (desktop gets 210 chars)
+- [ ] Hook's point lands by ~140 chars (mobile fold); whole hook fits ~210 (desktop fold)
 - [ ] No rhetorical question opener ("Have you ever...?")
 - [ ] No "In today's fast-paced world"
 
@@ -47,7 +47,7 @@ Run every draft through this before publishing. **Any FAIL = fix before posting.
 - [ ] Author replies to every comment within the first hour
 - [ ] No structural edits in first 60 min (typos only)
 - [ ] Author engages with 5+ other posts in the first 30 min after publishing
-- [ ] Seeding: 3-5 self-comments within 15-30 min to create thread depth
+- [ ] No self-comments added to pad the thread
 
 ## AI-tell scrub (see audit-ai-tells.md)
 

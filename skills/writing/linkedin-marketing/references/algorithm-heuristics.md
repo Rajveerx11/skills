@@ -25,6 +25,7 @@ Based on 360Brew paper (arXiv 2501.16450), AuthoredUp 2026 reach data, Trust Ins
 - Edit-safety window
 - Post-publish engagement windows
 - Pre-publish checklist
+- Creator-reported 2027 figures (unverified)
 
 ## Timing
 
@@ -50,7 +51,7 @@ Avoid: Mon before 9 AM, Fri after 2 PM, Sat/Sun (30-50% reach cut for B2B).
 ## Length
 
 - Sweet spot: **900-1,300 chars** (~150-220 words)
-- Hook cutoff: **first 210 chars** (mobile "… see more" line)
+- Hook cutoff: point by ~140 chars (mobile), whole hook by ~210 (desktop)
 - Long-form (1,500-1,900) works only with line breaks every 1-2 sentences and narrative payoff
 - Avoid <400 chars unless you're an established voice with punchy observations
 
@@ -117,7 +118,7 @@ Avoid: Mon before 9 AM, Fri after 2 PM, Sat/Sun (30-50% reach cut for B2B).
 
 - Desktop: ~210 chars before "…see more"
 - **Mobile: ~140 chars before "…see more"**
-- Write for the 140-char mobile line; the desktop window is a bonus.
+- Land the point inside 140; finish the hook inside 210. Third-party figures: the real cutoff can depend on line count and attached media, so check a preview when it matters.
 
 ## Close mechanics
 
@@ -186,12 +187,12 @@ Observed real consequence: one creator dropped from 8,500 to 340 impressions ove
 |---|---|---|
 | Warm-up | 15 min **BEFORE** publishing | Leave 3-5 substantive comments on others' posts |
 | Critical | First 30 min AFTER publishing | Reply to every comment within minutes |
-| Seeding | 15-30 min after posting | Leave 3-5 bonus comments on your own post to create thread depth |
+| First comment | At publish | One useful link or note, only if the post needs it. No self-comments to pad the thread |
 | Visibility bump | Reply within 1st hour | +35% visibility lift |
 
 ## Pre-publish checklist
 
-- [ ] Hook fits in first 210 chars
+- [ ] Hook's point lands by ~140 chars and the hook fits in 210
 - [ ] Em dashes capped at about one per 100 words (never swap one for a period); no en dashes (`–`) or double dashes (`--`)
 - [ ] No AI vocabulary blacklist (leverage, fundamentally, delve, etc.)
 - [ ] At least 1 specific number per 100 words
@@ -203,3 +204,13 @@ Observed real consequence: one creator dropped from 8,500 to 340 impressions ove
 - [ ] Line breaks between ideas, not every sentence
 - [ ] One moment of real vulnerability or stakes
 - [ ] Close is a question OR a clean landing (not "what do you think?")
+
+## Creator-reported 2027 figures (unverified)
+
+Chris Donnelly, 8-step LinkedIn framework video, reportedly from 292,000 posts and about 2 billion impressions. Recorded from a summary; no public copy of the report was found on 2027-01-02. He sells LinkedIn and AI-visibility products. Use as direction only and never quote as fact in a post.
+
+- Accounts over 100k followers lost 21% reach; under 1k lost 2%.
+- Small accounts reach about 21% of followers; large ones about 7%.
+- Personal stories get 23% more reach than generic advice.
+
+**What to do with it:** small follower counts are not a reason to wait, and a true story on the topic beats general tips.

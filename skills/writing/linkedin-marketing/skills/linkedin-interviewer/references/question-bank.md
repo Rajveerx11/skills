@@ -15,6 +15,9 @@ published.
 - "What did you spend most of last week actually doing?"
 - "If someone asked what you do, what do you say, and what do you leave out?"
 
+- "Scroll your photos from last month. Which one has a story behind it?"
+- "Look at your calendar. Which meeting or day changed what you did next?"
+
 Avoid: "Tell me about your career." It produces a CV read aloud.
 
 ## Timeline

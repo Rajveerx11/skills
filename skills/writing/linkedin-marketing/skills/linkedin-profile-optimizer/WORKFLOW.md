@@ -32,8 +32,8 @@ A structured audit + rewrite in this shape:
 ## Steps
 
 1. **Intake.** Collect profile state + goal. Flag missing sections.
-2. **Score each of 9 sections** against the checklist (see references/).
-3. **Rewrite headline** using `[What You Do] | [Who You Help] [Achieve What Result]` — fit all 220 chars.
+2. **Run the three gate checks** below, then **score each of 9 sections** against the checklist (see references/).
+3. **Rewrite headline** using `[What You Do] | [Who You Help] [Achieve What Result]` — up to 220 chars, with the niche first.
 4. **Rebuild About** with 7-step structure; verify first **265-275 chars** hook before "see more".
 5. **Curate Featured** (3 strong items) matched to the goal:
    - **Clients:** lead magnet + case study with results + calendar link
@@ -44,13 +44,19 @@ A structured audit + rewrite in this shape:
 8. **Draft recommendation requests** with specifics ("about [project/skill]") — don't send LinkedIn's generic template.
 9. **Deliver before/after diff** + expected uplift (3.9x views, 3-5x conversion, 71% more likely to land interviews).
 
+## Gate checks (before the scorecard)
+
+- [ ] **Six-second niche test.** Reading only photo, banner and headline, a stranger can say what the person does, for whom, and the one topic they own. "Marketing consultant" and "AI developer" fail.
+- [ ] **Identity verified** with LinkedIn's own verification, if available to them. The user does this themselves.
+- [ ] **One top link** to a lead magnet, newsletter or work page, with a label that says what the visitor gets. See `../../references/lead-magnets.md`.
+
 ## Nine-component scorecard
 
 | # | Section | Pass criteria (2026) |
 |---|---------|----------------------|
 | 1 | **Photo** | ≥400x400, face fills 60% of frame, <3 years old, natural light, slight smile |
 | 2 | **Banner** | 1584x396, text in right 2/3, high contrast, includes value prop + CTA, tests well on mobile |
-| 3 | **Headline** | Uses all 220 chars; format `[What You Do] | [Who You Help] [Result]` |
+| 3 | **Headline** | Names the niche first, up to 220 chars; format `[What You Do] | [Who You Help] [Result]` |
 | 4 | **About** | 200-300 words, first-person, 7-step structure, hook in first 265-275 chars |
 | 5 | **Featured** | 3 items, matched to goal, custom 1200x627 thumbnails |
 | 6 | **Experience** | Every bullet = `action verb + metric`, 5+ skills per role, media attached |

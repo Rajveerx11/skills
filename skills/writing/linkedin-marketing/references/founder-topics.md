@@ -381,4 +381,4 @@ the week so it never reads as engineered.
   a single named person and let everyone else overhear.
 
 See root `SKILL.md` §Voice rules for the global rules (no em dashes, capitalize
-names, specific numbers, hook in the first 210 chars).
+names, specific numbers, hook's point by ~140 chars, whole hook by 210).

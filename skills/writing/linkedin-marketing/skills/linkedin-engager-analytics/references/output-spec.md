@@ -4,11 +4,11 @@ Canonical sample outputs for the engager-analytics report. See `SKILL.md` for th
 
 ## Engager roster
 
-| # | Type | Name | Title | Company | Profile | ICP tier |
-|---|---|---|---|---|---|---|
-| 1 | commenter | Author A | Director | Cosmetics Co | linkedin.com/in/... | Prospect |
-| 2 | commenter | Author B | Senior PM | Enterprise SaaS Co | linkedin.com/in/... | Aspirational |
-| 3 | liker | Author C | Founder | Solo brand LLC | linkedin.com/in/... | Peer |
+| # | Type | Name | Title | Company | Profile | ICP tier | Intent |
+|---|---|---|---|---|---|---|---|
+| 1 | commenter | Author A | Director | Cosmetics Co | linkedin.com/in/... | Prospect | High (asked a question) |
+| 2 | commenter | Author B | Senior PM | Enterprise SaaS Co | linkedin.com/in/... | Aspirational | Medium |
+| 3 | liker | Author C | Founder | Solo brand LLC | linkedin.com/in/... | Peer | Low |
 
 ## Tier breakdown
 
@@ -23,7 +23,7 @@ Canonical sample outputs for the engager-analytics report. See `SKILL.md` for th
 
 - **Follow back** (peers worth reciprocal engagement): top 5 by activity
 - **Comment-drop targets** (aspirational creators with their own posts): top 5
-- **DM-able prospects** (with the rationale): top 5 with one-line opener seed
+- **DM-able prospects** (medium or high intent, with the signal): top 5 with a give-first opener
 
 ## Example run
 

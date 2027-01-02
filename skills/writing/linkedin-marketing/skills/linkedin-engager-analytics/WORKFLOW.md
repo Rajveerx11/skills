@@ -38,11 +38,17 @@ Output format (engager roster, tier breakdown, action lists): see `references/ou
    - Aspirational: senior leader (Director+) at larger company in adjacent niche
    - Prospect: title in ICP target list AND company in ICP target list
    - Other: no match
-5. **Produce action lists.**
+5. **Score intent.** Fit says *who* they are; intent says *how interested* they are. Use the strongest signal seen:
+   - Low: one like
+   - Medium: a comment, a reshare, or engagement on 2+ posts
+   - High: a question about the problem, a download or signup, event attendance, a profile message
+
+   Apify returns likes, comments and reshares only. Downloads, signups and attendance come from the user; never assume them. Work prospects in intent order and leave low-intent ones in the audience.
+6. **Produce action lists.**
    - Follow back: peers with active posting (heuristic: appears as author in `fetch_user_recent_comments` of any team member)
    - Comment-drop targets: aspirational tier
-   - DM-able: prospect tier, with a one-line DM opener referencing the specific post they engaged with ("Saw you reacted to <post angle>. Curious. Are you currently <ICP problem>?")
-6. **Optional cross-post analysis.** If the user supplied multiple post URLs, deduplicate engagers and flag people who engaged with 2+ posts (highest-intent signal).
+   - DM-able: prospect tier at medium or high intent. The opener names what they actually did, gives something useful, and asks for nothing or one easy question ("You asked how we cut the model calls. This is the filter we put in front, with the code: <link>"). No pitch, no call request. Drafts only; the user sends
+7. **Optional cross-post analysis.** If the user supplied multiple post URLs, deduplicate engagers and flag people who engaged with 2+ posts (raises them to at least medium intent).
 
 ## Inbound-quality signals
 
@@ -55,7 +61,7 @@ Low-quality = skip: generic praise, template language ("I'd love to hop on a qui
 Global voice rules: see root `SKILL.md` §Voice rules. Additional skill-specific rules:
 
 - Don't run engager analytics on posts you didn't write or aren't tracking with permission. The data is technically public but high-volume scraping of someone else's audience reads as creepy.
-- Don't DM a prospect on the same day they engaged with your post. Wait 24-72h to avoid the "thirsty" pattern.
+- Don't DM a prospect on the same day they engaged with your post. Wait 24-72h to avoid the "thirsty" pattern. Exception: they asked a question or requested something, so answer promptly.
 - One DM opener per engager, not three. If the first didn't land in 5 business days, drop it.
 
 ## Cost accounting

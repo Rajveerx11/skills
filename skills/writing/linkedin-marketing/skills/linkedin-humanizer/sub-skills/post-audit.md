@@ -34,7 +34,7 @@ Run any post draft through the 2026 heuristic checklist. Catches AI tells, timin
 7. Frames LinkedIn as inferior in a LinkedIn post (algo penalty)
 
 ### Warnings (flag with suggested fix)
-8. Hook doesn't fit in first 210 chars (mobile `…see more` cutoff)
+8. Hook's point comes after ~140 chars (mobile fold) or the hook runs past ~210 (desktop fold)
 9. Length outside 900-1,300 sweet spot (or 1,500-1,900 for long-form with breaks)
 10. A paragraph that reads machine-flat (4+ sentences all the same length, no clause doing work). Flag that paragraph only; sentence-length variance is not a reach lever on LinkedIn, so never suggest adding variance as a tactic
 11. No odd-precision number with a named referent (a bare number does not clear this)

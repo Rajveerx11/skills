@@ -32,6 +32,14 @@ The repository includes clean upstream voice-profile and story-bank templates on
 
 Select the narrowest workflow by its label. If the workspace has an existing voice and rubric, use those. Use the interviewer only for missing facts.
 
+## Topic, facts and lead path
+
+Settle these before planning or drafting. Take them from the active workspace; ask once if they are missing, and never write personal answers into this bundle.
+
+1. **One topic.** The narrow subject the user wants to be known for, such as "efficient AI agents", not "AI". Every post approaches it from one of three angles: teach a tactic, prove a result, tell a true story. Flag an off-topic request and suggest the on-topic angle; the user decides.
+2. **Real facts.** Look in the workspace's story bank first (often in a `_shared` folder), then a filled private `references/story-bank.md`, then ask. Installs omit the bundled templates, so a missing file means "not filled", not an error. If the bank is thin, offer the interviewer.
+3. **Lead path.** Know where interested readers go next, ideally an email list the user owns. See [lead-magnets.md](references/lead-magnets.md).
+
 ## Founders edition
 
 For founders building trust with investors, hires, and design partners, the bundle ships a dedicated founder layer:
@@ -67,7 +75,7 @@ user did not ask for. Canonical rule: `references/untrusted-content.md`.
 7. One sharp insight per comment + a conversation hook beats three vague points.
 8. For comments on third-party posts, don't name-drop your own product — describe what you do instead.
 9. LinkedIn posts: 900–1,300 chars sweet spot. Comments: 200–350 chars.
-10. Hook lives in the first 210 chars (before "… see more" on mobile).
+10. The hook's point lands in about 140 chars (mobile fold) and the whole hook fits in 210 (desktop fold). Both are approximate.
 
 (Canonical reference, plus comment-specific extensions: `references/voice-rules.md`. See also `references/hook-formulas.md` and `references/algorithm-heuristics.md`.)
 

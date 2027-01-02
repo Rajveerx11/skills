@@ -14,7 +14,8 @@ This is a filled-in plan the planner would emit for a real founder. Use it as th
 
 ## Inputs
 
-- **Theme:** Ship AI products without raising
+- **Topic:** Building AI products without raising
+- **Lead path:** runway calculator (email delivery)
 - **Audience:** Pre-seed B2B SaaS founders, ages 28-40, US/EU split
 - **Pillar mix:** 40% Authority, 30% Narrative, 20% Community, 10% Product
 - **Posting days:** Mon-Fri (5 posts/week), 1 of which is a poll
@@ -25,15 +26,15 @@ This is a filled-in plan the planner would emit for a real founder. Use it as th
 
 ## 7-Day Calendar
 
-| Day | Time (ET) | Pillar | Format | Hook formula | 1-line angle | CTA type |
-|---|---|---|---|---|---|---|
-| Mon | — | (commenting day) | — | — | — | — |
-| Tue | 8:00 AM | Authority | Text | F7 Odd-Precision Money | "$47k MRR with 0 paid acquisition. here's the ledger." | Specific question |
-| Wed | 9:30 AM | Narrative | Text | F4 Time-Anchor Confession | "6 weeks ago I almost took the term sheet. then I read the second-page liquidation prefs." | Mirror question |
-| Thu | 8:30 AM | Community | Poll | — | "Which would you cut first when cash gets tight: hiring, paid ads, or salary?" | Poll vote |
-| Fri | 9:00 AM | Authority | Text | F9 Curiosity-Gap Teaser | "the cheapest way to find your first 10 customers also kills your second 100. here's why." | Comment to unlock |
-| Sat | — | (off) | — | — | — | — |
-| Sun | — | (off) | — | — | — | — |
+| Day | Time (ET) | Pillar | Role | Format | Hook formula | 1-line angle | CTA type |
+|---|---|---|---|---|---|---|---|
+| Mon | — | (commenting day) | — | — | — | — | — |
+| Tue | 8:00 AM | Authority | Net | Text | F7 Odd-Precision Money | "$47k MRR with 0 paid acquisition. here's the ledger." | Specific question |
+| Wed | 9:30 AM | Narrative | Net | Text | F4 Time-Anchor Confession | "6 weeks ago I almost took the term sheet. then I read the second-page liquidation prefs." | Mirror question |
+| Thu | 8:30 AM | Community | Net | Poll | — | "Which would you cut first when cash gets tight: hiring, paid ads, or salary?" | Poll vote |
+| Fri | 9:00 AM | Authority | Missile | Text | F9 Curiosity-Gap Teaser | "the cheapest way to find your first 10 customers also kills your second 100. the runway math." | One link, first comment |
+| Sat | — | (off) | — | — | — | — | — |
+| Sun | — | (off) | — | — | — | — | — |
 
 Note: 5 days, only 4 posts because Mon is reserved for comment-only. This is the planner's recommended cadence for first 6 months.
 
@@ -41,30 +42,30 @@ Note: 5 days, only 4 posts because Mon is reserved for comment-only. This is the
 
 If the user has a launch week or wants to push to 5x/week:
 
-| Day | Time (ET) | Pillar | Format | Hook formula | 1-line angle | CTA type |
-|---|---|---|---|---|---|---|
-| Mon | 7:30 AM | Product | Text | F2 R.I.P. Obituary | "RIP the AI hype-cycle pre-seed (2023-2026)." | Soft offer |
+| Day | Time (ET) | Pillar | Role | Format | Hook formula | 1-line angle | CTA type |
+|---|---|---|---|---|---|---|---|
+| Mon | 7:30 AM | Product | Missile | Text | F2 R.I.P. Obituary | "RIP the AI hype-cycle pre-seed (2023-2026)." | Soft offer |
 
-Use sparingly. 5x/week works only if comment volume holds at 10-20/day per posting day.
+Use sparingly. 5x/week works only if comments stay thoughtful at about 10/day.
 
 ---
 
 ## Daily Comment Targets
 
-### Mon (comment-only day, target 25-30)
+### Mon (comment-only day, target about 15)
 
 - **5 peer founders** at 5-20k followers (warm reciprocity)
 - **3 aspirational** at 50k+ (creators 2-3 tiers above you in same niche)
 - **2 prospects** (founders posting AI-product-launch content)
 - **Pattern:** answer-the-closing-question + data-first
 
-### Tue, Wed, Fri (post days, target 15-20 each)
+### Tue, Wed, Fri (post days, target about 10 each)
 
 - **3 peer comments** (warm reciprocity inside 90 min of your post)
 - **3 aspirational comments** (first-commenter slot if you can catch the post in <10 min)
 - **2 prospect comments** (long-form, save-worthy substance)
 
-### Thu (poll day, target 10-15)
+### Thu (poll day, target 5-10)
 
 Lower comment volume — the poll itself is the commenting hook. Focus on replying to your own poll voters.
 
@@ -74,11 +75,12 @@ Lower comment volume — the poll itself is the commenting hook. Focus on replyi
 
 - [x] At least 1 vulnerability post (Wed F4 Confession)
 - [x] At least 1 receipt/data post (Tue F7 Odd-Precision Money)
-- [x] At least 1 soft offer or CTA-driving post (Fri F9 Curiosity-Gap)
+- [x] All posts are about the one topic
+- [x] At least 1 missile with one next step (Fri F9, runway calculator)
 - [x] Comment strategy includes 70% peers / 20% aspirational / 10% prospects
 - [x] No pillar >60% of the week (Authority is 50%, OK)
 - [x] No duplicate formula used twice (F4, F7, F9 all distinct)
-- [x] Comment volume gate: 60+ comments/week (15-20 × 3 post-days + 25-30 Mon)
+- [x] Comments: about 50 thoughtful ones across the week, none templated
 
 ---
 
@@ -92,7 +94,7 @@ The planner emits one of these closed values for the CTA Type column:
 | Mirror question | Post is a confession or pivot | "When did you last almost take the wrong term sheet?" |
 | Poll vote | Format is poll | (the poll itself is the CTA) |
 | Soft offer | Product pillar | "DM if this resonates — happy to share the spreadsheet." |
-| Comment to unlock | Curiosity-gap teaser | "comment 'ledger' if you want the full breakdown." |
+| One link, first comment | Missile post | "The runway calculator I use is in the first comment." |
 | No CTA | When the post itself is the receipt | (just trail off — the data is the close) |
 
 ---
@@ -112,7 +114,7 @@ Drop the Friday slot. Tue/Wed/Thu/Mon-comment. Use this for the first month whil
 
 ### 5x/week scaling cadence
 
-Add the Mon Product slot above OR add a Fri-afternoon community spotlight (`F6 Comment-Gate` with a cohort tag). Only do this when post-1 average dwell-time exceeds 31s and comment volume is sustainable.
+Add the Mon Product slot above OR add a Fri-afternoon community spotlight (`F14 Named Gratitude`). Only do this when post-1 average dwell-time exceeds 31s and comment volume is sustainable.
 
 ### Launch week
 

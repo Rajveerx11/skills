@@ -3,6 +3,7 @@
 ## Contents
 
 - Why publish from a personal profile (not the company page)
+- One topic, several pillars
 - The pillars
 - Weekly mix guardrails
 - Content-to-inbound ratio targets
@@ -26,6 +27,10 @@ Personal founder profiles outperform corporate pages by:
 Rule: publish on the founder/executive account first. The company page reshares, never originates.
 
 71% of consumers prefer CEOs active on social. Investors, talent, and clients all check the founder's LinkedIn before meetings.
+
+## One topic, several pillars
+
+Pick one niche topic and stay on it. The pillars below are ways into that topic, not separate topics. "AI agents, hiring and fitness" is three topics; "efficient AI agents" taught, proven and told as a story is one.
 
 ## The pillars
 
@@ -103,8 +108,7 @@ Comments amplify this 2-3x. Without comments, the inbound funnel is thinner than
 ## Growth-stage playbook (by follower count)
 
 ### 0-1,000 followers
-- **Commenting > posting.** 10-15 thoughtful comments per day.
-- Niche specificity: pick one narrow topic and stake it.
+- **Commenting > posting.** About 10 thoughtful comments per day.
 - Daily connection requests with personalized notes (5-10/day).
 - Don't worry about post frequency — build credibility through comments first.
 
@@ -120,7 +124,7 @@ Comments amplify this 2-3x. Without comments, the inbound funnel is thinner than
 - Give away one genuinely valuable asset per quarter.
 
 ### "Giants strategy" (any stage)
-Comment on large-account posts **1-5 minutes before they publish** (check their usual publishing cadence; LinkedIn shows your comment to their audience when the post drops). Rides their audience discovery wave.
+Learn when a few large accounts in the niche usually post, and comment **soon after they publish**, while few comments are up. Only when you have something real to add.
 
 ## Alternative mix: funnel-weighted (for B2B founders selling one product)
 
@@ -177,10 +181,10 @@ For a dedicated founder plan, use the **founders-edition pillar set** (Convictio
 
 Use when an account has been dormant, shadowbanned, or reset after a pod-detection penalty.
 
-1. **Days 1-5: don't post.** Leave 20-30 substantive comments per day.
+1. **Days 1-5: don't post.** Leave about 10 substantive comments per day.
 2. **Week 2+:** post 3-5x/week on the Mon/Wed/Fri pillar rotation.
-3. **Own the first 30 min:** reply to every comment; add 3-5 self-comments for thread depth.
-4. **Send 3-5 intentional non-pitch DMs per day** (algorithm reads DM activity as a trust signal).
+3. **Own the first 30 min:** reply to every real comment with something specific. Do not pad the thread with self-comments.
+4. **Send 3-5 intentional non-pitch DMs per day** (people you already have a reason to talk to).
 5. **Commit to the full 4-week cycle** — distribution widens in weeks 3-4, not week 1.
 
 Observed outcome: 1K to 100K+ impressions in 7 days on an already-credible account.
@@ -188,7 +192,7 @@ Observed outcome: 1K to 100K+ impressions in 7 days on an already-credible accou
 ## Weekly cadence template
 
 ```
-Mon  commenting day (no post; 20+ substantive comments)
+Mon  commenting day (no post; about 15 substantive comments)
 Tue  Authority post (framework / teardown)
 Wed  Personal Narrative (confession / lesson / story)
 Thu  Community (poll OR spotlight OR question post)
@@ -197,7 +201,7 @@ Sat  off
 Sun  off (OR newsletter if you have one)
 ```
 
-Rationale: algorithm penalizes same-topic-same-angle repetition; rotating pillar type per weekday keeps topical variance high without the writer having to re-plan each week.
+Rationale: the topic stays fixed and the angle changes. Rotating the pillar per weekday avoids repeating the same angle without drifting off topic.
 
 ## Team overlap prevention
 
@@ -218,7 +222,7 @@ Rule: before scheduling, check what teammates published in the last 72h and what
 
 ## The comment strategy (not optional)
 
-- **10-20 substantive comments per day** on other creators' posts
+- **About 10 substantive comments per day** on other creators' posts; quality over count
 - **Mix:** 70% peers (similar follower count), 20% aspirational (10-100x), 10% prospects
 - **Comment within first 60 min** of target creator's post for first-commenter advantage
 - **Comments drive 60-70% of inbound DMs**, not your own posts

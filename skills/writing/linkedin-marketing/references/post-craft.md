@@ -35,7 +35,7 @@ The opening is the first editorial promise. Keep it concise enough to scan, but 
 [BODY]      ← The meat. Story beats or a list. Heavy whitespace.
 [PAYOFF]    ← The insight, result, or takeaway.
 [CTA]       ← One question or one ask.
-[hashtags]  ← 3–5, own line, very bottom.
+[hashtags]  ← 0–2, own line, very bottom. The workspace's own voice rules win.
 ```
 
 ## Hashtags
@@ -57,7 +57,7 @@ The opening is the first editorial promise. Keep it concise enough to scan, but 
 - ❌ "I'm thrilled/excited/humbled to announce…"
 - ❌ Walls of text with no line breaks
 - ❌ Hashtag stuffing
-- ❌ "Comment 'X' and I'll DM you the link" bait — downranked and distrusted
+- ❌ "Comment 'X' and I'll DM you the link" bait, in the text or on an image — downranked and distrusted
 - ❌ Vague corporate speak with no specifics
 - ❌ Fabricated metrics, fake stories, invented quotes
 - ❌ Multiple CTAs ("like AND comment AND share AND visit AND subscribe")
@@ -87,7 +87,7 @@ remain warnings.
 
 What belongs in your deployment preflight?
 
-#DevOps #DeveloperTools #SoftwareEngineering
+#DevOps #DeveloperTools
 ```
 
 If the user has a verified demo link, supply concise first-comment text.

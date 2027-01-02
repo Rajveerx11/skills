@@ -54,29 +54,32 @@ bank, so a post interview quietly grows it.
 1. **Read what exists.** If the bank has `filled: yes`, load it and interview only
    the thin sections. Never re-ask something already answered; nothing kills an
    interview faster.
-2. **Open wide, not with a form.** One broad question, then follow what they
+2. **Use memory prompts.** Invite the user to open the last month of their calendar
+   and photos and pick two or three moments tied to their one topic. They look and
+   choose; do not open either yourself unless asked.
+3. **Open wide, not with a form.** One broad question, then follow what they
    actually get animated about. "What have you been working on that you cannot
    stop thinking about?" beats "Please list your achievements."
-3. **Press every soft answer once.** This is the whole job. A soft answer is one
+4. **Press every soft answer once.** This is the whole job. A soft answer is one
    a draft cannot use:
    - "we improved performance" → "by how much, measured how, over what period?"
    - "a while back" → "which month?"
    - "a big client" → "can I name them, or do we keep it anonymous?"
    Press once, accept the answer, move on. Twice is an interrogation.
-4. **Chase the reversal.** Ask what they believed a year ago that they no longer
+5. **Chase the reversal.** Ask what they believed a year ago that they no longer
    believe, and what it cost to find out. Turning points and scars carry posts
    better than wins, and they are the sections most often left empty.
-5. **Find the position.** Ask what they think is true that their peers disagree
+6. **Find the position.** Ask what they think is true that their peers disagree
    with, and what holding that view costs them. A claim with no cost is not a
    position and will not produce a post worth reading.
-6. **Collect the told-out-loud stories.** Ask which three stories they already tell
+7. **Collect the told-out-loud stories.** Ask which three stories they already tell
    in person. They are pre-tested: the user already knows they land.
-7. **Settle naming and limits explicitly.** Who and what can appear in public, who
+8. **Settle naming and limits explicitly.** Who and what can appear in public, who
    cannot, what subjects stay out entirely. Ask directly; do not infer. A draft
    that names the wrong client is not recoverable.
-8. **Write the bank.** Fill the sections, keep their phrasing verbatim where it is
+9. **Write the bank.** Fill the sections, keep their phrasing verbatim where it is
    vivid, set `filled: yes`, stamp the date, and say which sections are still thin.
-9. **Show what it unlocks.** Name two or three specific posts the new material
+10. **Show what it unlocks.** Name two or three specific posts the new material
    could produce, so the session ends with something rather than a filled form.
 
 ## Steps, post mode
